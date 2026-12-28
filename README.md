@@ -4,7 +4,7 @@
 # fw-AW33N_BT_SDK  [![tag][tag_badgen]][tag download]
 
 <div align="center">
-**杰理 AW33N系列通用蓝牙 SDK 固件程序**
+
 
 [English](./README-en.md) · [文档中心](https://doc.zh-jieli.com/AW33/zh-cn/master/index.html) · [SDK 版本历史](https://doc.zh-jieli.com/AW33/zh-cn/master/other/version/index.html) · [报告问题](https://gitee.com/Jieli-Tech/fw-AW33N_BLE_SDK/issues)
 
@@ -14,19 +14,6 @@
 
 ## 📋 目录
 
-- [一、概述](#一概述)
-- [二、支持的芯片与平台](#二支持的芯片与平台)
-- [三、环境搭建](#三环境搭建)
-- [四、快速开始](#四快速开始)
-- [五、工程结构](#五工程结构)
-- [六、应用选择指南](#六应用选择指南)
-- [七、编译指南](#七编译指南)
-- [八、烧录与升级](#八烧录与升级)
-- [九、配置说明](#九配置说明)
-- [十、常见问题](#十常见问题)
-- [十一、社区与支持](#十一社区与支持)
-- [十二、认证信息](#十二认证信息)
-- [十三、免责声明](#十三免责声明)
 
 ---
 
@@ -55,7 +42,6 @@
 
 | 蓝牙规范 | QDID | 状态 |
 |---------|------|------|
-| Core v5.4 | [DN:Q332415](https://qualification.bluetooth.com/ListingDetails/260833) | ✅ 已认证 |
 
 ---
 
@@ -70,24 +56,9 @@
 
 ### 3.2 安装编译工具链
 
-1. 下载并安装 **杰理编译工具链**：[下载链接](https://doc.zh-jieli.com/Tools/zh-cn/dev_tools/dev_env/index.html)
-2. Linux 用户可从此处下载：[pkgman.jieliapp.com](http://pkgman.jieliapp.com/doc/all)
-   - 下载后解压到 `/opt/jieli` 目录
-   - 确保 `/opt/jieli/common/bin/clang` 存在
-3. 安装完成后，打开终端/命令提示符验证：
-
-```bash
-# 验证工具链是否安装成功
-clang --version
-```
 
 ### 3.3 安装烧录工具
 
-| 工具 | 用途 | 获取方式 |
-|------|------|---------|
-| **USB 升级工具** | 将固件烧录到目标板 | [申请链接](https://item.taobao.com/item.htm?id=620295020803) · [使用文档](https://doc.zh-jieli.com/Tools/zh-cn/dev_tools/forced_upgrade/index.html) |
-| **生产烧写工具** | 量产/裸片烧写 | [使用文档](https://doc.zh-jieli.com/Tools/zh-cn/mass_prod_tools/burner_1tuo2/index.html) |
-| **无线测试盒** | 空中升级/射频标定/产品测试 | [申请链接](https://item.taobao.com/item.htm?id=620942507511) · [使用文档](https://doc.zh-jieli.com/Tools/zh-cn/mass_prod_tools/testbox_1tuo2/index.html) |
 
 ---
 
@@ -155,7 +126,6 @@ make aw33n_hid
 # 编译完成后，在对应 board 目录下找到生成的 .hex 文件
 ```
 
-> **💡 提示**：所有支持的 target 名称见 [Makefile](https://gitee.com/Jieli-Tech/fw-AW33N_BLE_SDK/blob/master/Makefile) 开头的注释。
 
 **方式三：VS Code 编译**
 
@@ -215,15 +185,6 @@ fw-AW33N_BLE_SDK/
 
 ### 5.1 关键目录说明
 
-| 目录 | 作用 |
-|------|------|
-| `apps/demo/*/board/` | **板级配置**：引脚定义、外设初始化、编译选项 |
-| `apps/demo/*/examples/` | **示例应用**：可直接参考或修改的参考实现 |
-| `apps/demo/*/include/` | **应用头文件**：模块接口定义 |
-| apps/demo/*/config/ | **库配置**：各模块的裁剪配置（决定编译哪些库功能） |
-| apps/demo/*/config/ | **公共模块**：examples里面公共使用的功能 |
-| ` apps/include_lib/liba/bd**/flash` | **预编译库**：`*.a` 静态库文件（bt_controller_lib.a、bt_protocol_lib.a、cpu_lib.a等） |
-| `apps/app/post_build/bd**/` | **烧录工具**：download.bat、fw_add.exe、isd_download.exe 等 |
 
 ---
 
@@ -235,7 +196,6 @@ fw-AW33N_BLE_SDK/
 |------|------|
 | **适用场景** | 透传、数据传输、扫描设备、 广播设备、适配器、AT模组、定位器（Findmy&Find Hub） |
 | **关键特性** | 透传、数据传输、支持 AT 指令控制、接入第三方定位器 |
-| **参考文档** | [TRANSFER 开发文档](https://doc.zh-jieli.com/AW33/zh-cn/master/module_demo/spple/index.html) |
 
 ### 6.2 HID (`apps/demo/hid`)
 
@@ -243,7 +203,6 @@ fw-AW33N_BLE_SDK/
 |------|------|
 | **适用场景** | 媒体播放控制、遥控器、自拍器、翻页器、3模鼠标（2.4G/USB能支持到1K回报率） |
 | **关键特性** | 通用HID，3模鼠标，高回报率                                   |
-| **参考文档** | [HID 开发文档](https://doc.zh-jieli.com/AW33/zh-cn/master/module_demo/hid/index.html) |
 
 
 
@@ -326,77 +285,6 @@ apps/demo/hid/config/
 └── log_config.c             # 日志输出配置
 ```
 
-### 9.2 板级配置
-
-每个板级目录下的 `board_xxx_cfg.h` 包含：
-
-- **引脚映射**：UART / SPI / I2C / GPIO 等外设的引脚分配
-- **外设使能**：开启或关闭特定外设模块
-- **时钟配置**：CPU 频率、外设时钟源
-
-`board_xxx_global_build_cfg.h` 包含：
-
-- **功能开关**：按需启用/禁用特定功能
-- **内存配置**：堆栈大小、缓冲池大小
-
----
-
-## 十、常见问题
-
-### 10.1 开发流程相关
-
-**Q: 如何创建自己的工程？**
-A: 复制 `apps/` 下对应应用的 `board/` 目录中与芯片型号最接近的板级配置，修改 `board_xxx_cfg.h` 中的引脚和外设配置即可。
-
-**Q: 如何添加新的芯片型号支持？**
-A: 在 `cpu/` 下创建对应的平台目录，提供 `liba/` 库文件和 `tools/` 烧录工具，然后在 `apps/demo/*/board/` 下添加对应的板级目录。
-
-### 10.2 编译相关
-
-**Q: Windows 下编译报错 `make` 不是有效命令？**
-A: 使用 `tools/make_prompt.bat` 进入预配置的命令行环境，该脚本已设置好所有环境变量和 `make` 的路径。
-
-**Q: 如何加快编译速度？**
-A: 使用 `-j` 参数进行并行编译，如 `make aw33n_transfer -j4`。
-
-### 10.3 调试技巧
-
-- **串口日志**：通过 `log_config.c` 配置日志输出等级和通道
-- **GPIO  Debug**：利用空闲 GPIO 输出调试波形，测量时序
-- **更多问题**：请参考 [FAQ](https://gitee.com/Jieli-Tech/fw-AW33N_BLE_SDK/issues)
-
----
-
-## 十一、社区与支持
-
-### 技术交流
-
-| 平台 | 群号/链接 | 状态 |
-|------|-----------|------|
-| **钉钉 1群** | `90400000565` | ✅ 可加入 |
-
-### 资源链接
-
-| 资源 | 链接 |
-|------|------|
-| 📖 **在线文档中心** | [doc.zh-jieli.com/AW33](https://doc.zh-jieli.com/AW33/zh-cn/master/index.html) |
-| 📄 **芯片数据手册** | [SoC 数据手册扼要](https://doc.zh-jieli.com/vue/#/docs/aw33n) / [本地下载](./doc) |
-| 📚 **SDK 版本历史** | [版本发布记录](https://doc.zh-jieli.com/AW33/zh-cn/master/other/version/index.html) |
-| 🏗️ **SDK 架构文档** | [模块架构说明](https://doc.zh-jieli.com/AW33/zh-cn/master/getting_started/sdk_app_develop/index.html) |
-| 🛒 **开发板购买** | [杰理官方店铺](https://shop321455197.taobao.com/) |
-| 🐛 **问题反馈** | [Gitee Issues](https://gitee.com/Jieli-Tech/fw-AW33N_BLE_SDK/issues) |
-
----
-
-## 十二、认证信息
-
-本 SDK 支持的蓝牙协议栈已通过蓝牙 SIG 认证：
-
-| 蓝牙规范 | QDID | 认证链接 |
-|---------|------|---------|
-| Core v6.0 | DN:Q332415 | [查看认证详情](https://qualification.bluetooth.com/ListingDetails/260833) |
-
----
 
 ## 十三、免责声明
 
@@ -404,6 +292,3 @@ A: 使用 `-j` 参数进行并行编译，如 `make aw33n_transfer -j4`。
 
 ---
 
-<div align="center">
-  <sub>Copyright © 2024-2026 珠海杰理科技股份有限公司. All rights reserved.</sub>
-</div>
