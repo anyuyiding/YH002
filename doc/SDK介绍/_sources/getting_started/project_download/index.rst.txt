@@ -1,0 +1,10 @@
+.. _project_download:
+
+SDK工程编译与下载
+#################
+
+- SDK 默认支持 Windows 端使用 CodeBlocks 进行编译下载。 此外，还支持 make 进行编译下载。 `SDK编译以及下载 <https://doc.zh-jieli.com/Tools/zh-cn/dev_tools/build_download/index.html>`_ 
+- make 编译步骤如下：
+    - 点击make_prompt.bat 进入命令行窗口
+    - 输入 make aw33n_transfer或make aw33n_hid进行编译transfer或hid工程
+

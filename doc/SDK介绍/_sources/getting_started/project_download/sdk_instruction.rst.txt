@@ -1,0 +1,31 @@
+
+SDK工程说明
+************
+
+ `原本链接 <https://doc.zh-jieli.com/Tools/zh-cn/dev_tools/build_download/build_with_codeblocks.html>`_
+
+.. important::
+
+      代码下载时需要注意分支状态、标签状态，请选择最新的标签进行下载 `fw-AW31N_BT_SDK <https://gitee.com/Jieli-Tech/fw-AW31N_BT_SDK>`_ 。
+
+      .. figure:: imgs/image06.png
+            :alt: 
+
+-  以 AW31N 为例，打开 ``sdk/apps/spp_and_le/board/bd19`` 工程目录下的 ``AW31N_spp_and_le.cbp`` 工程。
+
+   .. figure:: imgs/image01.png
+         :alt: 
+         
+
+-  进入 codeblocks 界面之后，可以看到工程的目录结构，并且可以进行代码修改。
+
+      .. figure:: imgs/image02.png
+            :alt: 
+
+-  codeblocks 的编译器默认配置为 ``PI32V2 r3 lto Compiler``，用户不用再进行配置。若客户想自己创建工程，配置编译环境可参考： :doc:`PI32开发入门 <PI32开发入门.pdf>`。
+
+.. note:: 
+
+      若您在下下载工程时遇到报错，请先查阅 :ref:`faq` 中"开发常见问题"，可能你的答案已经存在。
+
+

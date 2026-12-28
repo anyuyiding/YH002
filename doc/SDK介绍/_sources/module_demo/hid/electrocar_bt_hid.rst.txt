@@ -1,0 +1,382 @@
+杰理ebike小程序固件开发手册
+********************
+
+开发准备说明
+==================
+
+  `开发准备说明 <https://doc.zh-jieli.com/AC63/zh-cn/master/getting_started/preparation/index.html>`_ 
+    
+主要功能说明
+======================
+(1). 杰理小程序功能说明：
+   - 设备连接小程序后，可通过杰理电车小程序控制车辆，包括点火/熄火、设防/撤防、寻车、故障上报、无感使用等功能；也可以分享给其他用户，并管理其他用户对车辆的使用
+   
+(2). HID连接功能说明：
+   - 设备以首个绑定的手机用户为主用户，主用户可以对其子用户进行管理，如解绑子用户等功能
+   - 主用户可以分享车辆使用权给子用户，子用户接受分享后可对车辆进行绑定连接
+   - 主用户解绑后其子用户会全部解绑
+        
+下载说明
+======================
+(1). 工程目录为ae63n-bt_ebike_1.0.0/apps/hid/board/bd19/AE632N_hid.cbp
+     
+ .. figure:: imgs/bt_hid/cbp_addr.png
+        :alt:
+
+(2). 下载目录为ae63n-bt_ebike_1.0.0/cpu/bd19/tools/download/data_trans
+              
+ .. figure:: imgs/bt_hid/download_addr.png
+        :alt:
+    
+(3). 编译ebike工程前，请先到下载目录下，将tone.cfg文件添加到download.bat下编译
+
+ .. figure:: imgs/bt_hid/tone_add.png
+        :alt:
+    
+(4). 若从其他工程切换回ebike工程中进行编译，请先使用rebuild编译一遍，后续有修改再用build编译
+    
+ .. figure:: imgs/bt_hid/rebuild.png
+        :alt:
+    
+
+
+使用操作说明
+======================
+
+(1). 进入配对模式：
+ - 上电后，需与遥控器进行配对（即按下遥控器，仪表盘播放对应提示音表示配对成功）
+ - 先单击一次遥控器unlock键，再长按unlock键5s，若播放提示音“进入配对模式”则表示已进入配对模式，此时蓝牙广播已打开
+ - 注：进入配对模式后若超过2分钟未连接，则会退出配对模式；若需连接请注意是否处于配对模式
+
+(2). 车辆配对和分享配对：
+ - 主用户配对：打开小程序 -> 点击[蓝牙未连接] -> 搜索设备（需要打开系统蓝牙） -> 搜索到蓝牙名为e-bike的设备后可点击[绑定] -> 系统后台会弹出蓝牙配对窗口 -> 点击确定 -> 配对成功，播放提示音“蓝牙已连接”
+ - 主用户分享：点击【我的】界面 -> 点击[车辆管理] -> 点击对应设备的[管理] -> 点击[共享设备] -> 分享给微信好友 -> 好友接受邀请 -> 好友进入到小程序界面（主用户先关闭蓝牙） -> 手机后台弹出配对窗口 -> 配对成功，播放提示音“蓝牙已连接”
+
+(3). 车辆控制：
+ - 【车辆】界面可通过蓝牙控制车辆设防/撤防、点火/熄火、寻车
+ - 使用遥控器、钥匙控制点火/熄火，设防/撤防等状态也会同步到小程序
+ - 车辆还会同步电量、总里程等信息
+
+(4). 车辆解绑：
+ - 用户解绑： 点击【我的】界面 -> 点击[解除绑定] -> 点击对应设备的[解绑] -> 解绑成功，播放提示音“蓝牙已断开”
+ - 主用户解绑子用户： 点击【我的】界面 -> 点击[车辆管理] -> 点击对应设备的[管理] -> 点击对应子用户的的[解绑] -> 解绑成功
+
+(5). 无感使用：
+ - 点击【我的】界面 -> 点击[车辆设置] -> 打开自动点火/自动熄火按钮，即可实现靠近自动点火、远离自动熄火功能 -> 点击自动点火/自动熄火校准，可设置自动点火/熄火距离
+ - 注：开启自动点火/熄火时，后续使用无需再打开小程序，后台连接蓝牙即可自动实现无感使用功能
+
+(6). OTA升级：
+ - 点击【我的】界面 -> 点击[OTA] -> 点击[检查更新] -> 点击[下载] -> 选择对应升级.ufw文件 -> 点击[确定] -> 点击[升级]，即可在线升级固件
+ - 注：升级过程中请不要离开升级界面；升级过程中会将设备熄火，不允许有其他操作；升级结束后会重启设备，若升级失败，等待超时未连接上小程序，同样也会重启设备
+
+
+
+固件协议开发说明
+======================
+
+(1). 蓝牙连接基本事件处理入口：ble_hogp.c文件中的static int hogp_event_packet_handler(int event, u8 *packet, u16 size, u8 *ext_param)函数
+
+- 蓝牙连接消息
+
+ .. figure:: imgs/bt_hid/conn.png
+        :alt:
+
+- 蓝牙断开消息
+
+ .. figure:: imgs/bt_hid/disconn.png
+        :alt:
+
+
+- 蓝牙加密消息：
+
+ .. figure:: imgs/bt_hid/encryption.png
+        :alt:
+
+
+(2). 蓝牙数据接收：
+
+- 蓝牙收到的所有数据都会回调到 electrocar_reject_callback 函数
+
+ .. code-block:: c
+
+    /*************************************************************************************************/
+    /*!
+    *  \brief      蓝牙数据接收处理事件
+    *
+    *  \param      [in]
+    *
+    *   \return
+    *
+    *  \note
+    */
+    /*************************************************************************************************/
+    void electrocar_reject_callback(u8 *buffer, u16 buffer_size, u8 enable)
+    {
+    #if TCFG_USER_BLE_ENABLE
+
+        hid_vm_cfg_t info;
+        static u8 ideb_use_channel, check_iden_code, config_ack;
+        u8 return_data[ELECTROCAR_ACK_DATA_LONG];
+        u16 crc_value;
+        //[校验CRC]
+
+	
+(3). 蓝牙数据发送：
+   
+- 蓝牙回复小程序数据均使用 electrocar_send_data 函数
+
+ .. code-block:: c
+
+    /*************************************************************************************************/
+    /*!
+    *  \brief      回复APP接口
+    *
+    *  \param      [in]cmd:命令号; data:发送给小程序的数据起始地址; sn:和小程序下发的sn一致;
+    *   len:发送数据长度; config:配置是否需要回复,默认为0
+    *
+    *  \return
+    *
+    *  \note
+    */
+    /*************************************************************************************************/
+    int electrocar_send_data(u8 cmd, u8 *data, u8 sn, u16 len, u8 config)
+    {
+        len = len + 1;//Payload = data len + ack cmd
+        u8 buffer[len + ELECTROCAR_DATA_ALL_HEAD_LONG + ELECTROCAR_CRC_LONG];
+        u16 crc_value;
+
+        /* memset(buffer, 0xff, len + ELECTROCAR_DATA_ALL_HEAD_LONG); */
+
+        //[HEAD]
+        buffer[0] = ELECTROCAR_DATA_TO_APP_HEAD / 0xff;
+        buffer[1] = ELECTROCAR_DATA_TO_APP_HEAD & 0xff;
+        //[Length]
+        buffer[2] = ((len + ELECTROCAR_HEAD_OTHER_LONG) >> 8) & 0xff;
+        buffer[3] = (len + ELECTROCAR_HEAD_OTHER_LONG) & 0xff;
+        //[sn]
+     
+                           
+
+- 蓝牙自主发送给小程序接口使用 electrocar_send_data_client 函数
+
+ .. code-block:: c
+
+    /*************************************************************************************************/
+    /*!
+    *  \brief      通知APP接口
+    *
+    *  \param      [in]  cmd:命令号; data:发送给小程序的数据起始地址;len:发送数据长度;
+    *   config:配置是否需要回复,默认为0
+    *
+    *  \return
+    *
+    *  \note
+    */
+    /*************************************************************************************************/
+    static int electrocar_send_data_client(u8 cmd, u8 *data, u16 len, u8 config)
+    {
+        u8 buffer[len + ELECTROCAR_DATA_ALL_HEAD_LONG + ELECTROCAR_CRC_LONG];
+        u16 crc_value;
+
+        /* memset(buffer, 0xff, len + ELECTROCAR_DATA_ALL_HEAD_LONG); */
+
+        //[HEAD]
+        buffer[0] = ELECTROCAR_DATA_TO_APP_HEAD / 0xff;
+        buffer[1] = ELECTROCAR_DATA_TO_APP_HEAD & 0xff;
+        //[Length]
+        buffer[2] = ((len + ELECTROCAR_HEAD_OTHER_LONG) >> 8) & 0xff;
+        buffer[3] = (len + ELECTROCAR_HEAD_OTHER_LONG) & 0xff;
+        //[SN]
+	          
+ 
+ .. note::
+     - 数据接收处理后会按照协议解析(CRC校验、解密、SN等)->对数据命令switch->不同的命令处理不同的事件。
+     - 调用数据发送接口(并传参) 既可将数据发送给小程序,开发者可参考代码了解。    
+
+
+(4). 小程序绑定、解绑流程：
+
+ .. important:: 
+    此部分严格按照"杰理电动车协议开发文档"进行开发，对应的HID连接部分为新增的命令Cmd11-17及Cmd54，请客户自行了解，其主要接口如下
+
+- 用户绑定API：
+  
+  .. code-block:: c
+
+    /*************************************************************************************************/
+    /*!
+    *  \brief      用户绑定
+    *
+    *  \param      [in]master_flag:1 主用户绑定 0 子用户绑定
+    *
+    *  \return     [out]
+    *
+    *  \note
+    */
+    /*************************************************************************************************/
+    static u8 bond_mac_address[6];
+    static u8 user_mac_bond(u8 master_flag)
+    {
+            hid_vm_cfg_t info;
+            int user_num;
+            electrocar_vm_deal(&info, 0);//read iden code to VM
+
+            if (master_flag) {
+                memcpy(&info.user_mac_address, bond_mac_address, ELECTROCAR_MAC_ADDRESS_LONG);
+
+
+- 用户解绑API：
+
+  .. code-block:: c
+
+    /*************************************************************************************************/
+    /*!
+    *  \brief      用户解绑
+    *
+    *  \param      [in]
+    *
+    *  \return     [out]
+    *
+    *  \note
+    */
+   /*************************************************************************************************/
+    static u8 disbond_mac_address[6];
+    static u8 user_mac_disbond(void)
+    {
+            hid_vm_cfg_t info;
+            u8 user_num;
+            electrocar_vm_deal(&info, 0);//read iden code to VM
+
+            for (u8 i = 0; i < ELECTROCAR_PAIR_USER_NUM; i++) {
+
+- 设置许可证API：
+
+  .. code-block:: c
+
+    /*************************************************************************************************/
+    /*!
+    *  \brief      保存主用户更新的许可证
+    *
+    *  \param      [in]
+    *
+    *  \return     [out]
+    *
+    *  \note
+    */
+    /*************************************************************************************************/
+    static u8 license[ELECTROCAR_LICENSE_LONG];
+    static u8 remain_vm_user_license(u8 *license, u8 updata_master_flag)
+    {
+            hid_vm_cfg_t info;
+            electrocar_vm_deal(&info, 0);//read iden code to VM
+
+            memcpy(&info.license, license, ELECTROCAR_LICENSE_LONG);
+            log_info("master user set license is ");
+
+- 蓝牙断连API：
+
+  .. code-block:: c
+    
+    /*************************************************************************************************/
+    /*!
+    *  \brief      断连操作
+    *
+    *  \param      [in]flag  0：全清--ble清空配对表   1：ble删除当前连接用户的配对表
+    *
+    *  \return     [out]
+    *
+    *  \note
+    */
+    /*************************************************************************************************/
+    static void make_user_disconnect(u8 flag)
+    {
+            timer_scan_200ms(0);//关闭定时上报+断链标志位
+
+            if (flag) {
+                get_cur_mac_address();
+
+
+- 客户可从electrocar_app_main.h文件中配置可绑定设备个数及许可证长度
+  
+  .. code-block:: c
+
+    /************************************************************************************/
+    /*!                                                                            
+    *  \     初始化蓝牙标识码:用于保存配对码                
+    */                                                
+    /*************************************************************************************/                          
+    #define ELECTROCAR_IDEN_CODE_LONG        11 //配对码长度                                                                         
+    #define ELECTROCAR_IDEN_CODE_LONG_NUM    5  //可配对设备个数:1个主用户 + 5个子用户                                                                    
+    #define ELECTROCAR_MAC_ADDRESS_LONG      6  //用户mac地址长度 : 6byte                                                                     
+    #define ELECTROCAR_LICENSE_LONG          8  //许可证长度 : 8byte                                             
+    #define ELECTROCAR_PAIR_USER_NUM         5  //可配对设备个数:1个主用户 + 多个子用户 = 共5个                                                                   
+
+
+- 客户需要添加自定义的APP->DEV命令，请在Cmd4F自定义指令下添加，例如以下0x00和0x01的命令
+  
+ .. code-block:: c
+
+    #define APP_TO_USER_DEFINED              0x4F   //自定义命令  
+    #define APP_TO_USER_DEFINED_1            0x00   //自定义子命令1
+    #define APP_TO_USER_DEFINED_2            0x01   //自定义子命令2
+
+ .. figure:: imgs/bt_hid/app_define.png
+        :alt:
+    
+- 客户需要添加自定义DEV->APP命令，请在Cmd9F自定义指令下添加
+  
+ .. code-block:: c
+
+    #define DEVICE_TO_USER_DEFINED           0x9F   //自定义命令
+    
+ .. figure:: imgs/bt_hid/dev_define.png
+        :alt:
+    
+
+(5). 小程序通用功能：
+
+- 蓝牙设防Cmd+撤防Cmd：在小程序端触发了设防/撤防后，打印端会出现如下打印，代表收到命令，开发者可自行处理
+    
+ .. figure:: imgs/bt_hid/lock.png
+        :alt:
+
+- 蓝牙点火Cmd+熄火Cmd：在小程序端触发了点火/熄火后，打印端会出现如下打印，代表收到命令，开发者可自行处理
+    
+ .. figure:: imgs/bt_hid/ignition.png
+        :alt:
+
+- 蓝牙寻车Cmd：在小程序端触发了寻车后，打印端会出现如下打印，代表收到命令，开发者可以自行处理
+    
+ .. figure:: imgs/bt_hid/find_car.png
+        :alt:
+
+- 蓝牙无感使用Cmd：在小程序端触发自动点火/熄火后，打印端会出现如下打印，代表收到命令，开发者可以自行处理
+    
+ .. figure:: imgs/bt_hid/rssi.png
+        :alt:
+
+- 设备故障上传Cmd：在设备端触发震动报警后，客户可调用如下API将报警信息发送给小程序
+
+ .. code-block:: c
+         
+    /*************************************************************************************************/
+    /*!
+    *  \brief      记录报警记录
+    *
+    *  \param      [in]  报警类型
+    *
+    *  \return
+    *
+    *  \note
+    */
+    /*************************************************************************************************/
+    void alarm_massge_record(u8 type)
+    {
+            hid hid_vm_cfg_t info;
+            electrocar_vm_deal(&info, 0);//read iden code to VM
+
+            //有通道被删除
+            for (u8 i = 0; i < ALARM_RECODED_NUMBER; i++) {
+
+
+

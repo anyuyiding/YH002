@@ -1,0 +1,19 @@
+关于帮助
+********
+
+开发者可以通过社区技术交流群或 gitee issuses 形式进行提问，向 FAE 获取开发过程中的帮助。
+
+* **社区技术交流群**: 技术交流钉钉群号：31691148
+
+* **gitee**: 使用 `gitee issues`_ 进行bugs and feature requests.
+
+.. _gitee issues: https://gitee.com/Jieli-Tech/fw-AW31_BT_SDK/issues
+
+如何提问
+========
+
+.. important::
+
+   提问前，请先查阅文档  `issue <https://gitee.com/Jieli-Tech/fw-AW31_BT_SDK/issues/I58TZ0>`_ 了解如何提问。
+
+

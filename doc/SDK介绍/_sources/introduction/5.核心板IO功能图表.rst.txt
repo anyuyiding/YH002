@@ -1,0 +1,15 @@
+核心板IO功能图表
+****************
+
+- 顶板AW336A TOP V1.0的板框尺寸及IO接口信息如下图表所示。顶板采用2个2.54mm的2*10P排针和底板相连。开发者可将顶板单独作为模块，另外设计功能底板进行方案开发。
+
+- AW336A TOP V1.0板框尺寸及IO接口:
+
+.. figure:: imgs/bd57_io.png
+        :alt:
+
+
+- 顶板IO_Interface功能列表:
+
+.. figure:: imgs/bd57_io_map.png
+        :alt:

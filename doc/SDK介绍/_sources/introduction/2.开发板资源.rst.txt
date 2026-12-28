@@ -1,0 +1,60 @@
+开发板资源
+************
+
+AW33N_App Develop V1开发板有如下软硬件资源:
+
+- SYSTEM
+
+•	32 bit CPU160MHz
+•   Support MATH/AES128
+•   Support cache
+•   On-chip SRAM 56kbyte(share Cache 4k)
+•   Support MPU
+•   Support UDMA
+•   Built-In Flash
+•   24MHz crystal oscillator
+•   Dedicated PLL
+•   Low jitter low power 32kHz RC oscillator
+
+- Peripherals 
+
+•   1x Full speed USB
+•   1 x Lowerpower UART
+•   4 x Multi-function 32bit timer
+•   1 x Advance Multi-function 16bit timer
+•   3 x UART interface
+•   1 x llC Master/Slave interface
+•   2 x SPl Master/Slave interface
+•   1 x QDEC
+•   1 x RAND64
+•   1 x 10bit ADC(13 Channels)
+•   13 x GPI0 Support function remapping
+•   2 x Light strip controller
+
+
+- Bluetooth
+
+•	BLE6.0(DN 332415)
+•   Support Channel Sounding PBR/RTT
+•   Support AoA Transmit
+•   Support long range BLE
+•   Support private 2.4G
+•   Maximum transmitting power 10dBm
+•   Transmit peak current 10mA @ 0dBm
+•   Receive peak current 10mA
+•   BLE ADV avgerage current 14uA @ 2s
+•   BLE Connection avgerage current 14uA @ 1s
+
+
+
+- 应用场景
+
+•   遥控器
+•   自拍器 
+•   抖音器
+•   鼠标
+•   USB适配器
+•   蓝牙模组
+•   普通MCU
+•   防丢器
+•   价格标签和其他多样化的物联网产品

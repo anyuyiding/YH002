@@ -1,0 +1,11 @@
+.. _debug_chapter:
+
+调试方式
+################
+
+本章节主要对开发中与软件调试相关问题常用方法进行描述。
+
+.. toctree::
+   :maxdepth: 1
+
+   printf_debug.rst

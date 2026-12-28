@@ -1,0 +1,4 @@
+开发板相关文档
+***************
+
+-  `AW33N_App Develop 开发板原理图 <https://gitee.com/Jieli-Tech/fw-AW31N_BLE_SDK/tree/master/doc/AW31N_%E5%8E%9F%E7%90%86%E5%9B%BE/AW31N%E5%BC%80%E5%8F%91%E6%9D%BF%E5%8E%9F%E7%90%86%E5%9B%BE>`_ 

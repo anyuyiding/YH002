@@ -1,0 +1,13 @@
+.. _preparation:
+
+开发准备说明
+############
+
+.. toctree::
+   :maxdepth: 1
+
+   hardware.rst
+   usb_updater.rst
+   log_test.rst
+   debug.rst
+   

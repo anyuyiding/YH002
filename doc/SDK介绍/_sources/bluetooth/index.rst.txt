@@ -1,0 +1,13 @@
+蓝牙说明
+################
+
+
+- AW33N为 ``单模BLE芯片``  ，下列针对蓝牙协议、应用接口进行说明。
+ - 支持单模V6.0版本
+ - 支持FCC和BQB认证
+
+.. toctree::
+   :maxdepth: 1
+
+   bt_api.rst
+   bt_profeil.rst

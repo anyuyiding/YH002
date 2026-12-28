@@ -1,0 +1,8 @@
+进入下载模式
+*************
+
+.. note::
+	默认下载代码可使用强制升级工具进行下载代码，请保证工具固件更新到最新版本。
+
+-  强制升级工具下载（ `杰理科技强制升级工具使用说明 <https://doc.zh-jieli.com/Tools/zh-cn/dev_tools/forced_upgrade/index.html>`_ ）:
+

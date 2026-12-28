@@ -1,0 +1,9 @@
+.. _start_frame:
+
+APP 开发流
+*******************
+
+消息处理机制
+------------
+
+- AW33N SDK 为用户提供一种消息处理机制，系统各个功能组件会发出事件通知用户，用户只需在while中获取对应的msg消息，即可完成相应的开发，使用方法请参考： `消息与事件 <https://doc.zh-jieli.com/AW30/zh-cn/master/msg_and_event/msg_and_event.html#>`_ 。

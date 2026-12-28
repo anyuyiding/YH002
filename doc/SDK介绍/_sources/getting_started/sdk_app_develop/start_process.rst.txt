@@ -1,0 +1,9 @@
+.. _start_process:
+
+SDK启动流程
+*******************
+
+- AW33N_SDK 的启动流程参考如下
+
+    .. figure:: /getting_started/sdk_app_develop/image/image01_01.png
+        :alt:

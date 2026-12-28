@@ -1,0 +1,6 @@
+.. _environmental_install:
+
+开发环境安装说明
+################
+
+本文档主要是协助用户快速搭建在 Windows 下的第三方集成开发环境 CodeBlocks 和杰理的编译工具链 jl_toolchain ，来完成 AW33N 的 MCU 相关软件开发工作。 `开发环境安装说明 <https://doc.zh-jieli.com/Tools/zh-cn/dev_tools/dev_env/index.html#>`_

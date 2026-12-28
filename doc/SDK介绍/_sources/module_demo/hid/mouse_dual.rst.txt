@@ -1,0 +1,36 @@
+双模鼠标
+********************
+
+功能暂不支持
+
+- 标准的蓝牙鼠标，支持蓝牙 CLASSIC，蓝牙 BLE 和 2.4G 模式。 
+- 蓝牙鼠标支持 windows 系统，mac 系统、安卓系统、ios 系统连接。 
+- 支持的板级：br25、bd19 支持的芯片：AC6363F、AC6369F
+
+双模鼠标case使用
+===================
+
+- 使用快捷键Alt + g 打开app_config.h，配置CONFIG_APP_KEYFOB使能
+
+ .. code-block:: c
+
+  //app case 选择,只选1,要配置对应的board_config.h  
+  #define CONFIG_APP_MOUSE_DUAL                  1//同时开双模
+
+- 使用快捷键Alt + g 打开board_config.h，板级选择CONFIG_BOARD_AC6321A_MOUSE
+  
+ .. code-block:: c
+
+  //#define CONFIG_BOARD_AC632N_DEMO       // CONFIG_APP_KEYBOARD,CONFIG_APP_PAGE_TURNER  
+   #define CONFIG_BOARD_AC6321A_MOUSE  // CONFIG_APP_MOUSE  
+  // #define CONFIG_BOARD_AC6328A_KEYFOB     // CONFIG_APP_KEYFOB  
+
+- 编译下载代码、接线、复位设备,再使用手机搜索设备进行连接。
+
+- 开发者可以准备好相应硬件并进行连接进行调试。
+
+主要代码说明
+===================
+
+- 参考单模鼠标
+

@@ -1,0 +1,12 @@
+用强制下载工具查看打印
+**********************
+
+-  设置强制下载工具具有debug功能： `杰理科技强制升级工具说明 <https://doc.zh-jieli.com/GPMCU/zh-cn/master/getting_started/preparation/usb_updater.html>`_ 
+
+-  配置强制下载工具当虚拟串口使用： `杰理科技强制升级工具虚拟串口使用 <https://doc.zh-jieli.com/Tools/zh-cn/dev_tools/forced_upgrade/virtual_serial.html>`_ 
+
+.. note:: 
+
+
+   以下是GIF动图提供参考，下列演示中是把强制下载工具外壳去掉展示：
+      .. figure:: imgs/test.gif

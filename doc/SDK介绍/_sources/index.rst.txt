@@ -1,0 +1,100 @@
+.. JL_Adapter_SDK documentation master file, created by
+   sphinx-quickstart on Wed Jun 16 08:53:25 2021.
+   You can adapt this file completely to your liking, but it should at least
+   contain the root `toctree` directive.
+
+
+.. figure:: _static/完整LOGO.png
+    :align: right
+    :figclass: align-right
+    :width: 70%
+
+
+=====================================
+  欢迎使用杰理AW33 开源项目文档
+=====================================
+
+本开源项目文档由杰理官方推出，以杰理 AW33 系列开发板为例为用户提供完整的杰理体系介绍，从开发环境搭建/硬件环境准备/软件开发指南/常见问题汇总等一系列文档帮助开发者快速，顺利地使用杰理芯片进行方案开发。同时还对开发过程的 :ref:`常见问题<faq>` 提供支持。
+
+
+.. toctree::
+   :maxdepth: 1
+   :caption: 入门开发
+   :numbered:
+
+   introduction/1.开发板概述.rst
+   introduction/2.芯片特点.rst
+   introduction/3.系统框图.rst
+   introduction/4.功能框图.rst
+   introduction/5.核心板IO功能图表.rst
+   introduction/6.扩展使用指南.rst
+   introduction/8.开发板申请链接.rst
+
+
+.. toctree::
+   :maxdepth: 1
+   :caption: 快速入门
+   :numbered:
+
+   getting_started/preparation/index
+   getting_started/environmental_install/index
+   getting_started/project_download/index
+   getting_started/sdk_app_develop/index
+   getting_started/code_debug/index
+
+.. toctree::
+   :maxdepth: 1
+   :caption: 工程模板
+   :numbered:
+
+   module_demo/index.rst
+   module_demo/hid/index.rst
+   module_demo/spple/index.rst
+
+.. toctree::
+    :maxdepth: 1
+    :caption: 驱动:
+    :numbered:
+
+    driver/peripheral/index.rst
+
+.. toctree::
+    :maxdepth: 1
+    :caption: 蓝牙:
+    :numbered:
+
+    bluetooth/index.rst
+
+.. toctree::
+    :maxdepth: 1
+    :caption: 系统记忆:
+    :numbered:
+
+    sys_memory/sys_memory.rst
+
+.. toctree::
+    :maxdepth: 1
+    :caption: 升级:
+    :numbered:
+
+    update/update_main.rst
+    update/update_structure/update_ota_strcuture.md
+    update/testbox_update/testbox_update.rst
+    update/ota_update/phone_ota_update_slave/ota_update_slave.md
+
+
+.. toctree::
+   :maxdepth: 1
+   :caption: 其他
+
+   other/dut/index.rst
+   other/lowpower/index.rst
+   other/quick_start/quick_start_aw31.md
+   other/flash_protect/index.rst
+   other/faq/index.rst
+   other/community/index.rst
+   other/version/index.rst
+   other/copyright/index.rst
+   other/disclaimer/index.rst
+   other/about/index.rst
+
