@@ -6,9 +6,6 @@
 <div align="center">
 
 
-[English](./README-en.md) · [文档中心](https://doc.zh-jieli.com/AW33/zh-cn/master/index.html) · [SDK 版本历史](https://doc.zh-jieli.com/AW33/zh-cn/master/other/version/index.html) · [报告问题](https://gitee.com/Jieli-Tech/fw-AW33N_BLE_SDK/issues)
-
-</div>
 
 ---
 
@@ -259,12 +256,9 @@ make aw33n_transfer -j`nproc`
 4. **选择固件**：选择编译生成的 `.hex` 文件
 5. **开始烧录**：点击下载按钮，等待烧录完成
 
-> **⚠️ 注意**：烧录前请确保 USB 升级工具正确连接且目标板已进入编程模式。
-> 详细的 INI 配置（apps/app/post_build/bd**/flash/isd_config_ini.c）说明请参考：[下载脚本配置文档](https://doc.zh-jieli.com/Tools/zh-cn/mass_prod_tools/common_function/index.html)
 
 ### 8.2 OTA 升级
 
-支持单备份和双备份蓝牙 OTA 升级，详见：[OTA 开发文档](https://doc.zh-jieli.com/AW33/zh-cn/master/update/update_main.html)
 
 ---
 
@@ -288,7 +282,6 @@ apps/demo/hid/config/
 
 ## 十三、免责声明
 
-`fw-AW33N_BLE_SDK` 支持 AW33N 系列芯片开发。AW33N 系列芯片支持通用蓝牙常见应用，可作为开发、评估、样品及量产使用，对应 SDK 版本请见 [Tags](https://github.com/Jieli-Tech/fw-AW33N_BLE_SDK/tags) 和 [Releases](https://gitee.com/Jieli-Tech/fw-AW33N_BLE_SDK/tags)。
 
 ---
 
