@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>单模鼠标 &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../spple/index.html">3. TRANSFER DEMO说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../driver/peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">单模鼠标</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="id1">
+<h1>单模鼠标<a class="headerlink" href="#id1" title="Permalink to this heading"></a></h1>
+<p>功能暂不支持。</p>
+<ul class="simple">
+<li><p>标准的蓝牙BLE鼠标</p></li>
+<li><p>蓝牙鼠标支持 windows 系统，mac 系统、安卓系统、ios 系统连接。</p></li>
+</ul>
+<section id="case">
+<h2>单模鼠标case使用<a class="headerlink" href="#case" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>使用快捷键Alt + g 打开app_config.h，配置CONFIG_APP_MOUSE_SINGLE使能</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//app case 选择,只选1,要配置对应的board_config.h</span>
+<span class="cp">#define CONFIG_APP_MOUSE_SINGLE        1</span><span class="c1">//单模切换 需搭配CONFIG_BOARD_AW313A_MOUSE板级</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ul class="simple">
+<li><p>使用快捷键Alt + g 打开board_config.h，板级选择CONFIG_BOARD_AW313A_MOUSE</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="w"> </span><span class="c1">// #define CONFIG_BOARD_AW31N_DEMO</span>
+<span class="c1">// #define CONFIG_BOARD_AW31A_RC</span>
+<span class="cp">#define CONFIG_BOARD_AW313A_MOUSE</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ul>
+<li><p>按照 :<a class="reference internal" href="index.html#module-demo"><span class="std std-ref">HID DEMO说明</span></a> 编译下载代码、接线(接线参考下列)、复位设备,再使用手机搜索设备进行连接。</p>
+<blockquote>
+<div><p>KEY: key接线需要打开”board_aw313a_mouse_cfg.h”查看IO key接线。</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//*********************************************************************************//</span>
+<span class="c1">//                                 iokey 配置                                      //</span>
+<span class="c1">//*********************************************************************************//</span>
+<span class="cp">#define KEY_IO_EN                                 ENABLE                  </span><span class="c1">//&lt;IO按键使能</span>
+<span class="cp">#define MOUSE_KEY_SCAN_MODE                 ENABLE_THIS_MOUDLE</span>
+
+<span class="cp">#define KEY_LK_VAL          BIT(0)   </span><span class="c1">//1</span>
+<span class="cp">#define KEY_RK_VAL          BIT(1)   </span><span class="c1">//2</span>
+<span class="cp">#define KEY_HK_VAL          BIT(2)   </span><span class="c1">//4</span>
+<span class="cp">#define KEY_FB_VAL          BIT(3)   </span><span class="c1">//8</span>
+<span class="cp">#define KEY_BB_VAL          BIT(4)  </span><span class="c1">//16</span>
+<span class="cp">#define KEY_CPI_VAL         BIT(5)  </span><span class="c1">//32</span>
+
+<span class="cp">#define KEY_LK_RK_VAL       (KEY_LK_VAL | KEY_RK_VAL)             </span><span class="c1">//3</span>
+<span class="cp">#define KEY_LK_HK_VAL       (KEY_LK_VAL | KEY_HK_VAL)             </span><span class="c1">//5</span>
+<span class="cp">#define KEY_RK_HK_VAL       (KEY_RK_VAL | KEY_HK_VAL)             </span><span class="c1">//6</span>
+<span class="cp">#define KEY_LK_RK_HK_VAL    (KEY_LK_VAL | KEY_RK_VAL | KEY_HK_VAL)</span><span class="c1">//7</span>
+
+<span class="cp">#define TCFG_IOKEY_MOUSE_LK_PORT                      IO_PORTA_11</span>
+<span class="cp">#define TCFG_IOKEY_MOUSE_RK_PORT                      IO_PORTA_08</span>
+<span class="cp">#define TCFG_IOKEY_MOUSE_HK_PORT                      IO_PORTA_10</span>
+<span class="cp">#define TCFG_IOKEY_MOUSE_CPI_PORT                     IO_PORTA_09</span>
+</pre></div>
+</div>
+<p>code switch： 打开”board_aw313a_mouse_cfg.h”查看编码开关接线</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//*********************************************************************************//</span>
+<span class="c1">//                                  code switch配置                                //</span>
+<span class="c1">//*********************************************************************************//</span>
+<span class="cp">#define TCFG_CODE_SWITCH_ENABLE                   ENABLE_THIS_MOUDLE</span>
+<span class="cp">#define TCFG_CODE_SWITCH_A_PHASE_PORT             IO_PORTA_07</span>
+<span class="cp">#define TCFG_CODE_SWITCH_B_PHASE_PORT             IO_PORTA_06</span>
+</pre></div>
+</div>
+<p>optical mouse sensor： 打开”board_aw313a_mouse_cfg.h”查看鼠标位移传感器接线</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//*********************************************************************************//</span>
+<span class="c1">//                                  optical mouse sensor配置                       //</span>
+<span class="c1">//*********************************************************************************//</span>
+<span class="cp">#define TCFG_OMSENSOR_ENABLE</span>
+<span class="cp">#define TCFG_HAL3205_EN                           ENABLE</span>
+
+<span class="cp">#define TCFG_OPTICAL_SENSOR_SCLK_PORT             IO_PORTA_04</span>
+<span class="cp">#define TCFG_OPTICAL_SENSOR_DATA_PORT             IO_PORTA_05</span>
+<span class="cp">#define TCFG_OPTICAL_SENSOR_INT_PORT              IO_PORTA_02</span>
+
+<span class="cp">#define OPTICAL_SENSOR_SAMPLE_PERIOD              3 </span><span class="c1">//ms</span>
+</pre></div>
+</div>
+</div></blockquote>
+</li>
+<li><p>开发者可以准备好相应硬件并进行连接进行调试。（demo默认使用AW313鼠标demo板进行开发使用,上电后长按左键+右键两秒开启广播既可进行连接配对）</p></li>
+</ul>
+</section>
+<section id="id2">
+<h2>主要代码说明<a class="headerlink" href="#id2" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>支持进入软关机，可用 IO 触发唤醒（board_aw313a_mouse.c）</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cm">/************************** SOFTOFF IO PROTECT****************************/</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">gpio_config_soft_poweroff</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">PORT_TABLE</span><span class="p">(</span><span class="n">g</span><span class="p">);</span>
+<span class="cp">#if KEY_IO_EN</span>
+<span class="w">    </span><span class="n">PORT_PROTECT</span><span class="p">(</span><span class="n">TCFG_IOKEY_MOUSE_LK_PORT</span><span class="p">);</span>
+<span class="w">    </span><span class="n">PORT_PROTECT</span><span class="p">(</span><span class="n">TCFG_IOKEY_MOUSE_RK_PORT</span><span class="p">);</span>
+<span class="w">    </span><span class="n">PORT_PROTECT</span><span class="p">(</span><span class="n">TCFG_IOKEY_MOUSE_HK_PORT</span><span class="p">);</span>
+<span class="w">    </span><span class="n">PORT_PROTECT</span><span class="p">(</span><span class="n">TCFG_IOKEY_MOUSE_CPI_PORT</span><span class="p">);</span>
+<span class="cp">#endif</span>
+
+<span class="cp">#ifdef TCFG_OMSENSOR_ENABLE</span>
+<span class="w">    </span><span class="n">PORT_PROTECT</span><span class="p">(</span><span class="n">TCFG_OPTICAL_SENSOR_SCLK_PORT</span><span class="p">);</span>
+<span class="w">    </span><span class="n">PORT_PROTECT</span><span class="p">(</span><span class="n">TCFG_OPTICAL_SENSOR_DATA_PORT</span><span class="p">);</span>
+<span class="cp">#endif</span>
+<span class="w">    </span><span class="n">__port_init</span><span class="p">((</span><span class="n">u32</span><span class="p">)</span><span class="n">gpio_config</span><span class="p">);</span>
+<span class="p">}</span>
+<span class="cm">/************************** SOFTOFF IO PROTECT****************************/</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ul class="simple">
+<li><p>定时发送数据函数（app_mouse.c）</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm">*  \brief     鼠标发数函数</span>
+<span class="cm">*</span>
+<span class="cm">*  \param      [in]</span>
+<span class="cm">*</span>
+<span class="cm">*  \return</span>
+<span class="cm">*</span>
+<span class="cm">*  \note</span>
+<span class="cm">*/</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">mouse_timer_handler</span><span class="p">(</span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">priv</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">mouse_info</span><span class="p">.</span><span class="n">mouse_is_paired</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">button_send_flag</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">wheel_send_flag</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">log_info_hexdump</span><span class="p">((</span><span class="kt">uint8_t</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="o">&amp;</span><span class="n">mouse_first_packet</span><span class="p">.</span><span class="n">data</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">mouse_first_packet</span><span class="p">.</span><span class="n">data</span><span class="p">));</span>
+<span class="w">        </span><span class="n">ble_hid_data_send</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="o">&amp;</span><span class="n">mouse_first_packet</span><span class="p">.</span><span class="n">data</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">mouse_first_packet</span><span class="p">.</span><span class="n">data</span><span class="p">));</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">button_send_flag</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">button_send_flag</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">wheel_send_flag</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">wheel_send_flag</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="w">            </span><span class="n">mouse_first_packet</span><span class="p">.</span><span class="n">data</span><span class="p">[</span><span class="n">WHEEL_IDX</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">sensor_send_flag</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="cm">/* log_info_hexdump((uint8_t *)&amp;mouse_second_packet.data, sizeof(mouse_second_packet.data)); */</span>
+<span class="w">        </span><span class="n">ble_hid_data_send</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="o">&amp;</span><span class="n">mouse_second_packet</span><span class="p">.</span><span class="n">data</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">mouse_second_packet</span><span class="p">.</span><span class="n">data</span><span class="p">));</span>
+<span class="w">        </span><span class="n">memset</span><span class="p">((</span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="o">&amp;</span><span class="n">mouse_second_packet</span><span class="p">.</span><span class="n">data</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">mouse_second_packet</span><span class="p">.</span><span class="n">data</span><span class="p">));</span>
+<span class="w">        </span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">sensor_send_flag</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ul class="simple">
+<li><p>mouse sensor数据更新函数（app_mouse.c）</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="w">  </span><span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm">*  \brief      更新gsensor位置</span>
+<span class="cm">*</span>
+<span class="cm">*  \param      [in] event:事件 x：x轴值 y：y轴值</span>
+<span class="cm">*</span>
+<span class="cm">*  \return</span>
+<span class="cm">*</span>
+<span class="cm">*  \note</span>
+<span class="cm">*/</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">mouse_optical_sensor_event</span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">event</span><span class="p">,</span><span class="w"> </span><span class="n">s16</span><span class="w"> </span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">s16</span><span class="w"> </span><span class="n">y</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">static</span><span class="w"> </span><span class="n">s16</span><span class="w"> </span><span class="n">delta_x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="n">delta_y</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">sensor_send_flag</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">delta_x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="n">delta_y</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(((</span><span class="n">delta_x</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">x</span><span class="p">)</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mi">-2047</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="p">((</span><span class="n">delta_x</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">x</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">2047</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(((</span><span class="n">delta_y</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">y</span><span class="p">)</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mi">-2047</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="p">((</span><span class="n">delta_y</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">y</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="mi">2047</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">y</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+
+<span class="w">        </span><span class="c1">//坐标调整</span>
+<span class="w">        </span><span class="n">delta_x</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="p">(</span><span class="o">-</span><span class="n">y</span><span class="p">);</span>
+<span class="w">        </span><span class="n">delta_y</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="p">(</span><span class="n">x</span><span class="p">);</span>
+
+<span class="w">        </span><span class="n">mouse_second_packet</span><span class="p">.</span><span class="n">data</span><span class="p">[</span><span class="n">SENSOR_XLSB_IDX</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">delta_x</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="mh">0xFF</span><span class="p">;</span>
+<span class="w">        </span><span class="n">mouse_second_packet</span><span class="p">.</span><span class="n">data</span><span class="p">[</span><span class="n">SENSOR_YLSB_XMSB_IDX</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">((</span><span class="n">delta_y</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">4</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="mh">0xF0</span><span class="p">)</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="p">((</span><span class="n">delta_x</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="mi">8</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="mh">0x0F</span><span class="p">);</span>
+<span class="w">        </span><span class="n">mouse_second_packet</span><span class="p">.</span><span class="n">data</span><span class="p">[</span><span class="n">SENSOR_YMSB_IDX</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">delta_y</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="mi">4</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="mh">0xFF</span><span class="p">;</span>
+
+<span class="w">        </span><span class="cm">/* log_info(&quot;x = %d.\ty = %d.\n&quot;, event-&gt;u.axis.x, event-&gt;u.axis.y); */</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">sensor_send_flag</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ul class="simple">
+<li><p>mouse 滚轮数据更新函数（app_mouse.c）</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm">*  \brief      更新鼠标滚轮器值</span>
+<span class="cm">*</span>
+<span class="cm">*  \param      [in] event:code_sw事件</span>
+<span class="cm">*</span>
+<span class="cm">*  \return</span>
+<span class="cm">*</span>
+<span class="cm">*  \note</span>
+<span class="cm">*/</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">mouse_code_sw_event_handler</span><span class="p">(</span><span class="k">struct</span><span class="w"> </span><span class="nc">sys_event</span><span class="w"> </span><span class="o">*</span><span class="n">event</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">static</span><span class="w"> </span><span class="n">s8</span><span class="w"> </span><span class="n">sw_val</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">wheel_send_flag</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">sw_val</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">codesw</span><span class="p">.</span><span class="n">event</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">sw_val</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">codesw</span><span class="p">.</span><span class="n">value</span><span class="p">;</span>
+<span class="w">        </span><span class="n">mouse_first_packet</span><span class="p">.</span><span class="n">data</span><span class="p">[</span><span class="n">WHEEL_IDX</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">-</span><span class="n">sw_val</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">wheel_send_flag</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ul class="simple">
+<li><p>mouse 按键控制函数（app_mouse.c）</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">mouse_key_event_handler</span><span class="p">(</span><span class="k">struct</span><span class="w"> </span><span class="nc">sys_event</span><span class="w"> </span><span class="o">*</span><span class="n">event</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event</span><span class="o">-&gt;</span><span class="n">arg</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="p">(</span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">DEVICE_EVENT_FROM_KEY</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;key_value = %d.</span><span class="se">\t</span><span class="s">event_type = %d.</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">key</span><span class="p">.</span><span class="n">value</span><span class="p">,</span><span class="w"> </span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">key</span><span class="p">.</span><span class="n">event</span><span class="p">);</span>
+
+<span class="w">        </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">event_type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">key</span><span class="p">.</span><span class="n">event</span><span class="p">;</span>
+
+<span class="w">        </span><span class="c1">// cpi选择</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">key</span><span class="p">.</span><span class="n">value</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_CPI_VAL</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">event_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_LONG</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">mouse_cpi_mode</span><span class="o">++</span><span class="p">;</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mouse_cpi_mode</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="p">(</span><span class="k">sizeof</span><span class="p">(</span><span class="n">mouse_cpi_value_table</span><span class="p">)</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="kt">uint16_t</span><span class="p">)))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">mouse_cpi_mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="cp">#ifdef TCFG_OMSENSOR_ENABLE</span>
+<span class="w">            </span><span class="n">optical_mouse_sensor_set_cpi</span><span class="p">(</span><span class="n">mouse_cpi_value_table</span><span class="p">[</span><span class="n">mouse_cpi_mode</span><span class="p">]);</span>
+<span class="cp">#endif</span>
+<span class="w">            </span><span class="k">return</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+
+<span class="w">        </span><span class="c1">// left+right键, 长按数秒进入</span>
+<span class="cp">#if (DOUBLE_KEY_HOLD_PAIR)</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="mi">3</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">key</span><span class="p">.</span><span class="n">value</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">event_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_LONG</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;pair_start:double key6 hold:%d&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">mouse_double_key_long_cnt</span><span class="p">);</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">++</span><span class="n">mouse_double_key_long_cnt</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="n">DOUBLE_KEY_HOLD_CNT</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">mouse_bt_pair_start</span><span class="p">();</span>
+<span class="w">                </span><span class="n">mouse_double_key_long_cnt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="cp">#if TEST_MOUSE_SIMULATION_ENABLE</span>
+<span class="w">                </span><span class="n">mouse_test_ctrl</span><span class="p">();</span>
+<span class="cp">#endif</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">            </span><span class="k">return</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">mouse_double_key_long_cnt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="cp">#endif</span>
+
+<span class="w">        </span><span class="n">mouse_first_packet</span><span class="p">.</span><span class="n">data</span><span class="p">[</span><span class="n">BUTTONS_IDX</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_CLICK</span><span class="w"> </span><span class="o">||</span><span class="w"> </span>\
+<span class="w">            </span><span class="n">event_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_LONG</span><span class="w"> </span><span class="o">||</span><span class="w"> </span>\
+<span class="w">            </span><span class="n">event_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_HOLD</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">mouse_first_packet</span><span class="p">.</span><span class="n">data</span><span class="p">[</span><span class="n">BUTTONS_IDX</span><span class="p">]</span><span class="w"> </span><span class="o">|=</span><span class="w"> </span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">key</span><span class="p">.</span><span class="n">value</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">button_send_flag</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">button_send_flag</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</section>
+<section id="case-aw313demo">
+<h2>case默认应用资源（默认使用AW313鼠标demo板）<a class="headerlink" href="#case-aw313demo" title="Permalink to this heading"></a></h2>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>demo默认占用外设资源如下，具体可以查看<code class="docutils literal notranslate"><span class="pre">board_aw313a_mouse_cfg.h</span></code></p>
+</div>
+<p>I/O口占用情况</p>
+<blockquote>
+<div><table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>PA口 I/O</p></th>
+<th class="head"><p>默认占用情况</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>IODP</p></td>
+<td><p>默认打印UART0引脚</p></td>
+</tr>
+<tr class="row-odd"><td><p>PA2</p></td>
+<td><p>mouse sensor唤醒口</p></td>
+</tr>
+<tr class="row-even"><td><p>PA4</p></td>
+<td><p>mouse sensor iic scl口</p></td>
+</tr>
+<tr class="row-odd"><td><p>PA5</p></td>
+<td><p>mouse sensor iic sda口</p></td>
+</tr>
+<tr class="row-even"><td><p>PA6</p></td>
+<td><p>TCFG_CODE_SWITCH_B_PHASE_PORT</p></td>
+</tr>
+<tr class="row-odd"><td><p>PA7</p></td>
+<td><p>TCFG_CODE_SWITCH_A_PHASE_PORT</p></td>
+</tr>
+<tr class="row-even"><td><p>PA8</p></td>
+<td><p>TCFG_IOKEY_MOUSE_RK_PORT</p></td>
+</tr>
+<tr class="row-odd"><td><p>PA9</p></td>
+<td><p>TCFG_IOKEY_MOUSE_CPI_PORT</p></td>
+</tr>
+<tr class="row-even"><td><p>PA10</p></td>
+<td><p>TCFG_IOKEY_MOUSE_HK_PORT</p></td>
+</tr>
+<tr class="row-odd"><td><p>PA11</p></td>
+<td><p>TCFG_IOKEY_MOUSE_LK_PORT</p></td>
+</tr>
+</tbody>
+</table>
+</div></blockquote>
+<p>硬件定时器占用情况</p>
+<blockquote>
+<div><table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>定时器</p></th>
+<th class="head"><p>默认占用情况</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>TIMER0</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+<tr class="row-odd"><td><p>TIMER1</p></td>
+<td><p>用作mouse sensor采集数据</p></td>
+</tr>
+<tr class="row-even"><td><p>TIMER2</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+<tr class="row-odd"><td><p>TIMER3</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+</tbody>
+</table>
+</div></blockquote>
+<p>串口占用情况</p>
+<blockquote>
+<div><table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>串口</p></th>
+<th class="head"><p>默认占用情况</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>UART0</p></td>
+<td><p>SDK打印</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART1</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+<tr class="row-even"><td><p>UART2</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+</tbody>
+</table>
+</div></blockquote>
+</section>
+<section id="id3">
+<h2>case默认应用功能现象<a class="headerlink" href="#id3" title="Permalink to this heading"></a></h2>
+<p>（默认使用AW313鼠标demo板）</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>操作</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>左键+右键长按2s，进入配对模式</p></td>
+</tr>
+<tr class="row-odd"><td><p>左，中、右键</p></td>
+</tr>
+<tr class="row-even"><td><p>DPI切换键</p></td>
+</tr>
+<tr class="row-odd"><td><p>滑轮</p></td>
+</tr>
+<tr class="row-even"><td><p>鼠标移动回包率最高到133</p></td>
+</tr>
+<tr class="row-odd"><td><p>鼠标连续使用时是否稳定工作</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

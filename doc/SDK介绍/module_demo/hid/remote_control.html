@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>hid遥控器 &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../spple/index.html">3. TRANSFER DEMO说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../driver/peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">hid遥控器</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="hid">
+<h1>hid遥控器<a class="headerlink" href="#hid" title="Permalink to this heading"></a></h1>
+<p>功能暂不支持。</p>
+<ul class="simple">
+<li><p>本案例为基于 HID 的遥控设备，可以用来媒体播放，上下曲暂停音量的控制，支持BLE工作模式。</p></li>
+<li><p>并且添加了遥控器的红外控制功能，可以通过红外遥控器控制海信电视开机，音量等功能。需要搭配遥控器样机使用</p></li>
+</ul>
+<section id="hidcase">
+<h2>hid遥控器case使用<a class="headerlink" href="#hidcase" title="Permalink to this heading"></a></h2>
+<ol class="arabic simple">
+<li><p>先配置板级（apps/demo/hid/board/bd47/board config.h）</p></li>
+</ol>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#ifndef BOARD_CONFIG_H</span>
+<span class="cp">#define BOARD_CONFIG_H</span>
+
+<span class="c1">// #define CONFIG_BOARD_AW31N_DEMO</span>
+<span class="cp">#define CONFIG_BOARD_AW31A_RC</span>
+<span class="c1">// #define CONFIG_BOARD_AW313A_MOUSE</span>
+
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;board_aw31n_demo_cfg.h&quot;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;board_aw312a_rc_cfg.h&quot;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;board_aw313a_mouse_cfg.h&quot;</span>
+
+<span class="cp">#endif</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ol class="arabic simple" start="2">
+<li><p>配置app选择：在工程代码中找到对应的文件(apps/demo/hid/include/app_config.h)进行APP选择</p></li>
+</ol>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//app case 选择,只选1,要配置对应的board_config.h</span>
+<span class="cp">#define CONFIG_APP_KEYBOARD                 0</span><span class="c1">//hid按键 ,default case</span>
+<span class="cp">#define CONFIG_APP_KEYFOB                   0</span><span class="c1">//自拍器,</span>
+<span class="cp">#define CONFIG_APP_MOUSE_SINGLE             0</span><span class="c1">//单模切换 需搭配CONFIG_BOARD_AW313A_MOUSE板级</span>
+<span class="cp">#define CONFIG_APP_KEYPAGE                  0</span><span class="c1">//翻页器</span>
+<span class="cp">#define CONFIG_APP_REMOTE_CONTROL           1</span><span class="c1">//遥控器，需搭配CONFIG_BOARD_AW31A_RC板级</span>
+<span class="cp">#define CONFIG_APP_IDLE                     0</span><span class="c1">//IDLE</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ol class="arabic simple" start="3">
+<li><p>配置io按键，矩阵按键，红外IO口</p></li>
+</ol>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//*********************************************************************************//</span>
+<span class="c1">//                                 iokey 配置                                      //</span>
+<span class="c1">//*********************************************************************************//</span>
+<span class="cp">#define KEY_IO_EN                           ENABLE                  </span><span class="c1">//&lt;IO按键使能</span>
+<span class="cp">#define MOUSE_KEY_SCAN_MODE                 DISABLE_THIS_MOUDLE</span>
+
+<span class="cp">#define TCFG_IOKEY_CONNECT_WAY                      ONE_PORT_TO_LOW         </span><span class="c1">//按键一端接低电平一端接IO</span>
+<span class="cp">#define TCFG_IOKEY_POWER_ONE_PORT                   IO_PORTA_11             </span><span class="c1">//IO按键端口</span>
+<span class="cp">#define TCFG_IOKEY_POWER_ONE_PORT_VALUE             0x0A                     </span><span class="c1">//power port键值</span>
+
+
+<span class="c1">//*********************************************************************************//</span>
+<span class="c1">//                                 matrix key 配置                                 //</span>
+<span class="c1">//*********************************************************************************//</span>
+<span class="cp">#define KEY_MATRIX_EN                       ENABLE</span>
+<span class="cp">#define MATRIX_KEY_ROW1                     IO_PORTA_00</span>
+<span class="cp">#define MATRIX_KEY_ROW2                     IO_PORTA_01</span>
+<span class="cp">#define MATRIX_KEY_ROW3                     IO_PORTA_02</span>
+
+<span class="cp">#define MATRIX_KEY_ROL1                     IO_PORTA_08</span>
+<span class="cp">#define MATRIX_KEY_ROL2                     IO_PORTA_09</span>
+<span class="cp">#define MATRIX_KEY_ROL3                     IO_PORTA_04</span>
+
+<span class="c1">//*********************************************************************************//</span>
+<span class="c1">//                                 irkey 配置                                      //</span>
+<span class="c1">//*********************************************************************************//</span>
+<span class="cp">#define TCFG_IR_ENABLE                      ENABLE</span>
+<span class="cp">#define IR_KEY_IO                                   IO_PORTA_10</span>
+<span class="cp">#define IR_WORK_FRQ                         38000</span>
+<span class="cp">#define IR_WORK_DUTY                        5000</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ul class="simple">
+<li><p>编译下载代码、接线、复位设备,再使用手机搜索设备进行连接。</p></li>
+<li><p>开发者可以操作板子上面的按键去控制手机：媒体播放，上下曲暂停音量的控制（需要打开手机的播歌软件）（蓝牙控制）。</p></li>
+<li><p>同时可以测试红外遥控器控制海信电视开机，音量等功能（红外控制）。</p></li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>若出现无法进行：媒体播放，上下曲暂停音量的控制。开发者应该确保手机蓝牙是否正常连接。</p>
+</div>
+</section>
+<section id="id1">
+<h2>主要代码说明<a class="headerlink" href="#id1" title="Permalink to this heading"></a></h2>
+<ul>
+<li><p>根据不同的按键值和按键类型，进行数据发送。部分发送函数入下（app_remote_control.c）：</p>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">const</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">hidrc_ir_cmd_tab</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="c1">// 红外cmd码表,匹配海信电视</span>
+<span class="w">    </span><span class="mh">0x14</span><span class="p">,</span><span class="w"> </span><span class="c1">// menu</span>
+<span class="w">    </span><span class="mh">0x16</span><span class="p">,</span><span class="w"> </span><span class="c1">// up</span>
+<span class="w">    </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">    </span><span class="cm">/* 0x19, // left */</span>
+<span class="w">    </span><span class="cm">/* 0x18, // right */</span>
+<span class="w">    </span><span class="mh">0x43</span><span class="p">,</span><span class="w"> </span><span class="c1">// vol down</span>
+<span class="w">    </span><span class="mh">0x15</span><span class="p">,</span><span class="w"> </span><span class="c1">// confirm</span>
+<span class="w">    </span><span class="mh">0x44</span><span class="p">,</span><span class="w"> </span><span class="c1">// vol up</span>
+<span class="w">    </span><span class="mh">0x48</span><span class="p">,</span><span class="w"> </span><span class="c1">// return</span>
+<span class="w">    </span><span class="mh">0x17</span><span class="p">,</span><span class="w"> </span><span class="c1">// down</span>
+<span class="w">    </span><span class="mh">0x94</span><span class="p">,</span><span class="w"> </span><span class="c1">// main page</span>
+<span class="w">    </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">    </span><span class="mh">0x0d</span><span class="p">,</span><span class="w"> </span><span class="c1">// power</span>
+<span class="p">};</span>
+
+
+<span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm">*  \brief     发送红外数据</span>
+<span class="cm">*</span>
+<span class="cm">*  \param      [in]cmd：操作码 is_long:是否持续发送</span>
+<span class="cm">*</span>
+<span class="cm">*  \return</span>
+<span class="cm">*</span>
+<span class="cm">*  \note</span>
+<span class="cm">*/</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="cp">#if TCFG_IR_ENABLE</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">hidrc_send_ir_key</span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">cmd</span><span class="p">,</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">is_long</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">ir_encode_tx</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="n">cmd</span><span class="p">,</span><span class="w"> </span><span class="n">is_long</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">hidrc_ir_key_deal</span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">key_value</span><span class="p">,</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">key_type</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="c1">// ir test</span>
+<span class="w">    </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">cmd</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">hidrc_ir_cmd_tab</span><span class="p">[</span><span class="n">key_value</span><span class="p">];</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">cmd</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="c1">// use ble control if connected,except power cmd</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">cmd</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">IR_POWER_CMD_VALUE</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">ble_hid_is_connected</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">key_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_CLICK</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">hidrc_send_ir_key</span><span class="p">(</span><span class="n">cmd</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">key_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_HOLD</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">hidrc_send_ir_key</span><span class="p">(</span><span class="n">cmd</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">key_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_UP</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">ir_encode_repeat_stop</span><span class="p">();</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+<span class="cp">#endif</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm">*  \brief      按键处理</span>
+<span class="cm">*</span>
+<span class="cm">*  \param      [in]</span>
+<span class="cm">*</span>
+<span class="cm">*  \return</span>
+<span class="cm">*</span>
+<span class="cm">*  \note</span>
+<span class="cm">*/</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">hidrc_app_key_deal_test</span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">key_type</span><span class="p">,</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">key_value</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">uint16_t</span><span class="w"> </span><span class="n">key_msg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint16_t</span><span class="w"> </span><span class="n">key_msg_up</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+
+<span class="cp">#if TCFG_IR_ENABLE</span>
+<span class="w">    </span><span class="n">hidrc_ir_key_deal</span><span class="p">(</span><span class="n">key_value</span><span class="p">,</span><span class="w"> </span><span class="n">key_type</span><span class="p">);</span>
+<span class="cp">#endif</span>
+
+<span class="cp">#if TCFG_LED_ENABLE</span>
+<span class="w">    </span><span class="n">led_operate</span><span class="p">(</span><span class="n">LED_KEY_UP</span><span class="p">);</span>
+<span class="cp">#endif</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">key_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_CLICK</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">key_msg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">hidrc_click_table</span><span class="p">[</span><span class="n">key_value</span><span class="p">];</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">key_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_HOLD</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">key_msg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">hidrc_hold_table</span><span class="p">[</span><span class="n">key_value</span><span class="p">];</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">key_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_UP</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;key_up_val = %02x</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">key_value</span><span class="p">);</span>
+<span class="w">        </span><span class="n">ble_hid_data_send</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="o">&amp;</span><span class="n">key_msg_up</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">);</span>
+<span class="w">        </span><span class="k">return</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">key_msg</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;key_msg = %02x</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">key_msg</span><span class="p">);</span>
+<span class="w">        </span><span class="n">ble_hid_data_send</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="o">&amp;</span><span class="n">key_msg</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">);</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">KEY_EVENT_HOLD</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">key_type</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">ble_hid_data_send</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="o">&amp;</span><span class="n">key_msg_up</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="k">return</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">key_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_DOUBLE_CLICK</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">key_value</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">TCFG_ADKEY_VALUE1</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ble_hid_is_connected</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">le_hogp_disconnect</span><span class="p">();</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="n">le_hogp_set_pair_allow</span><span class="p">();</span>
+<span class="w">        </span><span class="k">return</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">key_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_TRIPLE_CLICK</span>
+<span class="w">        </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="p">(</span><span class="n">key_value</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">TCFG_ADKEY_VALUE3</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">key_value</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">TCFG_ADKEY_VALUE0</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">hidrc_set_soft_poweroff</span><span class="p">();</span>
+<span class="w">        </span><span class="k">return</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</div></blockquote>
+</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>以上代码为红外发送和按键发送的函数，通过不同的按键值发送不同的蓝牙包和红外控制码，开发者可以根据自己的需求进行修改。</p>
+</div>
+</section>
+<section id="case-yk1la-aw312a-v1-1-demo">
+<h2>case默认应用资源（默认使用YK1LA AW312A V1.1 遥控器DEMO板）<a class="headerlink" href="#case-yk1la-aw312a-v1-1-demo" title="Permalink to this heading"></a></h2>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>demo默认占用外设资源如下，具体可以查看<code class="docutils literal notranslate"><span class="pre">board_aw312a_rc_cfg.h</span></code></p>
+</div>
+<p>I/O口占用情况</p>
+<blockquote>
+<div><table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>PA口 I/O</p></th>
+<th class="head"><p>默认占用情况</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>IODP</p></td>
+<td><p>默认打印UART0引脚</p></td>
+</tr>
+<tr class="row-odd"><td><p>PA0</p></td>
+<td><p>MATRIX_KEY_ROW1</p></td>
+</tr>
+<tr class="row-even"><td><p>PA1</p></td>
+<td><p>MATRIX_KEY_ROW2</p></td>
+</tr>
+<tr class="row-odd"><td><p>PA2</p></td>
+<td><p>MATRIX_KEY_ROW3</p></td>
+</tr>
+<tr class="row-even"><td><p>PA3</p></td>
+<td><p>LED1</p></td>
+</tr>
+<tr class="row-odd"><td><p>PA4</p></td>
+<td><p>MATRIX_KEY_ROL3</p></td>
+</tr>
+<tr class="row-even"><td><p>PA8</p></td>
+<td><p>MATRIX_KEY_ROL1</p></td>
+</tr>
+<tr class="row-odd"><td><p>PA9</p></td>
+<td><p>MATRIX_KEY_ROL2</p></td>
+</tr>
+<tr class="row-even"><td><p>PA10</p></td>
+<td><p>IRKEY</p></td>
+</tr>
+<tr class="row-odd"><td><p>PA11</p></td>
+<td><p>IOKEY1</p></td>
+</tr>
+</tbody>
+</table>
+</div></blockquote>
+<p>硬件定时器占用情况</p>
+<blockquote>
+<div><table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>定时器</p></th>
+<th class="head"><p>默认占用情况</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>TIMER0</p></td>
+<td><p>红外发送pwm波定时器（仅在开启红外功能）</p></td>
+</tr>
+<tr class="row-odd"><td><p>TIMER1</p></td>
+<td><p>红外发送定时器（仅在开启红外功能）</p></td>
+</tr>
+<tr class="row-even"><td><p>TIMER2</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+<tr class="row-odd"><td><p>TIMER3</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+</tbody>
+</table>
+</div></blockquote>
+<p>串口占用情况</p>
+<blockquote>
+<div><table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>串口</p></th>
+<th class="head"><p>默认占用情况</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>UART0</p></td>
+<td><p>SDK打印</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART1</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+<tr class="row-even"><td><p>UART2</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+</tbody>
+</table>
+</div></blockquote>
+</section>
+<section id="case">
+<h2>case默认应用功能现象<a class="headerlink" href="#case" title="Permalink to this heading"></a></h2>
+<p>（默认使用YK1LA AW312A V1.1 遥控器DEMO板）</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>操作</p></th>
+<th class="head"><p>现象结果</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>蓝牙按键控制静音</p></td>
+<td><p>控制手机音乐静音</p></td>
+</tr>
+<tr class="row-odd"><td><p>蓝牙按键控制上</p></td>
+<td><p>上一首歌曲</p></td>
+</tr>
+<tr class="row-even"><td><p>蓝牙按键控制下</p></td>
+<td><p>下一首歌曲</p></td>
+</tr>
+<tr class="row-odd"><td><p>蓝牙按键控制确认</p></td>
+<td><p>播放/暂停</p></td>
+</tr>
+<tr class="row-even"><td><p>蓝牙按键控制音量+（可长按控制）</p></td>
+<td><p>控制音量</p></td>
+</tr>
+<tr class="row-odd"><td><p>蓝牙按键控制音量-（可长按控制）</p></td>
+<td><p>控制音量</p></td>
+</tr>
+<tr class="row-even"><td><p>红外按键控制（配合海信电视测试）电源</p></td>
+<td><p>正确控制电视</p></td>
+</tr>
+<tr class="row-odd"><td><p>红外按键控制（配合海信电视测试）菜单</p></td>
+<td><p>正确控制电视</p></td>
+</tr>
+<tr class="row-even"><td><p>红外按键控制（配合海信电视测试）菜单按
+三下进入软关机，（除左，右按键任意按键可以唤醒）</p></td>
+<td><p>正确控制电视</p></td>
+</tr>
+<tr class="row-odd"><td><p>红外按键控制（配合海信电视测试）上</p></td>
+<td><p>正确控制电视</p></td>
+</tr>
+<tr class="row-even"><td><p>红外按键控制（配合海信电视测试）下</p></td>
+<td><p>正确控制电视</p></td>
+</tr>
+<tr class="row-odd"><td><p>红外按键控制（配合海信电视测试）确认</p></td>
+<td><p>正确控制电视</p></td>
+</tr>
+<tr class="row-even"><td><p>红外
+按键控制（配合海信电视测试）音量-（可长按控制）</p></td>
+<td><p>正确控制电视</p></td>
+</tr>
+<tr class="row-odd"><td><p>红外
+按键控制（配合海信电视测试）音量+（可长按控制）</p></td>
+<td><p>正确控制电视</p></td>
+</tr>
+<tr class="row-even"><td><p>红外按键控制（配合海信电视测试）主页</p></td>
+<td><p>正确控制电视</p></td>
+</tr>
+<tr class="row-odd"><td><p>红外按键控制（配合海信电视测试）返回</p></td>
+<td><p>正确控制电视</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

@@ -1,0 +1,13 @@
+.. _certification:
+
+官方认证
+########
+ 
+蓝牙官方认证
+************
+
+低功耗蓝牙Link Layer 层和Host 协议栈均支持蓝牙6.0版本实现
+
+- Core v6.0 `QDID 222830 <https://launchstudio.bluetooth.com/ListingDetails/193923>`_ 
+
+

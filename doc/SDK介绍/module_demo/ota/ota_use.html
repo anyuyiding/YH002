@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OTA使用说明 &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../hid/index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../spple/index.html">3. TRANSFER DEMO说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../driver/peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">OTA使用说明</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="ota">
+<h1>OTA使用说明<a class="headerlink" href="#ota" title="Permalink to this heading"></a></h1>
+<ul class="simple">
+<li><p>测试盒OTA升级介绍</p></li>
+</ul>
+<blockquote>
+<div><ul class="simple">
+<li><p>AC632N默认支持通过杰理蓝牙测试盒进行BLE或者EDR链路的OTA升级，方便用户在开发阶段对不方便有线升级的样机进行固件更新，或者在量产阶段进行批量升级。有关杰理蓝牙测试盒的使用及相关升级操作说明，详见  <a class="reference external" href="https://doc.zh-jieli.com/Tools/zh-cn/mass_prod_tools/testbox_1tuo2/index.html">测试盒使用说明</a> 。</p></li>
+</ul>
+</div></blockquote>
+<ul class="simple">
+<li><p>APP OTA升级介绍</p></li>
+</ul>
+<blockquote>
+<div><ul>
+<li><p>AC632N 可选支持APP OTA升级，SDK提供通过JL_RCSP协议与APP交互完成OTA的demo流程。用户可以直接参考JL_RCSP协议相关文档和手机APP OTA外接库说明，将APP OTA功能集成到用户自家APP中。APP OTA功能方便对已市场的产品进行远程固件推送升级，以此修复已知问题或支持新功能。</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>目前APP升级支持 BLE模式，EDR暂不支持。</p>
+</div>
+</li>
+</ul>
+</div></blockquote>
+<section id="ota-app-ble">
+<h2>OTA-APP升级（BLE）<a class="headerlink" href="#ota-app-ble" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>SDK工程相关配置</p></li>
+</ul>
+<blockquote>
+<div><ul>
+<li><p>板级头文件必须使能BLE模块功能，才能使用升级功能。</p>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define TCFG_USER_BLE_ENABLE                      1   </span><span class="c1">//BLE功能使能</span>
+</pre></div>
+</div>
+</div></blockquote>
+</li>
+<li><p>在对应板级配置文件 xxx_global_build_cfg.h 中打开 CONFIG_APP_OTA_ENABLE配置</p>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define CONFIG_DOUBLE_BANK_ENABLE               1       </span><span class="c1">//单双备份选择(若打开了改宏,FLASH结构变为双备份结构，适用于接入第三方协议的OTA， PS: JL-OTA同样支持双备份升级, 需要根据实际FLASH大小同时配置CONFIG_FLASH_SIZE)</span>
+<span class="cp">#define CONFIG_APP_OTA_ENABLE                   1       </span><span class="c1">//是否支持RCSP升级(JL-OTA)</span>
+<span class="cp">#define CONFIG_UPDATE_JUMP_TO_MASK              0    </span><span class="c1">//配置升级到loader的方式0为直接reset,1为跳转(适用于芯片电源由IO口KEEP住的方案,需要注意检查跳转前是否将使用DMA的硬件模块全部关闭)</span>
+</pre></div>
+</div>
+</div></blockquote>
+</li>
+<li><p>生成的升级文件为 update.ufw，将其放在手机 APP 对应的文件目录中，连接蓝牙，选择文件后点击开始升级即可。</p></li>
+</ul>
+</div></blockquote>
+<ul class="simple">
+<li><p>打开APP升级，需要修改ini的话需要在 <code class="docutils literal notranslate"><span class="pre">cpu/bd19/tools/bluetooth/app_ota</span></code> 下修改，如果未打开APP升级，则修改 <code class="docutils literal notranslate"><span class="pre">cpu/bd19/tools/bluetooth/standard</span></code> 下的ini配置。对应生成的升级文件ufw也在对应的目录下。</p></li>
+<li><p>手机端工具</p></li>
+</ul>
+<blockquote>
+<div><ul class="simple">
+<li><p>安卓端开发说明：详见tools目录下Android_杰理OTA外接库开发说明。</p></li>
+<li><p>IOS端开发说明： 详见tools目录下IOS_杰理OTA外接库开发说明。</p></li>
+</ul>
+</div></blockquote>
+</section>
+<section id="id2">
+<h2>自定义单/双线串口升级介绍<a class="headerlink" href="#id2" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>在 app_config.h 中打开 USER_UART_UPDATE_ENABLE 配置</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define USER_UART_UPDATE_ENABLE 0 </span><span class="c1">//是否支持自定义串口升级</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ul class="simple">
+<li><p>在 app_config.h 中，对收/发 IO 进行配置，如果收/发都配置为同一 IO 口，则当前就是单线串口升级。</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define UART_UPDATE_RX_PORT IO_PORTA_02 </span><span class="c1">//设置 PA2 为接收口</span>
+<span class="cp">#define UART_UPDATE_TX_PORT IO_PORTA_03 </span><span class="c1">//设置 PA3 为接收口</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ul class="simple">
+<li><p>如果样机之间需要进行串口升级的话，则需要配置当前的角色，即配置主机/从机，假如配置为主机则需要发送符合 《杰理串口升级规范》协议的数据让从机进行升级流程。AC63N 默认是配置为从机</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define UART_UPDATE_ROLE UART_UPDATE_SLAVE </span><span class="c1">//主机对应的宏是 UART_UPDATE_MASTER</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ul class="simple">
+<li><p>SDK 目前支持的上位机是 1 拖 8 烧录工具(V3.1.8 以上版本)。</p></li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

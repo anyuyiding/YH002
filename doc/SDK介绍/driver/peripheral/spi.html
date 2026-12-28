@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1.7. SPI &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="1.8. irflt_decoder" href="irflt_decoder.html" />
+    <link rel="prev" title="1.6. IIC" href="iic.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/hid/index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/spple/index.html">3. TRANSFER DEMO说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">1. 外设驱动</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="gpio.html">1.1. GPIO</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gptimer.html">1.2. gptimer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gpadc.html">1.3. gpadc</a></li>
+<li class="toctree-l2"><a class="reference internal" href="uart.html">1.4. UART</a></li>
+<li class="toctree-l2"><a class="reference internal" href="lpuart.html">1.5. LPUART</a></li>
+<li class="toctree-l2"><a class="reference internal" href="iic.html">1.6. IIC</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">1.7. SPI</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#id1">1.7.1. 硬件spi基本接口</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#get-hw-spi-config">1.7.1.1. get_hw_spi_config</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#spi-open">1.7.1.2. spi_open</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#spi-deinit">1.7.1.3. spi_deinit</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#spi-suspend">1.7.1.4. spi_suspend</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#spi-resume">1.7.1.5. spi_resume</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#spi-set-bit-mode">1.7.1.6. spi_set_bit_mode</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#spi-set-baud">1.7.1.7. spi_set_baud</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#spi-get-baud">1.7.1.8. spi_get_baud</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#spi-set-ie">1.7.1.9. spi_set_ie</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#spi-get-pending">1.7.1.10. spi_get_pending</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#spi-clear-pending">1.7.1.11. spi_clear_pending</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#spi-send-byte">1.7.1.12. spi_send_byte</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#spi-recv-byte">1.7.1.13. spi_recv_byte</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#spi-send-recv-byte">1.7.1.14. spi_send_recv_byte</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#spi-dma-recv">1.7.1.15. spi_dma_recv</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#spi-dma-send">1.7.1.16. spi_dma_send</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="#id2">1.7.2. 硬件spi主从机中断接口</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#spi-byte-transmit-for-isr">1.7.2.1. spi_byte_transmit_for_isr</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#spi-buf-transmit-for-isr">1.7.2.2. spi_buf_transmit_for_isr</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#spi-dma-transmit-for-isr">1.7.2.3. spi_dma_transmit_for_isr</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#hw-spix-irq-change-callback">1.7.2.4. hw_spix_irq_change_callback</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#hw-spix-get-isr-status">1.7.2.5. hw_spix_get_isr_status</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#hw-spix-clear-isr-len">1.7.2.6. hw_spix_clear_isr_len</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#hw-spix-get-isr-len">1.7.2.7. hw_spix_get_isr_len</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#hw-spix-slave-get-dma-len">1.7.2.8. hw_spix_slave_get_dma_len</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="#id3">1.7.3. 示例</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="irflt_decoder.html">1.8. irflt_decoder</a></li>
+<li class="toctree-l2"><a class="reference internal" href="key.html">1.9. key</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rtc.html">1.10. RTC</a></li>
+<li class="toctree-l2"><a class="reference internal" href="unmask_irq.html">1.11. unmask_irq</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="index.html"><span class="section-number">1. </span>外设驱动</a></li>
+      <li class="breadcrumb-item active"><span class="section-number">1.7. </span>SPI</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="spi">
+<h1><span class="section-number">1.7. </span>SPI<a class="headerlink" href="#spi" title="Permalink to this heading"></a></h1>
+<p>硬件SPI接口，spi0被系统占用，不可使用。硬件spi时钟源是lsb，分频：1~256。每个spi配一个dma，不能同时双向dma。</p>
+<p>spi模式：主从；dma半双工；位宽1,2,4；四种位流；时钟极性，采样极性可配</p>
+<section id="id1">
+<h2><span class="section-number">1.7.1. </span>硬件spi基本接口<a class="headerlink" href="#id1" title="Permalink to this heading"></a></h2>
+<section id="get-hw-spi-config">
+<h3><span class="section-number">1.7.1.1. </span>get_hw_spi_config<a class="headerlink" href="#get-hw-spi-config" title="Permalink to this heading"></a></h3>
+<p>为兼容旧接口新增，功能：获取硬件spi配置结构体。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">struct</span><span class="w"> </span><span class="nc">spi_platform_data</span><span class="w"> </span><span class="o">*</span><span class="n">get_hw_spi_config</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">);</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>返回值</p></td>
+<td><p>硬件spi配置信息</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="spi-open">
+<h3><span class="section-number">1.7.1.2. </span>spi_open<a class="headerlink" href="#spi-open" title="Permalink to this heading"></a></h3>
+<p>初始化硬件spi。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">int</span><span class="w"> </span><span class="nf">spi_open</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">,</span><span class="w"> </span><span class="n">spi_hardware_info</span><span class="w"> </span><span class="o">*</span><span class="n">spi_info</span><span class="p">);</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>spi_info</p></td>
+<td><p>硬件spi配置信息</p></td>
+</tr>
+<tr class="row-odd"><td><p>返回值</p></td>
+<td><p>返回执行状态:0：ok；&lt;0：error</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+<p>示例：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">struct</span><span class="w"> </span><span class="nc">spi_platform_data</span><span class="w"> </span><span class="n">spix_p_data_test</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="p">.</span><span class="n">port</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="c1">// 未用到的io配置为0xff</span>
+<span class="w">        </span><span class="n">IO_PORTC_00</span><span class="p">,</span><span class="w"> </span><span class="c1">//clk any io</span>
+<span class="w">        </span><span class="n">IO_PORTC_01</span><span class="p">,</span><span class="w"> </span><span class="c1">//do  any io</span>
+<span class="w">        </span><span class="n">IO_PORTC_02</span><span class="p">,</span><span class="w"> </span><span class="c1">//di  any io</span>
+<span class="w">        </span><span class="n">IO_PORTC_03</span><span class="p">,</span><span class="w"> </span><span class="c1">//d2  any io</span>
+<span class="w">        </span><span class="n">IO_PORTC_04</span><span class="p">,</span><span class="w"> </span><span class="c1">//d3  any io</span>
+<span class="w">        </span><span class="mh">0xff</span><span class="p">,</span><span class="w">        </span><span class="c1">//cs  (主机不操作cs)</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="w">    </span><span class="p">.</span><span class="n">role</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">SPI_ROLE_MASTER</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">SPI_MODE_UNIDIR_2BIT</span><span class="p">,</span><span class="c1">//SPI_MODE_BIDIR_1BIT,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">bit_mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">SPI_FIRST_BIT_MSB</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">cpol</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="c1">//clk level in idle state:0:low,  1:high</span>
+<span class="w">    </span><span class="p">.</span><span class="n">cpha</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="c1">//sampling edge:0:first,  1:second</span>
+<span class="w">    </span><span class="p">.</span><span class="n">ie_en</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="c1">//ie enbale:0:disable,  1:enable</span>
+<span class="w">    </span><span class="p">.</span><span class="n">spi_isr_callback</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">NULL</span><span class="p">,</span><span class="w">  </span><span class="c1">//spi isr callback</span>
+<span class="w">    </span><span class="p">.</span><span class="n">clk</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mf">1000000L</span><span class="p">,</span>
+<span class="p">};</span>
+
+<span class="c1">//init</span>
+<span class="kt">int</span><span class="w"> </span><span class="n">ret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">spi_open</span><span class="p">(</span><span class="n">spi</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">spix_p_data_test</span><span class="p">);</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ret</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">log_error</span><span class="p">(</span><span class="s">&quot;spi init error(%d)!&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">ret</span><span class="p">);</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</section>
+<section id="spi-deinit">
+<h3><span class="section-number">1.7.1.3. </span>spi_deinit<a class="headerlink" href="#spi-deinit" title="Permalink to this heading"></a></h3>
+<p>关闭硬件spi，释放io为高阻状态，关闭crossbar映射。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">spi_deinit</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">);</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>返回值</p></td>
+<td><p>无</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="spi-suspend">
+<h3><span class="section-number">1.7.1.4. </span>spi_suspend<a class="headerlink" href="#spi-suspend" title="Permalink to this heading"></a></h3>
+<p>挂起硬件spi，关闭io及spi。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">spi_suspend</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">);</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>返回值</p></td>
+<td><p>无</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="spi-resume">
+<h3><span class="section-number">1.7.1.5. </span>spi_resume<a class="headerlink" href="#spi-resume" title="Permalink to this heading"></a></h3>
+<p>恢复硬件spi，还原io状态到初始化状态。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">spi_resume</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">);</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>返回值</p></td>
+<td><p>无</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="spi-set-bit-mode">
+<h3><span class="section-number">1.7.1.6. </span>spi_set_bit_mode<a class="headerlink" href="#spi-set-bit-mode" title="Permalink to this heading"></a></h3>
+<p>设置或改变spi位宽工作模式，初始化对应的io，不会注销已经初始化的io。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">spi_set_bit_mode</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">,</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="n">spi_mode</span><span class="w"> </span><span class="n">mode</span><span class="p">);</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>mode</p></td>
+<td><p>位宽模式，详见枚举enum spi_mode</p></td>
+</tr>
+<tr class="row-odd"><td><p>返回值</p></td>
+<td><p>无</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="spi-set-baud">
+<h3><span class="section-number">1.7.1.7. </span>spi_set_baud<a class="headerlink" href="#spi-set-baud" title="Permalink to this heading"></a></h3>
+<p>设置或改变硬件spi通信频率。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">int</span><span class="w"> </span><span class="nf">spi_set_baud</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">,</span><span class="w"> </span><span class="n">u32</span><span class="w"> </span><span class="n">baud</span><span class="p">);</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>baud</p></td>
+<td><p>频率，单位hz</p></td>
+</tr>
+<tr class="row-odd"><td><p>返回值</p></td>
+<td><p>执行状态：&lt;0：error；0：ok</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="spi-get-baud">
+<h3><span class="section-number">1.7.1.8. </span>spi_get_baud<a class="headerlink" href="#spi-get-baud" title="Permalink to this heading"></a></h3>
+<p>获取硬件spi当前频率。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">u32</span><span class="w"> </span><span class="nf">spi_get_baud</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">);</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>返回值</p></td>
+<td><p>频率，单位hz</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="spi-set-ie">
+<h3><span class="section-number">1.7.1.9. </span>spi_set_ie<a class="headerlink" href="#spi-set-ie" title="Permalink to this heading"></a></h3>
+<p>仅配置硬件spi中断使能位，不注册中断回调函数。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">spi_set_ie</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">en</span><span class="p">);</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>en</p></td>
+<td><p>中断状态：1：使能；0：关闭</p></td>
+</tr>
+<tr class="row-odd"><td><p>返回值</p></td>
+<td><p>无</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="spi-get-pending">
+<h3><span class="section-number">1.7.1.10. </span>spi_get_pending<a class="headerlink" href="#spi-get-pending" title="Permalink to this heading"></a></h3>
+<p>获取硬件spi中断标志。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">u8</span><span class="w"> </span><span class="nf">spi_get_pending</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">);</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>返回值</p></td>
+<td><p>中断标志：1：被置位；0：无</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="spi-clear-pending">
+<h3><span class="section-number">1.7.1.11. </span>spi_clear_pending<a class="headerlink" href="#spi-clear-pending" title="Permalink to this heading"></a></h3>
+<p>清除硬件spi中断标志。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">spi_clear_pending</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">);</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>返回值</p></td>
+<td><p>无</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="spi-send-byte">
+<h3><span class="section-number">1.7.1.12. </span>spi_send_byte<a class="headerlink" href="#spi-send-byte" title="Permalink to this heading"></a></h3>
+<p>硬件spi主机模式cpu发送一个byte数据，返回发送状态，阻塞发送，会一直等spi发送完成。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">int</span><span class="w"> </span><span class="nf">spi_send_byte</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">byte</span><span class="p">);</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>byte</p></td>
+<td><p>待发送的数据</p></td>
+</tr>
+<tr class="row-odd"><td><p>返回值</p></td>
+<td><p>执行状态：&lt;0：error；0：ok</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="spi-recv-byte">
+<h3><span class="section-number">1.7.1.13. </span>spi_recv_byte<a class="headerlink" href="#spi-recv-byte" title="Permalink to this heading"></a></h3>
+<p>硬件spi主机模式cpu接收一个byte数据，返回接收的数据，阻塞接收，会一直等spi接收完成。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">u8</span><span class="w"> </span><span class="nf">spi_recv_byte</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="o">*</span><span class="n">err</span><span class="p">);</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>err</p></td>
+<td><p>返回错误信息，若err为非空指针，0 成功，&lt; 0 失败，若为空指针，忽略</p></td>
+</tr>
+<tr class="row-odd"><td><p>返回值</p></td>
+<td><p>接收的数据</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="spi-send-recv-byte">
+<h3><span class="section-number">1.7.1.14. </span>spi_send_recv_byte<a class="headerlink" href="#spi-send-recv-byte" title="Permalink to this heading"></a></h3>
+<p>硬件spi主机模式cpu全双工通信，同时发送并接收一个byte数据，返回接收的数据，阻塞接收，会一直等spi完成。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">u8</span><span class="w"> </span><span class="nf">spi_send_recv_byte</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">byte</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="o">*</span><span class="n">err</span><span class="p">);</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>byte</p></td>
+<td><p>待发送的数据</p></td>
+</tr>
+<tr class="row-odd"><td><p>err</p></td>
+<td><p>返回错误信息，若err为非空指针，0 成功，&lt; 0 失败，若为空指针，忽略</p></td>
+</tr>
+<tr class="row-even"><td><p>返回值</p></td>
+<td><p>接收的数据</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="spi-dma-recv">
+<h3><span class="section-number">1.7.1.15. </span>spi_dma_recv<a class="headerlink" href="#spi-dma-recv" title="Permalink to this heading"></a></h3>
+<p>硬件spi主机模式使用dma接收指定长度的数据，阻塞模式，一直等待spi接收完成。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">int</span><span class="w"> </span><span class="nf">spi_dma_recv</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">,</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">buf</span><span class="p">,</span><span class="w"> </span><span class="n">u32</span><span class="w"> </span><span class="n">len</span><span class="p">);</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>buf</p></td>
+<td><p>接收缓存buf</p></td>
+</tr>
+<tr class="row-odd"><td><p>len</p></td>
+<td><p>接收长度</p></td>
+</tr>
+<tr class="row-even"><td><p>返回值</p></td>
+<td><p>接收的数据长度：=len：成功；其他值：失败</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="spi-dma-send">
+<h3><span class="section-number">1.7.1.16. </span>spi_dma_send<a class="headerlink" href="#spi-dma-send" title="Permalink to this heading"></a></h3>
+<p>硬件spi主机模式dma发送指定长度的数据，阻塞模式，一直等待spi发送完成。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">int</span><span class="w"> </span><span class="nf">spi_dma_send</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">buf</span><span class="p">,</span><span class="w"> </span><span class="n">u32</span><span class="w"> </span><span class="n">len</span><span class="p">);</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>buf</p></td>
+<td><p>发送缓存buf</p></td>
+</tr>
+<tr class="row-odd"><td><p>len</p></td>
+<td><p>发送长度</p></td>
+</tr>
+<tr class="row-even"><td><p>返回值</p></td>
+<td><p>发送的数据长度：=len：成功；其他值：失败</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+</section>
+<section id="id2">
+<h2><span class="section-number">1.7.2. </span>硬件spi主从机中断接口<a class="headerlink" href="#id2" title="Permalink to this heading"></a></h2>
+<section id="spi-byte-transmit-for-isr">
+<h3><span class="section-number">1.7.2.1. </span>spi_byte_transmit_for_isr<a class="headerlink" href="#spi-byte-transmit-for-isr" title="Permalink to this heading"></a></h3>
+<p>硬件spi收发一个byte数据，单向或全双工模式，无返回值，不会等spi发送完成，可用于中断, 适用主从。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">spi_byte_transmit_for_isr</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">tx_byte</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="o">*</span><span class="n">rx_byte</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">rw</span><span class="p">);</span><span class="c1">//rw:1-rx; 0-tx</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>tx_byte</p></td>
+<td><p>待发送的数据</p></td>
+</tr>
+<tr class="row-odd"><td><p>rx_byte</p></td>
+<td><p>待发接收的数据的地址</p></td>
+</tr>
+<tr class="row-even"><td><p>rw</p></td>
+<td><p>收发控制。0：发送或全双工；1：接收</p></td>
+</tr>
+<tr class="row-odd"><td><p>返回值</p></td>
+<td><p>无</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="spi-buf-transmit-for-isr">
+<h3><span class="section-number">1.7.2.2. </span>spi_buf_transmit_for_isr<a class="headerlink" href="#spi-buf-transmit-for-isr" title="Permalink to this heading"></a></h3>
+<p>硬件spi收发len个byte数据，单向或全双工模式，无返回值，不会等spi发送完成，可用于中断, 适用主从。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">spi_buf_transmit_for_isr</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="o">*</span><span class="n">tx_buf</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="o">*</span><span class="n">rx_buf</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">len</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">rw</span><span class="p">);</span><span class="c1">//rw:1-rx; 0-tx</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>tx_buf</p></td>
+<td><p>待发送的数据的地址</p></td>
+</tr>
+<tr class="row-odd"><td><p>rx_buf</p></td>
+<td><p>待发接收的数据的地址</p></td>
+</tr>
+<tr class="row-even"><td><p>len</p></td>
+<td><p>收发长度</p></td>
+</tr>
+<tr class="row-odd"><td><p>rw</p></td>
+<td><p>收发控制。0：发送或全双工；1：接收</p></td>
+</tr>
+<tr class="row-even"><td><p>返回值</p></td>
+<td><p>无</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="spi-dma-transmit-for-isr">
+<h3><span class="section-number">1.7.2.3. </span>spi_dma_transmit_for_isr<a class="headerlink" href="#spi-dma-transmit-for-isr" title="Permalink to this heading"></a></h3>
+<p>硬件spi dma发送或接收指定长度的数据，不会等待spi操作完成，半双工，可用于中断, 适用主从。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">spi_dma_transmit_for_isr</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">,</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">buf</span><span class="p">,</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">len</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">rw</span><span class="p">);</span><span class="c1">//rw:1-rx; 0-tx</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>buf</p></td>
+<td><p>发送或接收缓存buf地址</p></td>
+</tr>
+<tr class="row-odd"><td><p>len</p></td>
+<td><p>发送或接收长度</p></td>
+</tr>
+<tr class="row-even"><td><p>rw</p></td>
+<td><p>收发控制。0：发送；1：接收</p></td>
+</tr>
+<tr class="row-odd"><td><p>返回值</p></td>
+<td><p>无</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="hw-spix-irq-change-callback">
+<h3><span class="section-number">1.7.2.4. </span>hw_spix_irq_change_callback<a class="headerlink" href="#hw-spix-irq-change-callback" title="Permalink to this heading"></a></h3>
+<p>切换中断回调函数。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">hw_spix_irq_change_callback</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">,</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="n">spi_isr_callback_f</span><span class="p">)(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">,</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="n">hw_spi_isr_status</span><span class="w"> </span><span class="n">sta</span><span class="p">));</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>spi_isr_callback_f</p></td>
+<td><p>中断回调函数或NULL</p></td>
+</tr>
+<tr class="row-odd"><td><p>返回值</p></td>
+<td><p>无</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="hw-spix-get-isr-status">
+<h3><span class="section-number">1.7.2.5. </span>hw_spix_get_isr_status<a class="headerlink" href="#hw-spix-get-isr-status" title="Permalink to this heading"></a></h3>
+<p>获取硬件spi主机或从机byte或dma收发状态，并清除收发状态（只用于中断模式）。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">enum</span><span class="w"> </span><span class="n">hw_spi_isr_status</span><span class="w"> </span><span class="nf">hw_spix_get_isr_status</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">);</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>返回值</p></td>
+<td><p>收发状态：详见枚举</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="hw-spix-clear-isr-len">
+<h3><span class="section-number">1.7.2.6. </span>hw_spix_clear_isr_len<a class="headerlink" href="#hw-spix-clear-isr-len" title="Permalink to this heading"></a></h3>
+<p>每包数据前清空收发长,在通信中间调用,会导致数据长不准（只用于中断模式）。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">hw_spix_clear_isr_len</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">);</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>返回值</p></td>
+<td><p>无</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="hw-spix-get-isr-len">
+<h3><span class="section-number">1.7.2.7. </span>hw_spix_get_isr_len<a class="headerlink" href="#hw-spix-get-isr-len" title="Permalink to this heading"></a></h3>
+<p>主机或从机且开中断模式下：获取硬件spibyte或dma收发长度（只用于中断模式）。返回带符号数据，符号表示dma(-)还是byte(+)，数据表示长度，结合hw_spix_get_isr_status可知是接收还是发送</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">int</span><span class="w"> </span><span class="nf">hw_spix_get_isr_len</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">);</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>返回值</p></td>
+<td><p>收发长度（符号表示dma(-)还是byte(+)，数据表示长度）</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="hw-spix-slave-get-dma-len">
+<h3><span class="section-number">1.7.2.8. </span>hw_spix_slave_get_dma_len<a class="headerlink" href="#hw-spix-slave-get-dma-len" title="Permalink to this heading"></a></h3>
+<p>从机且不开中断模式下：获取硬件spi dma收发长度（dma未完成获取当前已传输个数）。返回带符号数据，符号表示dma(-)，数据表示长度，不能区分收发。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">int</span><span class="w"> </span><span class="nf">hw_spix_slave_get_dma_len</span><span class="p">(</span><span class="n">hw_spi_dev</span><span class="w"> </span><span class="n">spi</span><span class="p">);</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>spi</p></td>
+<td><p>硬件spi索引号0~n</p></td>
+</tr>
+<tr class="row-even"><td><p>返回值</p></td>
+<td><p>收发长度（符号表示dma(-)，数据表示长度）</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+</section>
+<section id="id3">
+<h2><span class="section-number">1.7.3. </span>示例<a class="headerlink" href="#id3" title="Permalink to this heading"></a></h2>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">详见文件</span> <span class="n">spi_demo</span><span class="o">.</span><span class="n">c或spi_test</span><span class="o">.</span><span class="n">c文件</span>
+</pre></div>
+</div>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="iic.html" class="btn btn-neutral float-left" title="1.6. IIC" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="irflt_decoder.html" class="btn btn-neutral float-right" title="1.8. irflt_decoder" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3.4.4. APP - Bluetooth Dual-Mode Dongle &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="3.4.5. APP - Bluetooth AT Moudle (char)" href="at_moudle.html" />
+    <link rel="prev" title="3.4.3. APP - Nonconn_trans" href="noconn_24g.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../hid/index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">3. TRANSFER DEMO说明</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="index.html#id1">3.1. 工程介绍</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#id2">3.2. 配置使用</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#transfer">3.3. TRANSFER应用运行流程介绍</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html#case">3.4. 选择case应用</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="spp_le.html">3.4.1. APP - TRANSFER</a></li>
+<li class="toctree-l3"><a class="reference internal" href="multi.html">3.4.2. APP - Bluetooth Multi connections</a></li>
+<li class="toctree-l3"><a class="reference internal" href="noconn_24g.html">3.4.3. APP - Nonconn_trans</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">3.4.4. APP - Bluetooth Dual-Mode Dongle</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#id1">3.4.4.1. 概述</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id2">3.4.4.2. 工程配置</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id3">3.4.4.3. 主要代码说明</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#case-aw33n-demo">3.4.4.4. case默认应用资源（默认使用AW33N DEMO开发板）</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#case">3.4.4.5. case默认应用功能现象</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="at_moudle.html">3.4.5. APP - Bluetooth AT Moudle (char)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="custom_db_update.html">3.4.6. APP - Custom double update</a></li>
+<li class="toctree-l3"><a class="reference internal" href="findmy.html">3.4.7. APP - Findmy</a></li>
+<li class="toctree-l3"><a class="reference internal" href="fast_boot_soff.html">3.4.8. APP - Fast Boot Soff</a></li>
+<li class="toctree-l3"><a class="reference internal" href="google_fhn.html">3.4.9. APP - Google Fhn</a></li>
+<li class="toctree-l3"><a class="reference internal" href="apple_google_findmy.html">3.4.10. APP - Apple fmy &amp; Google fhn</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../driver/peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="index.html"><span class="section-number">3. </span>TRANSFER DEMO说明</a></li>
+      <li class="breadcrumb-item active"><span class="section-number">3.4.4. </span>APP - Bluetooth Dual-Mode Dongle</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="app-bluetooth-dual-mode-dongle">
+<h1><span class="section-number">3.4.4. </span>APP - Bluetooth Dual-Mode Dongle<a class="headerlink" href="#app-bluetooth-dual-mode-dongle" title="Permalink to this heading"></a></h1>
+<section id="id1">
+<h2><span class="section-number">3.4.4.1. </span>概述<a class="headerlink" href="#id1" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>蓝牙dongle符合USB和BLE传输标准，具有即插即用，方便实用的特点。它可用于蓝牙设备之间的数据传输，让电脑能够和周边的蓝牙设备进行无线连接和数据的通讯，自动发现和管理远程蓝牙设备、资源和服务，实现蓝牙设备之间的绑定和自动连接。</p></li>
+<li><p>蓝牙dongle支持BLE和2.4G两种连接模式；支持连接指定蓝牙名或mac地址；应用示例是连接杰理的鼠标。</p></li>
+</ul>
+<p><img alt="image-20241120160749212" src="../../_images/image-20241120160749212.png" /></p>
+</section>
+<section id="id2">
+<h2><span class="section-number">3.4.4.2. </span>工程配置<a class="headerlink" href="#id2" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>APP选择，配置<code class="docutils literal notranslate"><span class="pre">app_config.h</span></code></p></li>
+</ul>
+<p><code class="docutils literal notranslate"><span class="pre">apps/demo/transfer/include/app</span> <span class="pre">config.h</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//apps example 选择,只能选1个,要配置对应的board_config.h</span>
+<span class="cp">#define CONFIG_APP_DONGLE                 1 </span><span class="c1">//usb + 蓝牙(ble 主机),PC hid设备, 使用需要配置板级CONFIG_BOARD_AW33N_DONGLE</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>板级配置<code class="docutils literal notranslate"><span class="pre">board_config.h</span></code></p></li>
+</ul>
+<p><code class="docutils literal notranslate"><span class="pre">apps/demo/transfer/board/bd57/board_config.h</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define CONFIG_BOARD_AW33N_DONGLE</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>配置BLE或者2.4G模式，若选择2.4G配对码必须跟对方的配对码一致，改成0则是普通的ble通用dongle</p></li>
+</ul>
+<p><code class="docutils literal notranslate"><span class="pre">apps/demo/transfer/examples/dongle/app_dongle.h</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//2.4G模式: 0---ble, 非0---2.4G配对码,2.4G配对码主从需要相同</span>
+<span class="c1">// #define CFG_RF_24G_CODE_ID       (0) //32bits</span>
+<span class="cp">#define CFG_RF_24G_CODE_ID       (0xAF9A9357) </span><span class="c1">//32bits,可用void access_addr_generate(u8 *aa);生成</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>配置搜索匹配连接设备</p></li>
+</ul>
+<p><code class="docutils literal notranslate"><span class="pre">apps/demo/transfer/examples/dongle/ble_dg_central.c</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//------!!!!注意:如果是OTA升级的话,这里名字修改还需要去ota_dg_central.c修改dg_ana_remoter_name1/2</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">dg_central_test_remoter_name1</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;AW3XN_MOUSE_DUAL(BLE)&quot;</span><span class="p">;</span><span class="c1">//3模鼠标</span>
+<span class="cm">/* static const uint8_t dg_central_test_remoter_name2[] = &quot;AC897N_MX(BLE)&quot;;//鼠标 */</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">dg_central_test_remoter_name2</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;LOW_LATCY(BLE)&quot;</span><span class="p">;</span><span class="c1">//低延时从机</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>默认上电3.5秒根据信号强度rssi配对近距离的设备，若配对失败，停止搜索。回连已有的配对设备。</p></li>
+</ul>
+<p><code class="docutils literal notranslate"><span class="pre">apps/demo/transfer/examples/dongle/ble_dg_central.h</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//dongle 上电开配对管理,若配对失败,没有配对设备，停止搜索</span>
+<span class="cp">#define POWER_ON_RECONNECT_START   (1)   </span><span class="c1">// 上电先回连</span>
+<span class="cp">#define POWER_ON_SWITCH_TIME       (8000)</span><span class="c1">//unit ms,切换搜索回连周期</span>
+<span class="cp">#define MATCH_DEVICE_RSSI_LEVEL    (-50)  </span><span class="c1">//RSSI 阈值</span>
+</pre></div>
+</div>
+</section>
+<section id="id3">
+<h2><span class="section-number">3.4.4.3. </span>主要代码说明<a class="headerlink" href="#id3" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>蓝牙dongle实现文件 app_dongle.c和ble_dg_central.c，负责模块初始化、处理协议栈事件和命令数据控制发送等。</p></li>
+<li><p>HID描述符, 描述为一个鼠标,report id1是鼠标的移动和按键控制报表，report id2是用户自定义hid控制行为，适配HID鼠标应用</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//==========鼠标</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">sHIDReportDesc_mouse</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Usage Page (Generic Desktop Ctrls) - 定义了后续字段的用途范畴，这里是通用桌面控制。</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Usage (Mouse) - 指定当前设备为鼠标。</span>
+<span class="w">    </span><span class="mh">0xA1</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Collection (Application) - 开始应用层集合，标志着一个应用集合的开始。</span>
+<span class="w">    </span><span class="mh">0x85</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">//   Report ID (1) - 报告ID为1。</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">//   Usage (Pointer) - 指明是一个指针设备（在这里，是个鼠标）。</span>
+<span class="w">    </span><span class="mh">0xA1</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w">                    </span><span class="c1">//   Collection (Physical) - 开始物理集合，表示这是个物理设备。</span>
+<span class="w">    </span><span class="c1">// Buttons (5 buttons)</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x05</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Report Count (5) - 报告包含5项数据。</span>
+<span class="w">    </span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="n">MOUSE_REPORT_ID</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Report Size (1) - 每项数据大小为1位。</span>
+<span class="w">    </span><span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x09</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Usage Page (Button) - 用途页面为按钮。</span>
+<span class="w">    </span><span class="mh">0x19</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Usage Minimum (0x01) - 按钮的最小值为1（第一个按钮）。</span>
+<span class="w">    </span><span class="mh">0x29</span><span class="p">,</span><span class="w"> </span><span class="mh">0x05</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Usage Maximum (0x05) - 按钮的最大值为5（第五个按钮）。</span>
+<span class="w">    </span><span class="mh">0x15</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Logical Minimum (0) - 数据的逻辑最小值为0。</span>
+<span class="w">    </span><span class="mh">0x25</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Logical Maximum (1) - 数据的逻辑最大值为1。</span>
+<span class="w">    </span><span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Input (Data,Var,Abs,No Wrap,Linear,Preferred State,No Null Position) - 输入类型，代表了按钮的状态。</span>
+<span class="w">    </span><span class="c1">// Padding for the buttons - 3 bits</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Report Count (1) - 一项填充数据。</span>
+<span class="w">    </span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x03</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Report Size (3) - 填充大小为3位，用于对齐字节。</span>
+<span class="w">    </span><span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Input (Const,Array,Abs,No Wrap,Linear,Preferred State,No Null Position) - 输入类型为常量，用于占位不使用。</span>
+<span class="w">    </span><span class="c1">// Wheel (8 bits)</span>
+<span class="w">    </span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x08</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Report Size (8) - 滚轮数据的大小为8位。</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Report Count (1) - 一项数据。</span>
+<span class="w">    </span><span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Usage Page (Generic Desktop Ctrls) - 同上。</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x38</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Usage (Wheel) - 滚轮。</span>
+<span class="w">    </span><span class="mh">0x15</span><span class="p">,</span><span class="w"> </span><span class="mh">0x81</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Logical Minimum (-127) - 滚轮数据的逻辑最小值为-127。</span>
+<span class="w">    </span><span class="mh">0x25</span><span class="p">,</span><span class="w"> </span><span class="mh">0x7F</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Logical Maximum (127) - 滚轮数据的逻辑最大值为127。</span>
+<span class="w">    </span><span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x06</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Input (Data,Var,Rel,No Wrap,Linear,Preferred State,No Null Position) - 输入类型，代表了滚轮的滚动。</span>
+<span class="w">    </span><span class="c1">// X and Y Axis (12 bits each)</span>
+<span class="w">    </span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x0C</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Report Size (12) - 每项数据的大小为12位。</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Report Count (2) - 两项数据（X轴和Y轴）。</span>
+<span class="w">    </span><span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Usage Page (Generic Desktop Ctrls) - 同上，指定用途页面为通用桌面控制。</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x30</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Usage (X) - X轴。</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x31</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Usage (Y) - Y轴。</span>
+<span class="w">    </span><span class="mh">0x16</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="mh">0xF8</span><span class="p">,</span><span class="w">              </span><span class="c1">//     Logical Minimum (-2047) - X和Y轴数据的逻辑最小值为-2047。</span>
+<span class="w">    </span><span class="mh">0x26</span><span class="p">,</span><span class="w"> </span><span class="mh">0xFF</span><span class="p">,</span><span class="w"> </span><span class="mh">0x07</span><span class="p">,</span><span class="w">              </span><span class="c1">//     Logical Maximum (2047) - X和Y轴数据的逻辑最大值为2047。</span>
+<span class="w">    </span><span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x06</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Input (Data,Var,Rel,No Wrap,Linear,Preferred State,No Null Position) - 输入类型，代表了轴的移动。</span>
+<span class="w">    </span><span class="mh">0xC0</span><span class="p">,</span><span class="w">                          </span><span class="c1">//   End Collection - 结束当前集合。</span>
+<span class="w">    </span><span class="mh">0xC0</span><span class="p">,</span><span class="w">                           </span><span class="c1">// End Collection - 结束最外层的集合。</span>
+
+<span class="w">    </span><span class="c1">// Volume and media control report</span>
+<span class="w">    </span><span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x0C</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage Page (Consumer Devices)</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Consumer Control)</span>
+<span class="w">    </span><span class="mh">0xA1</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="c1">// Collection (Application)</span>
+<span class="w">    </span><span class="mh">0x85</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w"> </span><span class="c1">// Report ID (2)</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0xE9</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Volume Up)</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0xEA</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Volume Down)</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0xCD</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Play/Pause)</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0xE2</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Mute)</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0xB6</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Scan Next Track)</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0xB5</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Scan Previous Track)</span>
+<span class="w">    </span><span class="mh">0x15</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w"> </span><span class="c1">// Logical Minimum (0)</span>
+<span class="w">    </span><span class="mh">0x25</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="c1">// Logical Maximum (1)</span>
+<span class="w">    </span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="c1">// Report Size (1)</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x06</span><span class="p">,</span><span class="w"> </span><span class="c1">// Report Count (6)</span>
+<span class="w">    </span><span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w"> </span><span class="c1">// Input (Data,Var,Abs)</span>
+<span class="w">    </span><span class="c1">// Padding for alignment</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="c1">// Report Count (1)</span>
+<span class="w">    </span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w"> </span><span class="c1">// Report Size (2)</span>
+<span class="w">    </span><span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="c1">// Input (Const,Array,Abs)</span>
+<span class="w">    </span><span class="mh">0xC0</span><span class="w"> </span><span class="c1">// End Collection</span>
+
+<span class="p">};</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>使用指定的uuid与从机通信, 需要与从机配合, 省掉了搜索uuid的时间</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//---------------------------------------------------------------------------</span>
+<span class="c1">//指定搜索uuid</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">target_uuid_t</span><span class="w">  </span><span class="n">dg_central_search_uuid_table</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="p">.</span><span class="n">services_uuid16</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x1800</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">characteristic_uuid16</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x2a00</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">opt_type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ATT_PROPERTY_READ</span><span class="p">,</span>
+<span class="w">    </span><span class="p">},</span>
+
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="p">.</span><span class="n">services_uuid16</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x180a</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">characteristic_uuid16</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x2a50</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">opt_type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ATT_PROPERTY_READ</span><span class="p">,</span>
+<span class="w">    </span><span class="p">},</span>
+
+<span class="w">    </span><span class="cm">/* { */</span>
+<span class="w">    </span><span class="cm">/* .services_uuid16 = 0x1812, */</span>
+<span class="w">    </span><span class="cm">/* .characteristic_uuid16 = 0x2a4b, */</span>
+<span class="w">    </span><span class="cm">/* .opt_type = ATT_PROPERTY_READ, */</span>
+<span class="w">    </span><span class="cm">/* }, */</span>
+
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="p">.</span><span class="n">services_uuid16</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x1812</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">characteristic_uuid16</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x2a4b</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">opt_type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ATT_PROPERTY_READ</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">read_long_enable</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span>
+<span class="w">    </span><span class="p">},</span>
+
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="p">.</span><span class="n">services_uuid16</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x1812</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">characteristic_uuid16</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x2a4d</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">opt_type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ATT_PROPERTY_NOTIFY</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">read_report_reference</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span>
+<span class="w">    </span><span class="p">},</span>
+
+<span class="cp">#if RCSP_BTMATE_EN </span><span class="c1">//确保远端设备是否支持ota</span>
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="p">.</span><span class="n">services_uuid16</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0xae00</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">characteristic_uuid16</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0xae01</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">opt_type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ATT_PROPERTY_WRITE_WITHOUT_RESPONSE</span><span class="p">,</span>
+<span class="w">    </span><span class="p">},</span>
+
+<span class="w">    </span><span class="p">{</span>
+<span class="w">        </span><span class="p">.</span><span class="n">services_uuid16</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0xae00</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">characteristic_uuid16</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0xae02</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">opt_type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ATT_PROPERTY_NOTIFY</span><span class="p">,</span>
+<span class="w">    </span><span class="p">},</span>
+<span class="cp">#endif</span>
+
+<span class="w">    </span><span class="cm">/* { */</span>
+<span class="w">    </span><span class="cm">/* .services_uuid16 = 0x1812, */</span>
+<span class="w">    </span><span class="cm">/* .characteristic_uuid16 = 0x2a33, */</span>
+<span class="w">    </span><span class="cm">/* .opt_type = ATT_PROPERTY_NOTIFY, */</span>
+<span class="w">    </span><span class="cm">/* }, */</span>
+
+<span class="w">    </span><span class="cm">/* { */</span>
+<span class="w">    </span><span class="cm">/* .services_uuid16 = 0x1801, */</span>
+<span class="w">    </span><span class="cm">/* .characteristic_uuid16 = 0x2a05, */</span>
+<span class="w">    </span><span class="cm">/* .opt_type = ATT_PROPERTY_INDICATE, */</span>
+<span class="w">    </span><span class="cm">/* }, */</span>
+
+<span class="p">};</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>dongle睡眠行为，电脑休眠dongle进入suspend断开所有连接,仅保留scan</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm"> *  \brief      USB状态变更回调</span>
+<span class="cm"> *  \param      [in] NUll</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \return</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \note</span>
+<span class="cm"> */</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">dg_central_usb_status_handler</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">usb_dev</span><span class="w"> </span><span class="n">usb_id</span><span class="p">,</span><span class="w"> </span><span class="n">usb_slave_status</span><span class="w"> </span><span class="n">status</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;%s[status:%d]&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">__func__</span><span class="p">,</span><span class="w"> </span><span class="n">status</span><span class="p">);</span>
+<span class="w">    </span><span class="cm">/* PC进入睡眠模式，usb suspend，断开所有连接，只保留scan */</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">status</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">USB_SLAVE_SUSPEND</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">dg_central_wait_usb_wakeup</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">dg_central_disconnect_all</span><span class="p">();</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>ble-&gt;usb发数接口</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//ble 接收设备数据</span>
+<span class="kt">int</span><span class="w"> </span><span class="nf">dongle_ble_hid_input_handler</span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="o">*</span><span class="n">packet</span><span class="p">,</span><span class="w"> </span><span class="kt">uint16_t</span><span class="w"> </span><span class="n">size</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="cm">/* log_info(&quot;ble_hid_data_input:size=%d&quot;, size); */</span>
+<span class="w">    </span><span class="cm">/* log_info_hexdump(packet, size); */</span>
+
+<span class="w">    </span><span class="cm">/* rf_unpack_data(packet, size); */</span>
+<span class="cp">#if (TCFG_PC_ENABLE)</span>
+<span class="w">    </span><span class="c1">// 1ms高回报率时不开putchar,否则会影响收数</span>
+<span class="w">    </span><span class="cm">/* putchar(&#39;&amp;&#39;); */</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">usb_hid_mouse_send_data</span><span class="p">(</span><span class="n">packet</span><span class="p">,</span><span class="w"> </span><span class="n">size</span><span class="p">);</span>
+<span class="cp">#else</span>
+<span class="w">    </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;chl1 disable!!!</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="cp">#endif</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</section>
+<section id="case-aw33n-demo">
+<h2><span class="section-number">3.4.4.4. </span>case默认应用资源（默认使用AW33N DEMO开发板）<a class="headerlink" href="#case-aw33n-demo" title="Permalink to this heading"></a></h2>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>demo默认占用外设资源如下，具体可以查看<code class="docutils literal notranslate"><span class="pre">apps/demo/transfer/board/bd57/board_aw33n_dongle_cfg.h</span></code></p>
+</div>
+<ul class="simple">
+<li><p>I/O口占用情况</p></li>
+</ul>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>I/O</p></th>
+<th class="head"><p>默认占用情况</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>PA4</p></td>
+<td><p>默认打印UART0引脚</p></td>
+</tr>
+<tr class="row-odd"><td><p>PA1</p></td>
+<td><p>adkey检测引脚</p></td>
+</tr>
+</tbody>
+</table>
+<ul class="simple">
+<li><p>硬件定时器占用情况</p></li>
+</ul>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>定时器</p></th>
+<th class="head"><p>默认占用情况</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>TIMER0</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+<tr class="row-odd"><td><p>TIMER1</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+<tr class="row-even"><td><p>TIMER2</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+<tr class="row-odd"><td><p>TIMER3</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+</tbody>
+</table>
+<ul class="simple">
+<li><p>串口占用情况</p></li>
+</ul>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>串口</p></th>
+<th class="head"><p>默认占用情况</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>UART0</p></td>
+<td><p>SDK打印</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART1</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+<tr class="row-even"><td><p>UART2</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+</tbody>
+</table>
+<ul class="simple">
+<li><p>USB占用情况</p></li>
+</ul>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>USB</p></th>
+<th class="head"><p>默认占用情况</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>USB0</p></td>
+<td><p>默认使用</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="case">
+<h2><span class="section-number">3.4.4.5. </span>case默认应用功能现象<a class="headerlink" href="#case" title="Permalink to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>操作</p></th>
+<th class="head"><p><strong>现象结果</strong></p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>支持进入睡眠模式，usb suspend，蓝牙断开连接，只保留scan</p></td>
+<td><p>行为正常</p></td>
+</tr>
+<tr class="row-odd"><td><p>能够成功绑定连接鼠标，实现电脑控制</p></td>
+<td><p>行为正常</p></td>
+</tr>
+<tr class="row-even"><td><p>usb 唤醒pc 兼容性（win7/win8/win10/win11）</p></td>
+<td><p>行为正常</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="noconn_24g.html" class="btn btn-neutral float-left" title="3.4.3. APP - Nonconn_trans" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="at_moudle.html" class="btn btn-neutral float-right" title="3.4.5. APP - Bluetooth AT Moudle (char)" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

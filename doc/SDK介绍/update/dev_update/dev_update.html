@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>设备升级简要流程 &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/hid/index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/spple/index.html">3. TRANSFER DEMO说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../driver/peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">设备升级简要流程</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <p id="id1">AW33N 设备升级</p>
+<p>功能暂不支持。</p>
+<hr class="docutils" />
+<blockquote>
+<div><p>AW31N SDK 提供了 设备升级功能。</p>
+<p>设备升级功能 指的是 <strong>SD卡升级</strong> 和 <strong>U盘升级</strong>。</p>
+<p>两个升级功能 分别由 <strong>app_modules_h.c</strong> 里的 <strong>SD_UPDATE_EN</strong> 和 <strong>UDISK_UPDATE_EN</strong> 宏控制开关。</p>
+</div></blockquote>
+<dl class="simple">
+<dt>下面分为3个部分来介绍设备升级：</dt><dd><ol class="arabic simple">
+<li><p>“<a class="reference internal" href="#id2"><span class="std std-ref">设备升级简要流程</span></a>”</p></li>
+<li><p>“<a class="reference internal" href="#sdk"><span class="std std-ref">SDK中的设备升级处理</span></a>”</p></li>
+<li><p>“<a class="reference internal" href="#id5"><span class="std std-ref">设备升级常见问题</span></a>”</p></li>
+</ol>
+</dd>
+</dl>
+<section id="id2">
+<span id="id3"></span><h1>设备升级简要流程<a class="headerlink" href="#id2" title="Permalink to this heading"></a></h1>
+<blockquote>
+<div><p>设备升级 分为 <strong>SD卡升级</strong> 和 <strong>U盘升级</strong>；</p>
+<p>下面简要介绍一下设备升级流程：</p>
+<blockquote>
+<div><p>打开设备，检查文件  –&gt;  校验ufw文件  –&gt;  进入loader升级</p>
+<blockquote>
+<div><div class="line-block">
+<div class="line">1：根据使用的是哪一种设备升级，在app_config.h里 打开对应设备使能；</div>
+<div class="line">2：根据使用的是哪一种设备升级，在app_modules_h.c里 打开对应的设备升级使能；</div>
+<div class="line">3：调用dev_update_check(char* logo)进行升级：::</div>
+</div>
+<blockquote>
+<div><div class="line-block">
+<div class="line">1）该函数会先检测对应设备是否在线；</div>
+<div class="line">2）判断在线后挂载fat文件系统，搜索文件里第一个后缀名为 “ufw” 的升级文件；</div>
+<div class="line">3）搜索到对应 “ufw” 文件后 , 就会真正开始进行升级动作；</div>
+<div class="line">4）升级过程中会校验ufw文件数据各项是否合法，不合法则会执行复位操作；</div>
+<div class="line">5）校验成功后即可跳到loader完成剩余升级，该过程不受断电、拔卡影响，重新上电或者插卡即可继续步骤5）升级；</div>
+</div>
+</div></blockquote>
+</div></blockquote>
+</div></blockquote>
+</div></blockquote>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>升级注意</p>
+<p>1：在识别到ufw文件前的任意流程出错时，均会返回错误值退出（即步骤3的第二点前）；</p>
+<p>2：在识别到ufw文件后进入升级后，但在进入loader前，任意出错会执行系统复位操作；</p>
+<p>3：在识别到ufw文件后进入升级，升级库里面需要使用缓存来处理升级数据，该缓存是位于overlay区域(具体可看下载目录里的app_ld.c文件里的update_tmp_buf区域)；</p>
+<p>4：针对于升级注意的第三点缓存位于overlay区域，在识别到ufw文件后 进入升级前，提供了一个升级回调，用户可根据自身应用，在进入升级前注册回调来关掉相关与升级模块overlay的模块；</p>
+<p>5：升级需要需要占据一定的 VM空间（注意不是VM存储记忆使用的EEPROM区域），在使用对应升级前，可在下载时观察OTA UPDATE INFO 剩余VM空间是否支持升级；</p>
+<p>6：U盘升级前除了要打开 设备宏 和 升级宏 外，还需注意是否调用过usb_host_mount()，默认在识别到U盘上线时即会挂载，用户在后续操作即可；</p>
+</div>
+<hr class="docutils" />
+</section>
+<section id="sdk">
+<span id="id4"></span><h1>SDK中的设备升级处理<a class="headerlink" href="#sdk" title="Permalink to this heading"></a></h1>
+<blockquote>
+<div><p>下面介绍设备升级 中的 <strong>U盘升级</strong> 在SDK里的运转流程：</p>
+<p>（SD卡升级 与 U盘升级流程一样，只是不需要usb_host_mount挂载步骤）</p>
+</div></blockquote>
+<section id="app-config-h">
+<h2>打开对应需要升级的设备宏（app_config.h）<a class="headerlink" href="#app-config-h" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><img alt="&quot;app_config.h&quot;" class="align-center" src="../../_images/app_config.h.png" />
+<p class="centered">
+<strong>app_config.h</strong></p></div></blockquote>
+</section>
+<hr class="docutils" />
+<section id="app-modules-h-c">
+<h2>打开对应设备升级宏（app_modules_h.c）<a class="headerlink" href="#app-modules-h-c" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><img alt="&quot;升级宏&quot;" class="align-center" src="../../_images/update_enable.png" />
+<p class="centered">
+<strong>升级宏</strong></p></div></blockquote>
+</section>
+<hr class="docutils" />
+<section id="u-usb">
+<h2>公共消息里，接收到U盘上线消息后，会挂载usb<a class="headerlink" href="#u-usb" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><img alt="&quot;usb挂载&quot;" class="align-center" src="../../_images/usb_mount.png" />
+<p class="centered">
+<strong>usb挂载</strong></p></div></blockquote>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>挂载usb不能重复挂载</p>
+</div>
+</section>
+<hr class="docutils" />
+<section id="usb-u">
+<h2>挂载完usb后，会推送U盘消息上线消息，调用升级函数<a class="headerlink" href="#usb-u" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><img alt="&quot;设备升级&quot;" class="align-center" src="../../_images/dev_update.png" />
+<p class="centered">
+<strong>设备升级</strong></p><div class="line-block">
+<div class="line">设备升级函数： dec_update_check()</div>
+<div class="line">该函数里可分为3个步骤，每个步骤对应的错误处理均不同：</div>
+</div>
+<blockquote>
+<div><div class="line-block">
+<div class="line">1：打开设备，检查文件存在：失败直接关闭设备退出该函数返回错误值；</div>
+<div class="line">2：进入升级回调，关闭与升级相关复用功能模块；（具体可参考最后常见问题章节）</div>
+<div class="line">2：进行升级，校验ufw升级文件：失败会执行系统复位操作；（具体可参考最后常见问题章节）</div>
+<div class="line">3：校验成功跳入loader执行程序：此时重新上电或者拔卡亦可重新升级；</div>
+</div>
+</div></blockquote>
+</div></blockquote>
+<hr class="docutils" />
+</section>
+</section>
+<section id="id5">
+<span id="id6"></span><h1>设备升级常见问题<a class="headerlink" href="#id5" title="Permalink to this heading"></a></h1>
+<section id="u">
+<h2>U盘升级时打开设备失败<a class="headerlink" href="#u" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><p>检查调用升级函数的地方是否在调用了usb_host_mount();</p>
+<p>默认U盘上线时会自动挂载。</p>
+</div></blockquote>
+</section>
+<hr class="docutils" />
+<section id="ufw">
+<h2>设备升级时升级对应的ufw文件<a class="headerlink" href="#ufw" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><p>默认是设备中的第一个后缀名为 ufw 的文件进行升级。</p>
+<p>用户想自行选择升级文件可更改 update.c 里的 update_file_name 来指定升级对应ufw文件。</p>
+<img alt="&quot;升级路径指定&quot;" class="align-center" src="../../_images/update_name.png" />
+<p class="centered">
+<strong>升级路径指定</strong></p></div></blockquote>
+</section>
+<hr class="docutils" />
+<section id="id7">
+<h2>设备升级过程中，在校验ufw文件过程前需要关闭与升级复用功能模块<a class="headerlink" href="#id7" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><p>在校验数据前，用户需要关闭与 升级复用的功能模块。</p>
+<p>用户可注册升级回调来关闭 与 升级复用的功能模块。</p>
+<p>默认该回调会关闭audio 和 adc。</p>
+<img alt="&quot;升级回调注册&quot;" class="align-center" src="../../_images/update_cb.png" />
+<p class="centered">
+<strong>升级回调注册</strong></p></div></blockquote>
+</section>
+<hr class="docutils" />
+<section id="id8">
+<h2>设备升级过程中，在校验ufw文件过程中进行复位原因<a class="headerlink" href="#id8" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><p>1：升级空间不够，需要足够的VM区域。</p>
+<p>2：ufw文件数据不合法，检查ufw文件是否损坏。</p>
+</div></blockquote>
+</section>
+<hr class="docutils" />
+<section id="fat32">
+<h2>设备升级中，只支持FAT32文件系统进行升级<a class="headerlink" href="#fat32" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><p>设备升级只支持FAT32的设备进行升级，否则会在dev_update_check()里判断到文件系统错误直接退出。</p>
+</div></blockquote>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

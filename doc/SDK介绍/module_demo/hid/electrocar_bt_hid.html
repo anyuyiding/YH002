@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>杰理ebike小程序固件开发手册 &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../spple/index.html">3. TRANSFER DEMO说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../driver/peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">杰理ebike小程序固件开发手册</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="ebike">
+<h1>杰理ebike小程序固件开发手册<a class="headerlink" href="#ebike" title="Permalink to this heading"></a></h1>
+<section id="id1">
+<h2>开发准备说明<a class="headerlink" href="#id1" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><p><a class="reference external" href="https://doc.zh-jieli.com/AC63/zh-cn/master/getting_started/preparation/index.html">开发准备说明</a></p>
+</div></blockquote>
+</section>
+<section id="id3">
+<h2>主要功能说明<a class="headerlink" href="#id3" title="Permalink to this heading"></a></h2>
+<dl class="simple">
+<dt>(1). 杰理小程序功能说明：</dt><dd><ul class="simple">
+<li><p>设备连接小程序后，可通过杰理电车小程序控制车辆，包括点火/熄火、设防/撤防、寻车、故障上报、无感使用等功能；也可以分享给其他用户，并管理其他用户对车辆的使用</p></li>
+</ul>
+</dd>
+<dt>(2). HID连接功能说明：</dt><dd><ul class="simple">
+<li><p>设备以首个绑定的手机用户为主用户，主用户可以对其子用户进行管理，如解绑子用户等功能</p></li>
+<li><p>主用户可以分享车辆使用权给子用户，子用户接受分享后可对车辆进行绑定连接</p></li>
+<li><p>主用户解绑后其子用户会全部解绑</p></li>
+</ul>
+</dd>
+</dl>
+</section>
+<section id="id4">
+<h2>下载说明<a class="headerlink" href="#id4" title="Permalink to this heading"></a></h2>
+<p>(1). 工程目录为ae63n-bt_ebike_1.0.0/apps/hid/board/bd19/AE632N_hid.cbp</p>
+<blockquote>
+<div><figure class="align-default">
+<img alt="" src="../../_images/cbp_addr.png" />
+</figure>
+</div></blockquote>
+<p>(2). 下载目录为ae63n-bt_ebike_1.0.0/cpu/bd19/tools/download/data_trans</p>
+<blockquote>
+<div><figure class="align-default">
+<img alt="" src="../../_images/download_addr.png" />
+</figure>
+</div></blockquote>
+<p>(3). 编译ebike工程前，请先到下载目录下，将tone.cfg文件添加到download.bat下编译</p>
+<blockquote>
+<div><figure class="align-default">
+<img alt="" src="../../_images/tone_add.png" />
+</figure>
+</div></blockquote>
+<p>(4). 若从其他工程切换回ebike工程中进行编译，请先使用rebuild编译一遍，后续有修改再用build编译</p>
+<blockquote>
+<div><figure class="align-default">
+<img alt="" src="../../_images/rebuild.png" />
+</figure>
+</div></blockquote>
+</section>
+<section id="id5">
+<h2>使用操作说明<a class="headerlink" href="#id5" title="Permalink to this heading"></a></h2>
+<dl class="simple">
+<dt>(1). 进入配对模式：</dt><dd><ul class="simple">
+<li><p>上电后，需与遥控器进行配对（即按下遥控器，仪表盘播放对应提示音表示配对成功）</p></li>
+<li><p>先单击一次遥控器unlock键，再长按unlock键5s，若播放提示音“进入配对模式”则表示已进入配对模式，此时蓝牙广播已打开</p></li>
+<li><p>注：进入配对模式后若超过2分钟未连接，则会退出配对模式；若需连接请注意是否处于配对模式</p></li>
+</ul>
+</dd>
+<dt>(2). 车辆配对和分享配对：</dt><dd><ul class="simple">
+<li><p>主用户配对：打开小程序 -&gt; 点击[蓝牙未连接] -&gt; 搜索设备（需要打开系统蓝牙） -&gt; 搜索到蓝牙名为e-bike的设备后可点击[绑定] -&gt; 系统后台会弹出蓝牙配对窗口 -&gt; 点击确定 -&gt; 配对成功，播放提示音“蓝牙已连接”</p></li>
+<li><p>主用户分享：点击【我的】界面 -&gt; 点击[车辆管理] -&gt; 点击对应设备的[管理] -&gt; 点击[共享设备] -&gt; 分享给微信好友 -&gt; 好友接受邀请 -&gt; 好友进入到小程序界面（主用户先关闭蓝牙） -&gt; 手机后台弹出配对窗口 -&gt; 配对成功，播放提示音“蓝牙已连接”</p></li>
+</ul>
+</dd>
+<dt>(3). 车辆控制：</dt><dd><ul class="simple">
+<li><p>【车辆】界面可通过蓝牙控制车辆设防/撤防、点火/熄火、寻车</p></li>
+<li><p>使用遥控器、钥匙控制点火/熄火，设防/撤防等状态也会同步到小程序</p></li>
+<li><p>车辆还会同步电量、总里程等信息</p></li>
+</ul>
+</dd>
+<dt>(4). 车辆解绑：</dt><dd><ul class="simple">
+<li><p>用户解绑： 点击【我的】界面 -&gt; 点击[解除绑定] -&gt; 点击对应设备的[解绑] -&gt; 解绑成功，播放提示音“蓝牙已断开”</p></li>
+<li><p>主用户解绑子用户： 点击【我的】界面 -&gt; 点击[车辆管理] -&gt; 点击对应设备的[管理] -&gt; 点击对应子用户的的[解绑] -&gt; 解绑成功</p></li>
+</ul>
+</dd>
+<dt>(5). 无感使用：</dt><dd><ul class="simple">
+<li><p>点击【我的】界面 -&gt; 点击[车辆设置] -&gt; 打开自动点火/自动熄火按钮，即可实现靠近自动点火、远离自动熄火功能 -&gt; 点击自动点火/自动熄火校准，可设置自动点火/熄火距离</p></li>
+<li><p>注：开启自动点火/熄火时，后续使用无需再打开小程序，后台连接蓝牙即可自动实现无感使用功能</p></li>
+</ul>
+</dd>
+<dt>(6). OTA升级：</dt><dd><ul class="simple">
+<li><p>点击【我的】界面 -&gt; 点击[OTA] -&gt; 点击[检查更新] -&gt; 点击[下载] -&gt; 选择对应升级.ufw文件 -&gt; 点击[确定] -&gt; 点击[升级]，即可在线升级固件</p></li>
+<li><p>注：升级过程中请不要离开升级界面；升级过程中会将设备熄火，不允许有其他操作；升级结束后会重启设备，若升级失败，等待超时未连接上小程序，同样也会重启设备</p></li>
+</ul>
+</dd>
+</dl>
+</section>
+<section id="id6">
+<h2>固件协议开发说明<a class="headerlink" href="#id6" title="Permalink to this heading"></a></h2>
+<p>(1). 蓝牙连接基本事件处理入口：ble_hogp.c文件中的static int hogp_event_packet_handler(int event, u8 <a href="#id7"><span class="problematic" id="id8">*</span></a>packet, u16 size, u8 <a href="#id9"><span class="problematic" id="id10">*</span></a>ext_param)函数</p>
+<ul class="simple">
+<li><p>蓝牙连接消息</p></li>
+</ul>
+<blockquote>
+<div><figure class="align-default">
+<img alt="" src="../../_images/conn.png" />
+</figure>
+</div></blockquote>
+<ul class="simple">
+<li><p>蓝牙断开消息</p></li>
+</ul>
+<blockquote>
+<div><figure class="align-default">
+<img alt="" src="../../_images/disconn.png" />
+</figure>
+</div></blockquote>
+<ul class="simple">
+<li><p>蓝牙加密消息：</p></li>
+</ul>
+<blockquote>
+<div><figure class="align-default">
+<img alt="" src="../../_images/encryption.png" />
+</figure>
+</div></blockquote>
+<p>(2). 蓝牙数据接收：</p>
+<ul class="simple">
+<li><p>蓝牙收到的所有数据都会回调到 electrocar_reject_callback 函数</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm">*  \brief      蓝牙数据接收处理事件</span>
+<span class="cm">*</span>
+<span class="cm">*  \param      [in]</span>
+<span class="cm">*</span>
+<span class="cm">*   \return</span>
+<span class="cm">*</span>
+<span class="cm">*  \note</span>
+<span class="cm">*/</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">electrocar_reject_callback</span><span class="p">(</span><span class="n">u8</span><span class="w"> </span><span class="o">*</span><span class="n">buffer</span><span class="p">,</span><span class="w"> </span><span class="n">u16</span><span class="w"> </span><span class="n">buffer_size</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">enable</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="cp">#if TCFG_USER_BLE_ENABLE</span>
+
+<span class="w">    </span><span class="n">hid_vm_cfg_t</span><span class="w"> </span><span class="n">info</span><span class="p">;</span>
+<span class="w">    </span><span class="k">static</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">ideb_use_channel</span><span class="p">,</span><span class="w"> </span><span class="n">check_iden_code</span><span class="p">,</span><span class="w"> </span><span class="n">config_ack</span><span class="p">;</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">return_data</span><span class="p">[</span><span class="n">ELECTROCAR_ACK_DATA_LONG</span><span class="p">];</span>
+<span class="w">    </span><span class="n">u16</span><span class="w"> </span><span class="n">crc_value</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">//[校验CRC]</span>
+</pre></div>
+</div>
+</div></blockquote>
+<p>(3). 蓝牙数据发送：</p>
+<ul class="simple">
+<li><p>蓝牙回复小程序数据均使用 electrocar_send_data 函数</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm">*  \brief      回复APP接口</span>
+<span class="cm">*</span>
+<span class="cm">*  \param      [in]cmd:命令号; data:发送给小程序的数据起始地址; sn:和小程序下发的sn一致;</span>
+<span class="cm">*   len:发送数据长度; config:配置是否需要回复,默认为0</span>
+<span class="cm">*</span>
+<span class="cm">*  \return</span>
+<span class="cm">*</span>
+<span class="cm">*  \note</span>
+<span class="cm">*/</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="kt">int</span><span class="w"> </span><span class="nf">electrocar_send_data</span><span class="p">(</span><span class="n">u8</span><span class="w"> </span><span class="n">cmd</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="o">*</span><span class="n">data</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">sn</span><span class="p">,</span><span class="w"> </span><span class="n">u16</span><span class="w"> </span><span class="n">len</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">config</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">len</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">len</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="c1">//Payload = data len + ack cmd</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">buffer</span><span class="p">[</span><span class="n">len</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ELECTROCAR_DATA_ALL_HEAD_LONG</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ELECTROCAR_CRC_LONG</span><span class="p">];</span>
+<span class="w">    </span><span class="n">u16</span><span class="w"> </span><span class="n">crc_value</span><span class="p">;</span>
+
+<span class="w">    </span><span class="cm">/* memset(buffer, 0xff, len + ELECTROCAR_DATA_ALL_HEAD_LONG); */</span>
+
+<span class="w">    </span><span class="c1">//[HEAD]</span>
+<span class="w">    </span><span class="n">buffer</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ELECTROCAR_DATA_TO_APP_HEAD</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mh">0xff</span><span class="p">;</span>
+<span class="w">    </span><span class="n">buffer</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ELECTROCAR_DATA_TO_APP_HEAD</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="mh">0xff</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">//[Length]</span>
+<span class="w">    </span><span class="n">buffer</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">((</span><span class="n">len</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ELECTROCAR_HEAD_OTHER_LONG</span><span class="p">)</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="mi">8</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="mh">0xff</span><span class="p">;</span>
+<span class="w">    </span><span class="n">buffer</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">len</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ELECTROCAR_HEAD_OTHER_LONG</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="mh">0xff</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">//[sn]</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ul class="simple">
+<li><p>蓝牙自主发送给小程序接口使用 electrocar_send_data_client 函数</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm">*  \brief      通知APP接口</span>
+<span class="cm">*</span>
+<span class="cm">*  \param      [in]  cmd:命令号; data:发送给小程序的数据起始地址;len:发送数据长度;</span>
+<span class="cm">*   config:配置是否需要回复,默认为0</span>
+<span class="cm">*</span>
+<span class="cm">*  \return</span>
+<span class="cm">*</span>
+<span class="cm">*  \note</span>
+<span class="cm">*/</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">electrocar_send_data_client</span><span class="p">(</span><span class="n">u8</span><span class="w"> </span><span class="n">cmd</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="o">*</span><span class="n">data</span><span class="p">,</span><span class="w"> </span><span class="n">u16</span><span class="w"> </span><span class="n">len</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">config</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">buffer</span><span class="p">[</span><span class="n">len</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ELECTROCAR_DATA_ALL_HEAD_LONG</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ELECTROCAR_CRC_LONG</span><span class="p">];</span>
+<span class="w">    </span><span class="n">u16</span><span class="w"> </span><span class="n">crc_value</span><span class="p">;</span>
+
+<span class="w">    </span><span class="cm">/* memset(buffer, 0xff, len + ELECTROCAR_DATA_ALL_HEAD_LONG); */</span>
+
+<span class="w">    </span><span class="c1">//[HEAD]</span>
+<span class="w">    </span><span class="n">buffer</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ELECTROCAR_DATA_TO_APP_HEAD</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mh">0xff</span><span class="p">;</span>
+<span class="w">    </span><span class="n">buffer</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ELECTROCAR_DATA_TO_APP_HEAD</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="mh">0xff</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">//[Length]</span>
+<span class="w">    </span><span class="n">buffer</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">((</span><span class="n">len</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ELECTROCAR_HEAD_OTHER_LONG</span><span class="p">)</span><span class="w"> </span><span class="o">&gt;&gt;</span><span class="w"> </span><span class="mi">8</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="mh">0xff</span><span class="p">;</span>
+<span class="w">    </span><span class="n">buffer</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">len</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">ELECTROCAR_HEAD_OTHER_LONG</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="mh">0xff</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">//[SN]</span>
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul class="simple">
+<li><p>数据接收处理后会按照协议解析(CRC校验、解密、SN等)-&gt;对数据命令switch-&gt;不同的命令处理不同的事件。</p></li>
+<li><p>调用数据发送接口(并传参) 既可将数据发送给小程序,开发者可参考代码了解。</p></li>
+</ul>
+</div>
+</div></blockquote>
+<p>(4). 小程序绑定、解绑流程：</p>
+<blockquote>
+<div><div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>此部分严格按照”杰理电动车协议开发文档”进行开发，对应的HID连接部分为新增的命令Cmd11-17及Cmd54，请客户自行了解，其主要接口如下</p>
+</div>
+</div></blockquote>
+<ul>
+<li><p>用户绑定API：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm">*  \brief      用户绑定</span>
+<span class="cm">*</span>
+<span class="cm">*  \param      [in]master_flag:1 主用户绑定 0 子用户绑定</span>
+<span class="cm">*</span>
+<span class="cm">*  \return     [out]</span>
+<span class="cm">*</span>
+<span class="cm">*  \note</span>
+<span class="cm">*/</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="k">static</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">bond_mac_address</span><span class="p">[</span><span class="mi">6</span><span class="p">];</span>
+<span class="k">static</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="nf">user_mac_bond</span><span class="p">(</span><span class="n">u8</span><span class="w"> </span><span class="n">master_flag</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">        </span><span class="n">hid_vm_cfg_t</span><span class="w"> </span><span class="n">info</span><span class="p">;</span>
+<span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">user_num</span><span class="p">;</span>
+<span class="w">        </span><span class="n">electrocar_vm_deal</span><span class="p">(</span><span class="o">&amp;</span><span class="n">info</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span><span class="c1">//read iden code to VM</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">master_flag</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">memcpy</span><span class="p">(</span><span class="o">&amp;</span><span class="n">info</span><span class="p">.</span><span class="n">user_mac_address</span><span class="p">,</span><span class="w"> </span><span class="n">bond_mac_address</span><span class="p">,</span><span class="w"> </span><span class="n">ELECTROCAR_MAC_ADDRESS_LONG</span><span class="p">);</span>
+</pre></div>
+</div>
+</li>
+<li><p>用户解绑API：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="w"> </span><span class="cm">/*************************************************************************************************/</span>
+<span class="w"> </span><span class="cm">/*!</span>
+<span class="cm"> *  \brief      用户解绑</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \param      [in]</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \return     [out]</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \note</span>
+<span class="cm"> */</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="w"> </span><span class="k">static</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">disbond_mac_address</span><span class="p">[</span><span class="mi">6</span><span class="p">];</span>
+<span class="w"> </span><span class="k">static</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="nf">user_mac_disbond</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="w"> </span><span class="p">{</span>
+<span class="w">         </span><span class="n">hid_vm_cfg_t</span><span class="w"> </span><span class="n">info</span><span class="p">;</span>
+<span class="w">         </span><span class="n">u8</span><span class="w"> </span><span class="n">user_num</span><span class="p">;</span>
+<span class="w">         </span><span class="n">electrocar_vm_deal</span><span class="p">(</span><span class="o">&amp;</span><span class="n">info</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span><span class="c1">//read iden code to VM</span>
+
+<span class="w">         </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">u8</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">ELECTROCAR_PAIR_USER_NUM</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</pre></div>
+</div>
+</li>
+<li><p>设置许可证API：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm">*  \brief      保存主用户更新的许可证</span>
+<span class="cm">*</span>
+<span class="cm">*  \param      [in]</span>
+<span class="cm">*</span>
+<span class="cm">*  \return     [out]</span>
+<span class="cm">*</span>
+<span class="cm">*  \note</span>
+<span class="cm">*/</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="k">static</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">license</span><span class="p">[</span><span class="n">ELECTROCAR_LICENSE_LONG</span><span class="p">];</span>
+<span class="k">static</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="nf">remain_vm_user_license</span><span class="p">(</span><span class="n">u8</span><span class="w"> </span><span class="o">*</span><span class="n">license</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">updata_master_flag</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">        </span><span class="n">hid_vm_cfg_t</span><span class="w"> </span><span class="n">info</span><span class="p">;</span>
+<span class="w">        </span><span class="n">electrocar_vm_deal</span><span class="p">(</span><span class="o">&amp;</span><span class="n">info</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span><span class="c1">//read iden code to VM</span>
+
+<span class="w">        </span><span class="n">memcpy</span><span class="p">(</span><span class="o">&amp;</span><span class="n">info</span><span class="p">.</span><span class="n">license</span><span class="p">,</span><span class="w"> </span><span class="n">license</span><span class="p">,</span><span class="w"> </span><span class="n">ELECTROCAR_LICENSE_LONG</span><span class="p">);</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;master user set license is &quot;</span><span class="p">);</span>
+</pre></div>
+</div>
+</li>
+<li><p>蓝牙断连API：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm">*  \brief      断连操作</span>
+<span class="cm">*</span>
+<span class="cm">*  \param      [in]flag  0：全清--ble清空配对表   1：ble删除当前连接用户的配对表</span>
+<span class="cm">*</span>
+<span class="cm">*  \return     [out]</span>
+<span class="cm">*</span>
+<span class="cm">*  \note</span>
+<span class="cm">*/</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">make_user_disconnect</span><span class="p">(</span><span class="n">u8</span><span class="w"> </span><span class="n">flag</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">        </span><span class="n">timer_scan_200ms</span><span class="p">(</span><span class="mi">0</span><span class="p">);</span><span class="c1">//关闭定时上报+断链标志位</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">flag</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">get_cur_mac_address</span><span class="p">();</span>
+</pre></div>
+</div>
+</li>
+<li><p>客户可从electrocar_app_main.h文件中配置可绑定设备个数及许可证长度</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cm">/************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm">*  \     初始化蓝牙标识码:用于保存配对码</span>
+<span class="cm">*/</span>
+<span class="cm">/*************************************************************************************/</span>
+<span class="cp">#define ELECTROCAR_IDEN_CODE_LONG        11 </span><span class="c1">//配对码长度</span>
+<span class="cp">#define ELECTROCAR_IDEN_CODE_LONG_NUM    5  </span><span class="c1">//可配对设备个数:1个主用户 + 5个子用户</span>
+<span class="cp">#define ELECTROCAR_MAC_ADDRESS_LONG      6  </span><span class="c1">//用户mac地址长度 : 6byte</span>
+<span class="cp">#define ELECTROCAR_LICENSE_LONG          8  </span><span class="c1">//许可证长度 : 8byte</span>
+<span class="cp">#define ELECTROCAR_PAIR_USER_NUM         5  </span><span class="c1">//可配对设备个数:1个主用户 + 多个子用户 = 共5个</span>
+</pre></div>
+</div>
+</li>
+<li><p>客户需要添加自定义的APP-&gt;DEV命令，请在Cmd4F自定义指令下添加，例如以下0x00和0x01的命令</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define APP_TO_USER_DEFINED              0x4F   </span><span class="c1">//自定义命令</span>
+<span class="cp">#define APP_TO_USER_DEFINED_1            0x00   </span><span class="c1">//自定义子命令1</span>
+<span class="cp">#define APP_TO_USER_DEFINED_2            0x01   </span><span class="c1">//自定义子命令2</span>
+</pre></div>
+</div>
+<figure class="align-default">
+<img alt="" src="../../_images/app_define.png" />
+</figure>
+</div></blockquote>
+<ul class="simple">
+<li><p>客户需要添加自定义DEV-&gt;APP命令，请在Cmd9F自定义指令下添加</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define DEVICE_TO_USER_DEFINED           0x9F   </span><span class="c1">//自定义命令</span>
+</pre></div>
+</div>
+<figure class="align-default">
+<img alt="" src="../../_images/dev_define.png" />
+</figure>
+</div></blockquote>
+<p>(5). 小程序通用功能：</p>
+<ul class="simple">
+<li><p>蓝牙设防Cmd+撤防Cmd：在小程序端触发了设防/撤防后，打印端会出现如下打印，代表收到命令，开发者可自行处理</p></li>
+</ul>
+<blockquote>
+<div><figure class="align-default">
+<img alt="" src="../../_images/lock.png" />
+</figure>
+</div></blockquote>
+<ul class="simple">
+<li><p>蓝牙点火Cmd+熄火Cmd：在小程序端触发了点火/熄火后，打印端会出现如下打印，代表收到命令，开发者可自行处理</p></li>
+</ul>
+<blockquote>
+<div><figure class="align-default">
+<img alt="" src="../../_images/ignition.png" />
+</figure>
+</div></blockquote>
+<ul class="simple">
+<li><p>蓝牙寻车Cmd：在小程序端触发了寻车后，打印端会出现如下打印，代表收到命令，开发者可以自行处理</p></li>
+</ul>
+<blockquote>
+<div><figure class="align-default">
+<img alt="" src="../../_images/find_car.png" />
+</figure>
+</div></blockquote>
+<ul class="simple">
+<li><p>蓝牙无感使用Cmd：在小程序端触发自动点火/熄火后，打印端会出现如下打印，代表收到命令，开发者可以自行处理</p></li>
+</ul>
+<blockquote>
+<div><figure class="align-default">
+<img alt="" src="../../_images/rssi.png" />
+</figure>
+</div></blockquote>
+<ul class="simple">
+<li><p>设备故障上传Cmd：在设备端触发震动报警后，客户可调用如下API将报警信息发送给小程序</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm">*  \brief      记录报警记录</span>
+<span class="cm">*</span>
+<span class="cm">*  \param      [in]  报警类型</span>
+<span class="cm">*</span>
+<span class="cm">*  \return</span>
+<span class="cm">*</span>
+<span class="cm">*  \note</span>
+<span class="cm">*/</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">alarm_massge_record</span><span class="p">(</span><span class="n">u8</span><span class="w"> </span><span class="n">type</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">        </span><span class="n">hid</span><span class="w"> </span><span class="n">hid_vm_cfg_t</span><span class="w"> </span><span class="n">info</span><span class="p">;</span>
+<span class="w">        </span><span class="n">electrocar_vm_deal</span><span class="p">(</span><span class="o">&amp;</span><span class="n">info</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span><span class="c1">//read iden code to VM</span>
+
+<span class="w">        </span><span class="c1">//有通道被删除</span>
+<span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">u8</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">ALARM_RECODED_NUMBER</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</pre></div>
+</div>
+</div></blockquote>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

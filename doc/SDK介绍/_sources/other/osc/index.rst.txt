@@ -1,0 +1,31 @@
+.. _dut_test:
+
+功能暂不支持。
+
+单脚晶振配置
+##############
+
+.. note:: 
+    如果你的电路采用单脚晶振，可以对板级进行配置
+
+(1) 打开板级配置文件 :file:`board_aw33n_demo_cfg.h`,选择单脚晶振模式
+
+.. code-block:: c
+
+    #define TCFG_CLOCK_OSC_1PIN_EN             1//1:晶振单脚模式,0:双脚模式
+
+
+(2) 完成编译后可以发现isd_config.ini文件中的配置选项中多了一个配置项(由isd_config.c控制)
+
+.. code-block:: c
+
+    [SYS_CFG_PARAM]
+     OSC_1PIN = 1;
+
+(3) 将强制升级工具固件升级到最新(20240307)
+        参考: <https://doc.zh-jieli.com/Tools/zh-cn/dev_tools/forced_upgrade/index.html>
+
+(4) 将强制升级工具档位第二位拨到on位
+
+(5) 进行正常的烧录升级
+ 

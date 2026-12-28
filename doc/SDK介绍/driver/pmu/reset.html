@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>复位系统 &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/hid/index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/spple/index.html">3. TRANSFER DEMO说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">复位系统</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="id1">
+<span id="id2"></span><h1>复位系统<a class="headerlink" href="#id1" title="Permalink to this heading"></a></h1>
+<p>下面分为7个部分来介绍系统复位功能：</p>
+<blockquote>
+<div><ol class="arabic simple">
+<li><p>“<a class="reference internal" href="#reset-source-record"><span class="std std-ref">__reset_source_record</span></a>”</p></li>
+<li><p>“<a class="reference internal" href="#reset-source-dump"><span class="std std-ref">reset_source_dump</span></a>”</p></li>
+<li><p>“<a class="reference internal" href="#is-reset-source"><span class="std std-ref">is_reset_source</span></a>”</p></li>
+<li><p>“<span class="xref std std-ref">判断是否为指定复位消息源 is_system_reset</span>”</p></li>
+<li><p>“<a class="reference internal" href="#system-reset"><span class="std std-ref">system_reset</span></a>”</p></li>
+<li><p>“<a class="reference internal" href="#id8"><span class="std std-ref">系统各类复位信息源查看</span></a>”</p></li>
+<li><p>“<a class="reference internal" href="#id10"><span class="std std-ref">接口函数使用示例：</span></a>”</p></li>
+</ol>
+</div></blockquote>
+<hr class="docutils" />
+<p>系统的复位流程，为保证各系统的正确运行，主系统的复位可导致子系统复位，反之亦如此，如下图sys reset：</p>
+<blockquote>
+<div><img alt="&quot;复位“" class="align-center" src="../../_images/reset.png" />
+<p class="centered">
+<strong>复位</strong></p></div></blockquote>
+<hr class="docutils" />
+<section id="id3">
+<h2>复位原因<a class="headerlink" href="#id3" title="Permalink to this heading"></a></h2>
+<div class="line-block">
+<div class="line">系统复位的原因包括两种:</div>
+<div class="line">第一种为系统复位源;</div>
+<div class="line">第二种为自定义的复位源，例如断言软复位、异常软复位，是系统复位源的扩展，提供扩展信息、调试功能等</div>
+</div>
+<hr class="docutils" />
+</section>
+<section id="reset-source-record">
+<span id="id4"></span><h2>__reset_source_record<a class="headerlink" href="#reset-source-record" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><div class="line-block">
+<div class="line">该接口为AW33N使用的查看复位源消息接口函数。</div>
+<div class="line">打印及记录复位源，调用此函数之后才能够使用判断复位源接口。</div>
+<div class="line">注意：开机时系统已经调用过此函数，用户可以直接查看开机时的打印，用户可以对照打印和本章最后的system_reset来查看是哪种复位源。</div>
+<div class="line">后面再调用该函数已无法查看到复位原因，因为该函数已经把复位pend给清掉了。</div>
+</div>
+<img alt="&quot;打印复位源“" class="align-center" src="../../_images/reset_source.png" />
+<p class="centered">
+<strong>打印复位源</strong></p></div></blockquote>
+<p>原型:</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="nf">__reset_source_record</span><span class="p">(</span><span class="n">u32</span><span class="w"> </span><span class="n">arg</span><span class="p">);</span>
+</pre></div>
+</div>
+<hr class="docutils" />
+</section>
+<section id="reset-source-dump">
+<span id="id5"></span><h2>reset_source_dump<a class="headerlink" href="#reset-source-dump" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><div class="line-block">
+<div class="line">该接口为AW33N使用的查看复位源消息接口函数。</div>
+<div class="line">打印及记录复位源，调用此函数之后才能够使用判断复位源接口。</div>
+</div>
+</div></blockquote>
+<p>原型:</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">reset_source_dump</span><span class="p">();</span>
+</pre></div>
+</div>
+<hr class="docutils" />
+</section>
+<section id="is-reset-source">
+<span id="id6"></span><h2>is_reset_source<a class="headerlink" href="#is-reset-source" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><p>判断复位源是否为指定复位源。</p>
+</div></blockquote>
+<p>原型:</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">u8</span><span class="w"> </span><span class="nf">is_reset_source</span><span class="p">(</span><span class="k">enum</span><span class="w"> </span><span class="n">RST_REASON</span><span class="w"> </span><span class="n">index</span><span class="p">);</span>
+</pre></div>
+</div>
+<p>参数:</p>
+<blockquote>
+<div><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>index</p></td>
+<td><p>复位源</p></td>
+</tr>
+<tr class="row-even"><td><p>返回值</p></td>
+<td><p>1:复位源是指定复位源
+0:复位源不是指定复位源</p></td>
+</tr>
+</tbody>
+</table>
+</div></blockquote>
+<hr class="docutils" />
+</section>
+<section id="is-system-reset">
+<span id="aw30-is-system-reset"></span><h2>is_system_reset<a class="headerlink" href="#is-system-reset" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><div class="line-block">
+<div class="line">该函数接口为AW33N判断软复位源是否为指定复位源。</div>
+<div class="line">常搭配system_reset函数使用</div>
+</div>
+</div></blockquote>
+<p>原型:</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">u8</span><span class="w"> </span><span class="nf">is_system_reset</span><span class="p">(</span><span class="k">enum</span><span class="w"> </span><span class="n">RESET_FLAG</span><span class="w"> </span><span class="n">index</span><span class="p">);</span>
+</pre></div>
+</div>
+<p>参数:</p>
+<blockquote>
+<div><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>index</p></td>
+<td><p>软复位源</p></td>
+</tr>
+<tr class="row-even"><td><p>返回值</p></td>
+<td><p>1:复位源是指定复位源
+0:复位源不是指定复位源</p></td>
+</tr>
+</tbody>
+</table>
+</div></blockquote>
+<hr class="docutils" />
+</section>
+<section id="system-reset">
+<span id="id7"></span><h2>system_reset<a class="headerlink" href="#system-reset" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><div class="line-block">
+<div class="line">该函数为AW33N，调用该函数可以使系统软复位，并且可标记是什么类型的复位。</div>
+<div class="line">常搭配is_system_reset函数使用</div>
+</div>
+</div></blockquote>
+<p>原型:</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">system_reset</span><span class="p">(</span><span class="k">enum</span><span class="w"> </span><span class="n">RESET_FLAG</span><span class="w"> </span><span class="n">flag</span><span class="p">);</span>
+</pre></div>
+</div>
+<hr class="docutils" />
+</section>
+<section id="id8">
+<span id="id9"></span><h2>系统各类复位信息源查看<a class="headerlink" href="#id8" title="Permalink to this heading"></a></h2>
+<p>用户可查看power_reset.h文件</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>enum RST_REASON {
+    /*主系统*/
+    MSYS_P11_RST,                       //P11复位（本芯片不支持P11）
+    MSYS_P33_RST,                       //P33复位
+    MSYS_P33_SOFF_RST,                  //低功耗唤醒复位(soff legacy)
+    MSYS_DVDD2_POR_RST,                 //DVDD2上电
+    MSYS_DVDD_POR_RST,                  //DVDD上电
+    MSYS_SOFT_RST,                      //主系统软件复位
+    MSYS_P2M_RST,                       //低功耗唤醒复位(softoff advance &amp;&amp; deepsleep)
+    MSYS_PLM_RST,
+    MSYS_POWER_RETURN,                  //主系统未被复位
+
+    /*P11（本芯片不支持P11）*/
+    P11_PVDD_POR_RST,                   //pvdd上电
+    P11_IVS_RST,                        //低功耗唤醒复位(softoff legacy)
+    P11_P33_RST,                        //p33复位
+    P11_WDT_RST,                        //看门狗复位
+    P11_SOFT_RST,                       //软件复位
+    P11_MSYS_RST,                       //主系统复位P11
+    P11_POWER_RETURN,                   //P11系统未被复位
+
+    /*P33*/
+    P33_VDDIO_POR_RST,                  //vddio上电复位(电池/vpwr供电)
+    P33_VDDIO_LVD_RST,                  //vddio低压复位、上电复位(电池/vpwr供电)
+    P33_WDT_RST,                        //看门狗复位
+    P33_VCM_RST,                        //vcm高电平短接复位
+    P33_MCLR_RST,                       //mclr低电平短接复位
+    P33_PPINR_RST,                      //数字io输入长按复位
+    P33_P11_RST,                        //p11系统复位p33，rset_mask=0（本芯片不支持P11）
+    P33_MSYS_RST,                       //msys系统复位p33，rset_mask=0
+    P33_SOFT_RST,                       //p33软件复位，一般软件复位指此系统复位源，所有系统会直接复位。
+    P33_PPINR1_RST,                     //模拟io输入长按复位，包括charge_full、vatch、ldoint、vabt_det（本芯片不支持模拟复位）
+    P33_PPINR1_SOFT_RST,                //PINR1保护机制使能时，当软件清PINR PND1的操作发生在窗口外时产生的复位
+    P33_POWER_RETURN,                   //p33系统未被复位。
+
+    /*RTC(本芯片没有硬件RTC)*/
+    R3_VDDIO_RST,
+    R3_SOFT_RST,
+    R3_POWER_RETURN,
+
+    //BIT(32)~BIT(50)预留给软复位使用
+    P33_EXCEPTION_SOFT_RST = 32,                //异常软件复位
+    P33_ASSERT_SOFT_RST,                    //断言软件复位
+    P33_SOFT_RST_RESERVER = 50,             //软件复位
+
+
+    RST_REASON_RESERVE = 63,
+
+};
+
+
+
+enum RESET_FLAG {
+    RESET_FLAG_NULL,
+    EXCEPTION_FLAG,
+    ASSERT_FLAG,
+
+};
+
+//RESET_FLAG在RESET_REASON中偏移32位来标记
+//即：
+//EXCEPTION_FLAG ---- RESET_REASON的32位
+//ASSERT_FLAG ---- RESET_REASON的32位
+void system_reboot(enum RESET_FLAG flag);
+</pre></div>
+</div>
+<p>参数:</p>
+<blockquote>
+<div><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>flag</p></td>
+<td><p>需要标记的复位信息</p></td>
+</tr>
+</tbody>
+</table>
+</div></blockquote>
+<hr class="docutils" />
+</section>
+<section id="id10">
+<span id="id11"></span><h2>接口函数使用示例：<a class="headerlink" href="#id10" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><div class="line-block">
+<div class="line">1.调用system_reset(EXCEPTION_FLAG)后会复位；</div>
+<div class="line">2.复位之后可通过is_reset_source(P33_EXCEPTION_SOFT_RST)判断，若返回值为1，则该复位源为异常复位（即1中的EXCEPTION_FLAG）；</div>
+</div>
+</div></blockquote>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

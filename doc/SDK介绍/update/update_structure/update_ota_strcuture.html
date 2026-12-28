@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2. AW33N 升级结构和双备份升级 &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="3. AW33N 测试盒升级" href="../testbox_update/testbox_update.html" />
+    <link rel="prev" title="1. AW33N 升级简要说明" href="../update_main.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/hid/index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/spple/index.html">3. TRANSFER DEMO说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../driver/peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">2. AW33N 升级结构和双备份升级</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#id1">2.1. 主动升级和被动升级</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id2">2.2. 单备份升级</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id3">2.3. 双备份主动升级</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id4">2.4. 双备份被动升级</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#id5">2.4.1. 相关接口介绍：</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active"><span class="section-number">2. </span>AW33N 升级结构和双备份升级</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="aw33n">
+<h1><span class="section-number">2. </span>AW33N 升级结构和双备份升级<a class="headerlink" href="#aw33n" title="Permalink to this heading"></a></h1>
+<section id="id1">
+<h2><span class="section-number">2.1. </span>主动升级和被动升级<a class="headerlink" href="#id1" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>主动升级：由设备端主动向远端获取升级数据，通信协议需要能支持文件内容获取能力，<code class="docutils literal notranslate"><span class="pre">分为单备份和双备份两种</span></code>。</p></li>
+<li><p>被动升级：由远端主动推送升级数据，设备端被动写入的方式，远端可控制升级流程，仅支持双备份</p></li>
+</ul>
+</section>
+<section id="id2">
+<h2><span class="section-number">2.2. </span>单备份升级<a class="headerlink" href="#id2" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>单备份：需要使用到ota.bin(包含各种升级方式的loader，如串口，测试盒EDR、BLE、RCSP等)，升级首先需要先将loader（ota.bin里对应当前升级方式的loader）加载到<strong>VM区域</strong>（需要需要保留VM数据需要在lib_update_config.c进行配置）。加载完成之后，会在flash里写入update_record，接下来跳转到<strong>loader</strong>进行升级流程。</p></li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>VM的大小决定了单备份是否能将loader写入，如果VM空间不足以写入loader，则升级会提示loader大小错误,具体需要的大小可以通过编译最后的提示信息来得知：
+升级过程被中断，如遭遇断电，测试盒通信失败等，若当前升级流程处于loader加载的过程，则固件不会丢失。若已经加载完loader,那固件会在loader里等待继续升级（此时原有的固件已经被擦除），测试蓝牙升级可以重新搜索xxx_update或者xxx_LE_UPDATE进行升级。测试盒串口可以继续点击开始升级来升级。</p>
+</div>
+</section>
+<section id="id3">
+<h2><span class="section-number">2.3. </span>双备份主动升级<a class="headerlink" href="#id3" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>双备份升级存储结构有两个app code区域，当芯片正在运行app code1，升级时将新固件写入app code 2区域，反之亦然。升级时对app code N区域数据校验成功后，复位即可运行app code N代码。当升级中断或者新写入固件校验不成功，不会影响原来app code 的运行</p></li>
+<li><p>双备份主动升级区别于单备份升级，不需要ota.bin,也就是没有加载loader的流程，即使升级中途失败，原有的代码也不会丢失。流程图如下：</p></li>
+</ul>
+<p><img alt="主动升级流程图" src="../../_images/proactive_update.png" /></p>
+<blockquote>
+<div><p>其中app rcsp的双备份升级就是双备份主动升级，配置如下</p>
+</div></blockquote>
+<p>以<code class="docutils literal notranslate"><span class="pre">#define</span> <span class="pre">CONFIG_BOARD_AW31N_DEMO</span></code>板级为例</p>
+<ul class="simple">
+<li><p>在<code class="docutils literal notranslate"><span class="pre">apps/demo/hid/board/bd47/board_aw31n_demo_global</span> <span class="pre">build_cfg.h</span></code>打开<code class="docutils literal notranslate"><span class="pre">CONFIG_APP_OTA_EN</span></code>宏</p></li>
+<li><p>在<code class="docutils literal notranslate"><span class="pre">apps/demo/hid/board/bd47/board_aw31n_demo_global</span> <span class="pre">build_cfg.h</span></code>打开<code class="docutils literal notranslate"><span class="pre">CONFIG_DOUBLE_BANK_ENABLE</span></code>宏</p></li>
+<li><p>后续流程和单备份一致，参考AW31手机OTA升级slave章节</p></li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>双备份和单备份之间不能互相升级，配置双备份升级成功后使用强制升级工具去升级，会提示正常擦除CODE2…，说明当前flash结构已经为双备份</p>
+</div>
+</section>
+<section id="id4">
+<h2><span class="section-number">2.4. </span>双备份被动升级<a class="headerlink" href="#id4" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><p>双备份被动升级用于用户自定义的协议或者第三方协议接入，可使用<code class="docutils literal notranslate"><span class="pre">dual_bank_updata_api.h</span></code>,此种升级方式，使用的升级文件为<strong>db_update_data.bin</strong>，（需要在ini里配置flash结构为双备份，且生成db_update.bin的配置）。使用该升级方式，用户只需要提供升级的文件信息已经实现升级的数据通路（完成协议），调用提供的接口即可。ini配置：</p>
+</div></blockquote>
+<p>以<code class="docutils literal notranslate"><span class="pre">#define</span> <span class="pre">CONFIG_BOARD_AW31N_DEMO</span></code>板级为例</p>
+<ul class="simple">
+<li><p>在<code class="docutils literal notranslate"><span class="pre">apps/demo/hid/board/bd47/board_aw31n_demo_global</span> <span class="pre">build_cfg.h</span></code>打开<code class="docutils literal notranslate"><span class="pre">CONFIG_APP_OTA_EN</span></code>宏</p></li>
+<li><p>在<code class="docutils literal notranslate"><span class="pre">apps/demo/hid/board/bd47/board_aw31n_demo_global</span> <span class="pre">build_cfg.h</span></code>打开<code class="docutils literal notranslate"><span class="pre">CONFIG_DB_UPDATE_DATA_GENERATE_EN</span></code>宏</p></li>
+</ul>
+<p>双备份被动升级流程图：</p>
+<p><img alt="双备份被动升级流程图" src="../../_images/passive_update.png" /></p>
+<section id="id5">
+<h3><span class="section-number">2.4.1. </span>相关接口介绍：<a class="headerlink" href="#id5" title="Permalink to this heading"></a></h3>
+<ul class="simple">
+<li><p>u32 dual_bank_passive_update_init(u32 fw_crc, u32 fw_size, u16 max_pkt_len, void *priv);</p>
+<ul>
+<li><p>Note:初始化升级模块，创建升级任务</p></li>
+<li><p>param1: <strong>db_data_update.bin</strong>的crc</p></li>
+<li><p>param2: <strong>db_data_update.bin</strong>的大小</p></li>
+<li><p>param3: 每次调用模块写入接口写入数据的最大长度</p></li>
+<li><p>param4: reverse</p></li>
+<li><p>return: 0:succ -2:no_memroy -3:获取不到当前flash的文件接口（检查当前ini是否正确配置）</p></li>
+</ul>
+</li>
+<li><p>u32 dual_bank_update_allow_check(u32 fw_size);</p>
+<ul>
+<li><p>Note：检查当前的flash空间是否满足升级需求</p></li>
+<li><p>param1: <strong>db_data_update.bin</strong>的大小</p></li>
+<li><p>return: 0:succ -1: 升级模块未初始化 -2：当前flash空间小于升级文件需要的大小</p></li>
+</ul>
+</li>
+<li><p>u32 dual_bank_update_write(void <a class="reference external" href="https://doc.zh-jieli.com/AC63/zh-cn/master/module_demo/ota/ota_introduce.html#id1">*</a>data, u16 len, int (<a class="reference external" href="https://doc.zh-jieli.com/AC63/zh-cn/master/module_demo/ota/ota_introduce.html#id3">*</a>write_complete_cb)(void *priv))</p>
+<ul>
+<li><p>Note: 升级文件数据写入接口，数据并非调用完该接口就已经写入flash，需要等write_complete_cb回调被调用才是成功写入了</p></li>
+<li><p>param1: 写入数据的指针</p></li>
+<li><p>param2: 写入数据的长度</p></li>
+<li><p>param3: 数据写入成功的回调函数，只有该接口被调用，数据才算写入成功，这样设计是为了调用写入之后不用等到flash操作完成，可以在下次写的时候再去查上一次是否写入成功。</p></li>
+<li><p>return: 0:succ -1: 升级模块未初始化 -3： 写入的数据长度 大于初始化的时候传递的参数<strong>max_pkt_len</strong></p></li>
+</ul>
+</li>
+<li><p>u32 dual_bank_update_verify(void (<a class="reference external" href="https://doc.zh-jieli.com/AC63/zh-cn/master/module_demo/ota/ota_introduce.html#id5">*</a>crc_init_hdl)(void),u32(*crc_calc_hdl)(u32 init_crc, u8 *data, u32 len), int (*verify_result_hdl)(int calc_crc))</p>
+<ul>
+<li><p>Note: 数据校验接口，所有数据写入完成调用。</p></li>
+<li><p>param1: crc计算初始化接口，初始化CRC变量（用户端提供），传递NULL，使用默认的<strong>CRC16-CCITT Standard</strong></p></li>
+<li><p>param2: crc计算接口（用户提供），传递NULL，使用默认的<strong>CRC16-CCITT Standard</strong></p></li>
+<li><p>param2: crc计算成功回调函数，和写入数据的接口一样，需要等待回调函数通知校验结果，回调函数参数传参<strong>calc_crc</strong>为1时，校验成功，为0则表示校验失败。</p></li>
+</ul>
+</li>
+<li><p>u32 dual_bank_update_burn_boot_info(int(<a class="reference external" href="https://doc.zh-jieli.com/AC63/zh-cn/master/module_demo/ota/ota_introduce.html#id7">*</a>burn_boot_info_result_hdl)(int err));</p>
+<ul>
+<li><p>Note: boot_info写入接口，在校验成功之后调用，cpu复位之后则会运行新的代码。</p></li>
+<li><p>param1: boot_info成功写入回调。 -1表示写入失败，0表示写入成功。</p></li>
+<li><p>return: -1: 升级模块未初始化</p></li>
+</ul>
+</li>
+<li><p>u32 dual_bank_passive_update_exit(void *priv);</p>
+<ul>
+<li><p>Note: 释放升级模块资源，在失败或者升级结束之后调用。</p></li>
+<li><p>param1: reverse</p></li>
+</ul>
+</li>
+<li><p>u8 dual_bank_update_verify_without_crc(void)</p>
+<ul>
+<li><p>Note: 对于手机没有传CRC过来的方案，提供该接口来进行crc校验</p></li>
+<li><p>return: 0: 校验成功 1：校验失败。</p></li>
+</ul>
+</li>
+</ul>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="../update_main.html" class="btn btn-neutral float-left" title="1. AW33N 升级简要说明" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="../testbox_update/testbox_update.html" class="btn btn-neutral float-right" title="3. AW33N 测试盒升级" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

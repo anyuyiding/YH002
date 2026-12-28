@@ -1,0 +1,1753 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1.1. 蓝牙接口说明 &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="1.2. 蓝牙协议简介" href="bt_profeil.html" />
+    <link rel="prev" title="1. 蓝牙说明" href="index.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../module_demo/index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../module_demo/hid/index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../module_demo/spple/index.html">3. TRANSFER DEMO说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../driver/peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">1. 蓝牙说明</a><ul class="current">
+<li class="toctree-l2 current"><a class="current reference internal" href="#">1.1. 蓝牙接口说明</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#bt-gatt-init">1.1.1. 蓝牙初始化</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#api">1.1.2. 蓝牙全部api</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="bt_profeil.html">1.2. 蓝牙协议简介</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="index.html"><span class="section-number">1. </span>蓝牙说明</a></li>
+      <li class="breadcrumb-item active"><span class="section-number">1.1. </span>蓝牙接口说明</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="bt-api">
+<span id="id1"></span><h1><span class="section-number">1.1. </span>蓝牙接口说明<a class="headerlink" href="#bt-api" title="Permalink to this heading"></a></h1>
+<section id="bt-gatt-init">
+<span id="id2"></span><h2><span class="section-number">1.1.1. </span>蓝牙初始化<a class="headerlink" href="#bt-gatt-init" title="Permalink to this heading"></a></h2>
+<p>蓝牙初始化部分以hid里面的app_keyboard.c case进行举例说明。</p>
+<ul class="simple">
+<li><dl class="simple">
+<dt>void bt_pll_para(u32 osc, u32 sys, u8 low_power, u8 xosc)。</dt><dd><ul>
+<li><p>[brief] 设置蓝牙pll参数</p></li>
+<li><p>[in] osc：蓝牙时钟频率； sys：系统时钟频率； low_power：待定；xosc：待定。</p></li>
+<li><p>[out]</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>void user_sele_dut_mode(bool set)。</dt><dd><ul>
+<li><p>[brief] 设置蓝牙dut模式使能。</p></li>
+<li><p>[in] set：设置使能或者失能，默认不调用为失能。</p></li>
+<li><p>[out]</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>void btstack_ble_start_before_init(const ble_init_cfg_t <a href="#id3"><span class="problematic" id="id4">*</span></a>cfg, int param)。</dt><dd><ul>
+<li><p>[brief]  协议栈配置，协议栈初始化前调用。</p></li>
+<li><p>[in] cfg：蓝牙初始化配置； param：预留。</p></li>
+<li><p>[out]</p></li>
+<li><p>[note] cfg参数包括对蓝牙图标设置，hid设备对report_map设置，设备电量设置。</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">le_hogp_set_icon</span><span class="p">(</span><span class="n">cfg</span><span class="o">-&gt;</span><span class="n">appearance</span><span class="p">);</span><span class="c1">//蓝牙图标设置</span>
+<span class="n">le_hogp_set_ReportMap</span><span class="p">((</span><span class="n">u8</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">cfg</span><span class="o">-&gt;</span><span class="n">report_map</span><span class="p">,</span><span class="w"> </span><span class="n">cfg</span><span class="o">-&gt;</span><span class="n">report_map_size</span><span class="p">);</span><span class="c1">//设置hid report_map</span>
+<span class="n">le_hogp_regiest_get_battery</span><span class="p">(</span><span class="n">app_power_get_vbat_percent</span><span class="p">);</span><span class="c1">//电量设置</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><dl class="simple">
+<dt>void bt_ble_before_start_init(void)。</dt><dd><ul>
+<li><p>[brief]  协议栈配置，对ble_comm_init(&amp;hogp_gatt_control_block)主要说明</p></li>
+<li><p>[in] hogp_gatt_control_block GATT传参</p></li>
+<li><p>[out]</p></li>
+<li><p>[note] 设置mut大小（GATT收发包大小）</p></li>
+<li><p>[note] gatt cbuffer大小（GATT收发数据使用的buffer）</p></li>
+<li><p>[note] server_config配置GATT从机配置，包括att_read/att_write/event_packet回调（用于接收主机数据处理）</p></li>
+<li><p>[note] client_config配置GATT主机配置，一般只包括event_packet回调</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="n">gatt_ctrl_t</span><span class="w"> </span><span class="n">hogp_gatt_control_block</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">   </span><span class="c1">//public</span>
+<span class="w">   </span><span class="p">.</span><span class="n">mtu_size</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ATT_LOCAL_MTU_SIZE</span><span class="p">,</span><span class="c1">//设置mut大小</span>
+<span class="p">.</span><span class="n">cbuffer_size</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ATT_SEND_CBUF_SIZE</span><span class="p">,</span><span class="c1">//gatt cbuffer大小</span>
+<span class="w">   </span><span class="p">.</span><span class="n">multi_dev_flag</span><span class="w">      </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">  </span><span class="c1">//多机使用标识</span>
+</pre></div>
+</div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">const</span><span class="w"> </span><span class="n">gatt_server_cfg_t</span><span class="w"> </span><span class="n">hogp_server_init_cfg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="p">.</span><span class="n">att_read_cb</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&amp;</span><span class="n">hogp_att_read_callback</span><span class="p">,</span><span class="w">     </span><span class="c1">//处理client 读操作，profile的读属性uuid 有配置 DYNAMIC 关键字，就有read_callback 回调</span>
+<span class="w">    </span><span class="p">.</span><span class="n">att_write_cb</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&amp;</span><span class="n">hogp_att_write_callback</span><span class="p">,</span><span class="w">   </span><span class="c1">//处理client 写操作，profile的读属性uuid 有配置 DYNAMIC 关键字，就有write_callback 回调</span>
+<span class="w">    </span><span class="p">.</span><span class="n">event_packet_handler</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&amp;</span><span class="n">hogp_event_packet_handler</span><span class="p">,</span><span class="c1">//处理 gatt common 事件，hci &amp; gatt</span>
+<span class="p">};</span>
+</pre></div>
+</div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">gatt_client_cfg_t</span><span class="w"> </span><span class="n">central_client_init_cfg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="p">.</span><span class="n">event_packet_handler</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">dg_central_event_packet_handler</span><span class="p">,</span><span class="c1">//处理 gatt common 事件，hci &amp; gatt</span>
+<span class="p">};</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><dl class="simple">
+<dt>void le_hogp_set_reconnect_adv_cfg(u8 adv_type, u32 adv_timeout)。</dt><dd><ul>
+<li><p>[brief]  配置回连广播使用的参数</p></li>
+<li><p>[in] adv_type：回连广播类型； adv_timeout：回连广播超时时间。</p></li>
+<li><p>[out]</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>void cfg_file_parse(u8 idx)。</dt><dd><ul>
+<li><p>[brief]  蓝牙地址/名字/发射功率配置</p></li>
+<li><p>[in] idx 预留。</p></li>
+<li><p>[out]</p></li>
+<li><p>[note] user_cfg.c中ble_name可以设置蓝牙的名字。</p></li>
+<li><p>[note] 蓝牙地址按照规范生成，且生成一次不会再变化（存到vm里面）</p></li>
+<li><p>[note] 通过设置SET_BLE_TX_POWER_LEVEL定义可以选择不同的发射功率档位</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">BT_CONFIG</span><span class="w"> </span><span class="n">bt_cfg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">   </span><span class="p">.</span><span class="n">ble_name</span><span class="w">        </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;AW33N_HID&quot;</span><span class="p">,</span>
+</pre></div>
+</div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">syscfg_read</span><span class="p">(</span><span class="n">CFG_BT_MAC_ADDR</span><span class="p">,</span><span class="w"> </span><span class="n">bt_mac_addr_for_testbox</span><span class="p">,</span><span class="w"> </span><span class="mi">6</span><span class="p">);</span><span class="c1">//读取mac_addr</span>
+</pre></div>
+</div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define  SET_BLE_TX_POWER_LEVEL        (2)</span><span class="c1">//0dBm</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><dl class="simple">
+<dt>int btstack_init()。</dt><dd><ul>
+<li><p>[brief]  蓝牙协议栈初始化</p></li>
+<li><p>[in]</p></li>
+<li><p>[out]</p></li>
+<li><p>[note] 信息说明：在log中 <cite>le_support:2，1</cite> 的打印，第一个参数BIT(1)代表是BLE，第二个参数代表蓝牙处于什么模式，1为普通模式。</p></li>
+<li><p>[note] 信息说明：log中 <cite>le_config:1 1 0 0</cite> 的打印，参数1为config_le_hci_connection_num（总配置的链路数），参数2为config_le_gatt_server_num（配置的从机个数），参数3为config_le_gatt_client_num（配置的主机个数），参数4为config_le_sm_support_enable（是否支持加密）</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//蓝牙BLE</span>
+<span class="w">          </span><span class="cp">#define BT_MODULE_LE                        BIT(1)</span>
+<span class="w">          </span><span class="c1">//蓝牙模式</span>
+<span class="w">          </span><span class="cp">#define BT_NORMAL      0x01</span><span class="c1">//普通模式</span>
+<span class="w">          </span><span class="cp">#define BT_BQB         0x02</span><span class="c1">//BQB模式</span>
+<span class="w">          </span><span class="cp">#define BT_FCC         0x04</span><span class="c1">//FCC模式</span>
+<span class="w">          </span><span class="cp">#define BT_FRE         0x10</span><span class="c1">//FRE模式 no use</span>
+<span class="w">          </span><span class="cp">#define BT_PER         0x20</span><span class="c1">//PER模式 no use</span>
+<span class="w">          </span><span class="cp">#define BT_QUA         0x40</span><span class="c1">//QUA模式 no use</span>
+<span class="w">          </span><span class="cp">#define CONFIG_BT_MODE             BT_NORMAL</span><span class="c1">//设置为普通模式</span>
+</pre></div>
+</div>
+</section>
+<section id="api">
+<h2><span class="section-number">1.1.2. </span>蓝牙全部api<a class="headerlink" href="#api" title="Permalink to this heading"></a></h2>
+<p>蓝牙相关 API 介绍，具体软件代码见 <code class="docutils literal notranslate"><span class="pre">apps/include_lib/bt_include/le/ble_api.h</span></code></p>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-defines">Defines</p>
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_set_own_address_type">
+<span class="target" id="ble__api_8h_1a2adac86f5dc585d38b3330662fc18679"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_set_own_address_type</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">address_type</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_set_own_address_type" title="Permalink to this definition"></a><br /></dt>
+<dd><p>配置设备的地址类型，默认为 0(public address). </p>
+<p>\function ble_cmd_ret_e ble_op_set_own_address_type(u8 address_type).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>!!!注意:设置的时候必须在、设置广播参数、或者扫描参数、或者创建连接参数前配置好. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>address_type</strong> – <strong>[in]</strong> Range: 0x00 to 0x03.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_adv_enable">
+<span class="target" id="ble__api_8h_1a5c95b6eebc5e6ba58c9518f8aa4d260b"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_adv_enable</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">enable</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_adv_enable" title="Permalink to this definition"></a><br /></dt>
+<dd><p>开关BLE广播. </p>
+<p>\function ble_cmd_ret_e ble_op_adv_enable(int enable).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>!!!注意：开广播前必现先配置好广播的参数. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>enable</strong> – <strong>[in]</strong> 广播使能 :0(dis) or 1(en).</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_set_adv_filter_policy">
+<span class="target" id="ble__api_8h_1a116c341d837d233a7ab836001d10702a"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_set_adv_filter_policy</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">type</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_set_adv_filter_policy" title="Permalink to this definition"></a><br /></dt>
+<dd><p>配置广播过滤策略(决定链路层如何处理扫描、连接请求);默认为 0. </p>
+<p>\function ble_cmd_ret_e ble_op_set_adv_filter_policy(u8 type).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>!!!注意：设置的时候必须在“设置广播参数ble_op_set_adv_param前配置好. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>type</strong> – <strong>[in]</strong> 类型 :Range: 0x00 to 0x03.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_set_adv_param">
+<span class="target" id="ble__api_8h_1af0c9e9399f71b2c3c852f1cfa945ec77"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_set_adv_param</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">adv_interval</span></span>, <span class="n"><span class="pre">adv_type</span></span>, <span class="n"><span class="pre">adv_channel</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_set_adv_param" title="Permalink to this definition"></a><br /></dt>
+<dd><p>配置广播参数. </p>
+<p>\function ble_cmd_ret_e ble_op_set_adv_param(u16 adv_interval,u8 adv_type).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>!!!注意：设置的时候必现在广播关闭的状态下. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>adv_interval</strong> – <strong>[in]</strong> 广播周期,Range: 0x0020 to 0x4000 (unit: 0.625ms). </p></li>
+<li><p><strong>adv_type</strong> – <strong>[in]</strong> 广播类型,Range: 0x00 to 0x04. </p></li>
+<li><p><strong>adv_channel</strong> – <strong>[in]</strong> 广播类型通道,range:Range: 0x01 to 0x07.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_set_adv_param_ext">
+<span class="target" id="ble__api_8h_1a5b63c6696564875e8efb3c6f3a4faa13"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_set_adv_param_ext</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">adv_interval</span></span>, <span class="n"><span class="pre">adv_type</span></span>, <span class="n"><span class="pre">adv_channel</span></span>, <span class="n"><span class="pre">peer_info</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_set_adv_param_ext" title="Permalink to this definition"></a><br /></dt>
+<dd><p>配置广播参数+配对信息(相比配对广播参数,这个函数主要是针对定向广播使用). </p>
+<p>\function ble_cmd_ret_e ble_op_set_adv_param_ext(u16 adv_interval,u8 adv_type,u8 adv_channel,const u8 *peer_info).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>!!!注意：设置的时候必现在广播关闭的状态下. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>adv_interval</strong> – <strong>[in]</strong> 广播周期,Range: 0x0020 to 0x4000 (unit: 0.625ms). </p></li>
+<li><p><strong>adv_type</strong> – <strong>[in]</strong> 广播类型,Range: 0x00 to 0x04. </p></li>
+<li><p><strong>adv_channel</strong> – <strong>[in]</strong> 广播类型通道,range:Range: 0x01 to 0x07. </p></li>
+<li><p><strong>peer_info</strong> – <strong>[in]</strong> (全局变量地址),定向广播时，填入对方的地址信息.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_set_adv_data">
+<span class="target" id="ble__api_8h_1a5850d9d004ab8ace3b10fb2c7683e557"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_set_adv_data</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">adv_len</span></span>, <span class="n"><span class="pre">adv_data</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_set_adv_data" title="Permalink to this definition"></a><br /></dt>
+<dd><p>配置广播 Advertising Data内容. </p>
+<p>\function ble_cmd_ret_e ble_op_set_adv_data(u8 adv_len,const *u8 adv_data).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>!!!注意：设置的时候必现在广播关闭的状态下. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>adv_len</strong> – <strong>[in]</strong> adv 数据包长度，Range: 0x00 to 0x1f. </p></li>
+<li><p><strong>adv_data</strong> – <strong>[in]</strong> (全局变量地址)，adv数据包地址.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_set_rsp_data">
+<span class="target" id="ble__api_8h_1aaf986c886f4d00b9bd23d0a4b70e8e62"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_set_rsp_data</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">rsp_len</span></span>, <span class="n"><span class="pre">rsp_data</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_set_rsp_data" title="Permalink to this definition"></a><br /></dt>
+<dd><p>配置广播 Scan Response Data内容. </p>
+<p>\function ble_cmd_ret_e ble_op_set_rsp_data(u8 rsp_len,const *u8 rsp_data).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>!!!注意：设置的时候必现在广播关闭的状态下. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>rsp_len</strong> – <strong>[in]</strong> rsp 包长度，Range: 0x00 to 0x1f. </p></li>
+<li><p><strong>adv_data</strong> – <strong>[in]</strong> (全局变量地址)，rsp数据包地址.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_disconnect">
+<span class="target" id="ble__api_8h_1a532e9ef59c35522086347f0eb23cc45e"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_disconnect</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">con_handle</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_disconnect" title="Permalink to this definition"></a><br /></dt>
+<dd><p>请求断开 ble 连接. </p>
+<p>\function ble_cmd_ret_e ble_op_disconnect(u16 con_handle).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>con_handle</strong> – <strong>[in]</strong> range: &gt;0.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_disconnect_ext">
+<span class="target" id="ble__api_8h_1ab74874161e25f5d0c851c97099c11e90"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_disconnect_ext</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">con_handle</span></span>, <span class="n"><span class="pre">reason</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_disconnect_ext" title="Permalink to this definition"></a><br /></dt>
+<dd><p>请求断开 ble 连接,by reason </p>
+<p>\function ble_cmd_ret_e ble_op_disconnect(u16 con_handle).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>con_handle</strong> – <strong>[in]</strong> range: &gt;0. </p></li>
+<li><p><strong>reason</strong> – <strong>[in]</strong> range: see spec.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_att_send_init">
+<span class="target" id="ble__api_8h_1a655b416d40d2c5d4a7171f26d947f741"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_att_send_init</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">con_handle</span></span>, <span class="n"><span class="pre">att_ram_addr</span></span>, <span class="n"><span class="pre">att_ram_size</span></span>, <span class="n"><span class="pre">att_payload_size</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_att_send_init" title="Permalink to this definition"></a><br /></dt>
+<dd><p>配置ATT发送模块RAM大小. </p>
+<p>\function ble_cmd_ret_e ble_op_att_send_init(u16 con_handle,u8 *att_ram_addr,int att_ram_size,int att_payload_size).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>con_handle</strong> – <strong>[in]</strong> range: &gt;0. </p></li>
+<li><p><strong>att_ram_addr</strong> – <strong>[in]</strong> 传入ATT发送模块ram地址，地址按4字节对齐. </p></li>
+<li><p><strong>att_ram_size</strong> – <strong>[in]</strong> 传入ATT发送模块ram大小. </p></li>
+<li><p><strong>att_payload_size</strong> – <strong>[in]</strong> 发送ATT包payload的最大长度 &lt;= MTU的payload,range：20 to MTU的payload size.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_multi_att_send_init">
+<span class="target" id="ble__api_8h_1a24563929d731312e7e1b879b5da6bc4b"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_multi_att_send_init</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">att_ram_addr</span></span>, <span class="n"><span class="pre">att_ram_size</span></span>, <span class="n"><span class="pre">att_payload_size</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_multi_att_send_init" title="Permalink to this definition"></a><br /></dt>
+<dd><p>MULTI API: 配置ATT发送模块初始化. </p>
+<p>\function ble_cmd_ret_e ble_op_multi_att_send_init(u8 *att_ram_addr,int att_ram_size,int att_payload_size).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>多机处理,只需要初始化一次就可以. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>att_ram_addr</strong> – <strong>[in]</strong> 传入ATT发送模块ram地址，地址按4字节对齐. </p></li>
+<li><p><strong>att_ram_size</strong> – <strong>[in]</strong> 传入ATT发送模块ram大小. </p></li>
+<li><p><strong>att_payload_size</strong> – <strong>[in]</strong> 发送ATT包payload的最大长度 &lt;= MTU的payload，range：20 to MTU的payload size.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_multi_att_send_conn_handle">
+<span class="target" id="ble__api_8h_1aa47d3f95989bacf8a389e461cd6f8646"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_multi_att_send_conn_handle</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">con_handle</span></span>, <span class="n"><span class="pre">handle_index</span></span>, <span class="n"><span class="pre">role</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_multi_att_send_conn_handle" title="Permalink to this definition"></a><br /></dt>
+<dd><p>MULTI API: 配置ATT模块 使用的连接con_handle. </p>
+<p>\function ble_cmd_ret_e ble_op_multi_att_send_conn_handle(u16 con_handle,int handle_index,int0 rolev).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>多机处理. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>con_handle</strong> – <strong>[in]</strong> range：&gt;0. </p></li>
+<li><p><strong>handle_index</strong> – <strong>[in]</strong> range: 0~7 //多连接的hanlde id. </p></li>
+<li><p><strong>role</strong> – <strong>[in]</strong> range: 0-gatt_sever,1-gatt_client.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_att_set_send_mtu">
+<span class="target" id="ble__api_8h_1a9e20674070ce6e4d8513dfb355201957"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_att_set_send_mtu</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">mtu</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_att_set_send_mtu" title="Permalink to this definition"></a><br /></dt>
+<dd><p>根据对方的接收MTU大小，配置本地可发送MTU的payload大小. </p>
+<p>\function ble_cmd_ret_e ble_op_att_set_send_mtu(u16 mtu).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>mtu</strong> – <strong>[in]</strong> 对方mtu payload的大小.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_multi_att_set_send_mtu">
+<span class="target" id="ble__api_8h_1a78bfcf5352fb8fdd6bfaa9059d60e577"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_multi_att_set_send_mtu</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">con_handle</span></span>, <span class="n"><span class="pre">mtu</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_multi_att_set_send_mtu" title="Permalink to this definition"></a><br /></dt>
+<dd><p>MULTI API: 根据对方的接收MTU大小，配置本地可发送的MTU的大小. </p>
+<p>\function ble_cmd_ret_e ble_op_multi_att_set_send_mtu(u16 con_handle,u16 mtu).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>con_handle</strong> – <strong>[in]</strong> 连接 con_handle,range：&gt;0. </p></li>
+<li><p><strong>mtu</strong> – <strong>[in]</strong> 对方mtu payload的大小.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_att_get_remain">
+<span class="target" id="ble__api_8h_1a357feee80a2a9722758dbd99eb637e19"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_att_get_remain</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">remain_size_ptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_att_get_remain" title="Permalink to this definition"></a><br /></dt>
+<dd><p>获取ATT发送模块，cbuffer可写入数据的长度. </p>
+<p>\function ble_cmd_ret_e ble_op_att_get_remain(int *remain_size_ptr).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>TODO 裸机中请勿多次调用，增加协议栈消耗 </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>remain_size_ptr</strong> – <strong>[out]</strong> 输出可写入长度值.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_multi_att_get_remain">
+<span class="target" id="ble__api_8h_1ac308c420c8c987af8708807b19b77c07"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_multi_att_get_remain</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">con_handle</span></span>, <span class="n"><span class="pre">remain_size_ptr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_multi_att_get_remain" title="Permalink to this definition"></a><br /></dt>
+<dd><p>MULTI API: 获取ATT发送模块，cbuffer 可写入数据的长度. </p>
+<p>\function ble_cmd_ret_e ble_op_multi_att_get_remain(u16 con_handle,int *remain_size_ptr).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>con_handle</strong> – <strong>[in]</strong> range：&gt;0. </p></li>
+<li><p><strong>remain_size_ptr</strong> – <strong>[out]</strong> 输出可写入长度值.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_att_send_data">
+<span class="target" id="ble__api_8h_1a53ceddb684a56bc8b3c9798f0f450e7a"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_att_send_data</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">att_handle</span></span>, <span class="n"><span class="pre">data</span></span>, <span class="n"><span class="pre">len</span></span>, <span class="n"><span class="pre">att_op_type</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_att_send_data" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ATT操作handle发送数据. </p>
+<p>\function ble_cmd_ret_e ble_op_att_send_data(u16 att_handle,u8 *data,u16 len, att_op_type_e att_op_type).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>att_handle</strong> – <strong>[in]</strong> att操作的handle. </p></li>
+<li><p><strong>data</strong> – <strong>[in]</strong> 数据地址. </p></li>
+<li><p><strong>len</strong> – <strong>[in]</strong> 数据长度 &lt;= cbuffer 可写入的长度. </p></li>
+<li><p><strong>att_op_type</strong> – <strong>[in]</strong> see att_op_type_e (att.h).</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_multi_att_send_data">
+<span class="target" id="ble__api_8h_1abd738b02c9b963b17c44ac25f9ba3b12"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_multi_att_send_data</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">con_handle</span></span>, <span class="n"><span class="pre">att_handle</span></span>, <span class="n"><span class="pre">data</span></span>, <span class="n"><span class="pre">len</span></span>, <span class="n"><span class="pre">att_op_type</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_multi_att_send_data" title="Permalink to this definition"></a><br /></dt>
+<dd><p>MULTI API: ATT操作handle发送数据. </p>
+<p>\function ble_cmd_ret_e ble_op_multi_att_send_data(u16 con_handle,u16 att_handle,u8 *data,u16 len, att_op_type_e att_op_type).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>多机处理. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>con_handle</strong> – <strong>[in]</strong> 连接 con_handle,range：&gt;0. </p></li>
+<li><p><strong>att_handle</strong> – <strong>[in]</strong> att操作handle. </p></li>
+<li><p><strong>data</strong> – <strong>[in]</strong> 数据地址. </p></li>
+<li><p><strong>len</strong> – <strong>[in]</strong> 数据长度 &lt;= cbuffer 可写入的长度. </p></li>
+<li><p><strong>att_op_type</strong> – <strong>[in]</strong> see att_op_type_e (att.h).</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_att_clear_send_data">
+<span class="target" id="ble__api_8h_1aa1a72fb76035b53bc3c1de298040fc8c"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_att_clear_send_data</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">void</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_att_clear_send_data" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ATT操作,清缓存发送的数据缓存 </p>
+<p>\function ble_op_att_clear_data(void).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_conn_param_request">
+<span class="target" id="ble__api_8h_1a988164ce0a10b06bb590d2c0b93fc633"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_conn_param_request</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">con_handle</span></span>, <span class="n"><span class="pre">con_param</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_conn_param_request" title="Permalink to this definition"></a><br /></dt>
+<dd><p>从机请求更新连接参数,走l2cap命令. </p>
+<p>\function ble_cmd_ret_e ble_op_conn_param_request(u16 con_handle,const struct conn_update_param_t *con_param).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>con_handle</strong> – <strong>[in]</strong> 连接 con_handle,range：&gt;0. </p></li>
+<li><p><strong>con_param</strong> – <strong>[in]</strong> (全局变量地址),连接参数.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_set_data_length">
+<span class="target" id="ble__api_8h_1ac836e17322c6b04bdae047187608a6d8"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_set_data_length</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">con_handle</span></span>, <span class="n"><span class="pre">tx_octets</span></span>, <span class="n"><span class="pre">tx_time</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_set_data_length" title="Permalink to this definition"></a><br /></dt>
+<dd><p>发起data length 交换.(btctrl的feature打开支持DLE) </p>
+<p>\function ble_cmd_ret_e ble_op_set_data_length(u16 con_handle,u16 tx_octets,u16 tx_time).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>tx_octets</strong> – <strong>[in]</strong> DLE发送长度. </p></li>
+<li><p><strong>tx_time</strong> – <strong>[in]</strong> DLE发送事件.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_set_ext_adv_param">
+<span class="target" id="ble__api_8h_1affae49cfd491aac110593e72c71739b2"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_set_ext_adv_param</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">param</span></span>, <span class="n"><span class="pre">param_len</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_set_ext_adv_param" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble5.0 配置广播参数. </p>
+<p>\function ble_cmd_ret_e ble_op_set_ext_adv_param(u8 *param,u16 param_len).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>param</strong> – <strong>[in]</strong> 广播参数. </p></li>
+<li><p><strong>tx_time</strong> – <strong>[in]</strong> 参数长度.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_set_ext_adv_data">
+<span class="target" id="ble__api_8h_1ad083758960fbf59b96020409695cb147"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_set_ext_adv_data</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">data</span></span>, <span class="n"><span class="pre">data_len</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_set_ext_adv_data" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble5.0 配置 adv 数据包. </p>
+<p>\function ble_cmd_ret_e ble_op_set_ext_adv_data(u8 *data,u16 data_len).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>data</strong> – <strong>[in]</strong> 数据包内容. </p></li>
+<li><p><strong>data_len</strong> – <strong>[in]</strong> 数据包长度.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_set_ext_rsp_data">
+<span class="target" id="ble__api_8h_1a49dd417607fb09ae1e779a09507c413d"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_set_ext_rsp_data</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">data</span></span>, <span class="n"><span class="pre">data_len</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_set_ext_rsp_data" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble5.0 配置 respond 数据包. </p>
+<p>\function ble_cmd_ret_e ble_op_set_ext_rsp_data(u8 *data,u16 data_len).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>data</strong> – <strong>[in]</strong> 数据包内容. </p></li>
+<li><p><strong>data_len</strong> – <strong>[in]</strong> 数据包长度.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_set_ext_adv_enable">
+<span class="target" id="ble__api_8h_1a19f25eef3e4765da153d6bc5856578dd"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_set_ext_adv_enable</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">cmd</span></span>, <span class="n"><span class="pre">cmd_len</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_set_ext_adv_enable" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble5.0 开关广播. </p>
+<p>\function ble_cmd_ret_e ble_op_set_ext_adv_enable(u8 *cmd,u16 cmd_le).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>cmd</strong> – <strong>[in]</strong> 命令信息. </p></li>
+<li><p><strong>cmd_len</strong> – <strong>[in]</strong> 命令长度.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_set_ext_phy">
+<span class="target" id="ble__api_8h_1ab6c6410ebafd26576dd4968fab5dd7ba"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_set_ext_phy</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">con_handle</span></span>, <span class="n"><span class="pre">all_phys</span></span>, <span class="n"><span class="pre">tx_phy</span></span>, <span class="n"><span class="pre">rx_phy</span></span>, <span class="n"><span class="pre">phy_options</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_set_ext_phy" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble5.0 配置phy. </p>
+<p>\function ble_cmd_ret_e ble_op_set_ext_phy(u16 con_handle,u16 all_phys,u16 tx_phy,u16 rx_phy,u16 phy_options).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>con_handle</strong> – <strong>[in]</strong> 连接 con_handle,range：&gt;0. </p></li>
+<li><p><strong>all_phys</strong> – <strong>[in]</strong> 0. </p></li>
+<li><p><strong>tx_phy</strong> – <strong>[in]</strong> CONN_SET_CODED_PHY. </p></li>
+<li><p><strong>rx_phy</strong> – <strong>[in]</strong> CONN_SET_CODED_PHY. </p></li>
+<li><p><strong>phy_options</strong> – <strong>[in]</strong> CONN_SET_PHY_OPTIONS.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_set_ext_scan_param">
+<span class="target" id="ble__api_8h_1ae358c4fe09a715a9294d8f60b27254a3"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_set_ext_scan_param</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">param</span></span>, <span class="n"><span class="pre">param_len</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_set_ext_scan_param" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble5.0 配置 主机scan 参数. </p>
+<p>\function ble_cmd_ret_e ble_op_set_ext_scan_param(u8 *param,u16 param_le).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>param</strong> – <strong>[in]</strong> 参数内容. </p></li>
+<li><p><strong>param_len</strong> – <strong>[in]</strong> 参数长度.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_ext_scan_enable">
+<span class="target" id="ble__api_8h_1af11939cd575bffe444654ca24e700b8e"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_ext_scan_enable</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">cmd</span></span>, <span class="n"><span class="pre">cmd_len</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_ext_scan_enable" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble5.0 配置 主机scan 开关. </p>
+<p>\function ble_cmd_ret_e ble_op_ext_scan_enable(u8 *cmd,u16 cmd_le).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>cmd</strong> – <strong>[in]</strong> 命令信息. </p></li>
+<li><p><strong>cmd_len</strong> – <strong>[in]</strong> 命令长度.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_ext_create_conn">
+<span class="target" id="ble__api_8h_1a486e64dfe92ce12a5ec3193b569d8a16"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_ext_create_conn</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">conn_param</span></span>, <span class="n"><span class="pre">param_len</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_ext_create_conn" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble5.0 配置 主机创建连接监听. </p>
+<p>\function ble_cmd_ret_e ble_op_ext_create_conn(u8 *conn_param,u16 param_len_len).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>conn_param</strong> – <strong>[in]</strong> 连接参数信息. </p></li>
+<li><p><strong>param_len</strong> – <strong>[in]</strong> 参数长度.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_latency_skip">
+<span class="target" id="ble__api_8h_1a9004c64ff6514ef25f46a3cc4620c9fd"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_latency_skip</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">con_handle</span></span>, <span class="n"><span class="pre">skip_interval</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_latency_skip" title="Permalink to this definition"></a><br /></dt>
+<dd><p>忽略进入latency 作用的次数 </p>
+<p>\function ble_cmd_ret_e ble_op_latency_skip(u16 con_handle,u16 skip_interval).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>!!!注意：让设备不进入latency模式，加快响应速度，但会耗电. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>con_handle</strong> – <strong>[in]</strong> range：&gt;0. </p></li>
+<li><p><strong>skip_interval</strong> – <strong>[in]</strong> 忽略的interval的次数.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_latency_open">
+<span class="target" id="ble__api_8h_1af48038d141363f0fa4567e94b60f21b8"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_latency_open</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">con_handle</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_latency_open" title="Permalink to this definition"></a><br /></dt>
+<dd><p>打开latency </p>
+<p>\function ble_cmd_ret_e ble_op_latency_open(u16 con_handle).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>con_handle</strong> – <strong>[in]</strong> range：&gt;0.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_latency_close">
+<span class="target" id="ble__api_8h_1a5fb303c2bb3e296bcbbdc82514b04198"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_latency_close</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">con_handle</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_latency_close" title="Permalink to this definition"></a><br /></dt>
+<dd><p>关闭latency </p>
+<p>\function ble_cmd_ret_e ble_op_latency_close(u16 con_handle).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>con_handle</strong> – <strong>[in]</strong> range：&gt;0.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_test_key_num">
+<span class="target" id="ble__api_8h_1a679b3787a0766122d5b0511eb997488b"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_test_key_num</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">con_handle</span></span>, <span class="n"><span class="pre">key_num</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_test_key_num" title="Permalink to this definition"></a><br /></dt>
+<dd><p>测试盒识别按键测试. </p>
+<p>\function ble_cmd_ret_e ble_op_test_key_num(u16 con_handle,u8 key_num).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>con_handle</strong> – <strong>[in]</strong> range：&gt;0. </p></li>
+<li><p><strong>key_num</strong> – <strong>[in]</strong> 按键.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_stack_exit">
+<span class="target" id="ble__api_8h_1ac779fdc63fc67356bf614dfa831fa86e"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_stack_exit</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">control</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_stack_exit" title="Permalink to this definition"></a><br /></dt>
+<dd><p>退出ble协议栈. </p>
+<p>\function ble_cmd_ret_e ble_op_stack_exit(u8 control).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>若已调用btstack_exit退出,则无需调用此接口 </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>control</strong> – <strong>[in]</strong> : 0&amp;#8212;退出stack(默认),1&amp;#8212;退出stack + controller.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_regist_thread_call">
+<span class="target" id="ble__api_8h_1a58da5234b136bf6f80a7f270607ef9ee"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_regist_thread_call</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">thread_callback</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_regist_thread_call" title="Permalink to this definition"></a><br /></dt>
+<dd><p>挂载协议栈线程调用. </p>
+<p>\function ble_cmd_ret_e ble_op_regist_thread_call(void (*thread_callback)(void)).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>用于同步线程处理，慎用 </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>thread_callback</strong> – <strong>[in]</strong> 回调函数.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_scan_enable">
+<span class="target" id="ble__api_8h_1a7654216d2b85d9f59a2a11202a80b2b7"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_scan_enable</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">enable</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_scan_enable" title="Permalink to this definition"></a><br /></dt>
+<dd><p>开关BLE搜索扫描. </p>
+<p>\function ble_cmd_ret_e ble_op_scan_enable(u8 enable).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>filter_duplicate 默认为 1. </p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>!!!注意：开搜索前必现先配置好搜索的参数ble_op_set_scan_param. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>enable</strong> – <strong>[in]</strong> 0 or 1.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_scan_enable2">
+<span class="target" id="ble__api_8h_1a338374c7ec97cbf88fe744e34c844e1e"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_scan_enable2</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">enable</span></span>, <span class="n"><span class="pre">filter_duplicate</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_scan_enable2" title="Permalink to this definition"></a><br /></dt>
+<dd><p>开关BLE搜索扫描2. </p>
+<p>\function ble_cmd_ret_e ble_op_scan_enable2(u8 enable,u8 filter_duplicate).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>filter_duplicate 默认为 1. </p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>!!!注意：开搜索前必现先配置好搜索的参数ble_op_set_scan_param. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>enable</strong> – <strong>[in]</strong> 0 or 1. </p></li>
+<li><p><strong>filter_duplicate</strong> – <strong>[in]</strong> 0 or 1.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_set_scan_filter_policy">
+<span class="target" id="ble__api_8h_1a360106aae873f9fa892a23986eb63b69"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_set_scan_filter_policy</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">type</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_set_scan_filter_policy" title="Permalink to this definition"></a><br /></dt>
+<dd><p>配置scan filter policy,默认type为0. </p>
+<p>\function ble_cmd_ret_e ble_op_set_scan_filter_policy(u8 type).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>!!!注意：设置的时候必须在 设置扫描参数 ble_op_set_scan_param 前配置好. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>type</strong> – <strong>[in]</strong> Range: 0x00 to 0x03.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_set_scan_param">
+<span class="target" id="ble__api_8h_1ac86ccf55df4efd7b76ad542c78f40318"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_set_scan_param</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">scan_type</span></span>, <span class="n"><span class="pre">scan_interval</span></span>, <span class="n"><span class="pre">scan_window</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_set_scan_param" title="Permalink to this definition"></a><br /></dt>
+<dd><p>配置搜索参数. </p>
+<p>\function ble_cmd_ret_e ble_op_set_scan_param(u8 scan_type,u16 scan_interval,u16 scan_window).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>scan_type</strong> – <strong>[in]</strong> 搜索类型 Range: 0x00 to 0x01 (unit: 0.625ms). </p></li>
+<li><p><strong>scan_interval</strong> – <strong>[in]</strong> 搜索周期 Range: 0x0004 to 0x4000 (unit: 0.625ms) &gt;= scan_window. </p></li>
+<li><p><strong>scan_window</strong> – <strong>[in]</strong> 搜索窗口 Range: 0x0004 to 0x4000 (unit: 0.625ms), &lt;= scan_interval.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_set_create_filter_policy">
+<span class="target" id="ble__api_8h_1adc1a888a5b9fd627ed9d88f65d3b7c54"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_set_create_filter_policy</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">type</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_set_create_filter_policy" title="Permalink to this definition"></a><br /></dt>
+<dd><p>配置creat filter policy,默认type: 0. </p>
+<p>\function ble_cmd_ret_e ble_op_set_create_filter_policy(u8 type).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>!!!注意：设置的时候必须在 设置创建连接参数 ble_op_create_connection 前配置好. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>type</strong> – <strong>[in]</strong> Range: 0x00 to 0x03.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_create_connection">
+<span class="target" id="ble__api_8h_1a5485a21c3c5f1b2b5a5ee58fd974232d"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_create_connection</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">create_conn_param</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_create_connection" title="Permalink to this definition"></a><br /></dt>
+<dd><p>BLE创建连接监听. </p>
+<p>\function ble_cmd_ret_e ble_op_create_connection(struct create_conn_param_t * create_conn_param).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>create_conn_param</strong> – <strong>[in]</strong> 连接参数.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_create_connection_ext">
+<span class="target" id="ble__api_8h_1ae383b191cfd10bc952b982560bd11f6f"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_create_connection_ext</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">create_conn_param_ext</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_create_connection_ext" title="Permalink to this definition"></a><br /></dt>
+<dd><p>BLE创建连接监听,扩展传入参数 </p>
+<p>\function ble_cmd_ret_e ble_op_create_connection_ext(cosnt struct create_conn_param_ext_t * create_conn_param_ext).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>create_conn_param_ext</strong> – <strong>[in]</strong> 连接参数.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_create_connection_cancel">
+<span class="target" id="ble__api_8h_1a20d0fe67fdd6753a0b3dc4a31c1cd071"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_create_connection_cancel</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_create_connection_cancel" title="Permalink to this definition"></a><br /></dt>
+<dd><p>取消BLE连接监听. </p>
+<p>\function ble_cmd_ret_e ble_op_create_connection_cancel(void).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_search_profile_all">
+<span class="target" id="ble__api_8h_1a2a113c80edf99e7b357e2a90d3dd9539"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_search_profile_all</span></span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_search_profile_all" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble 主机搜索所有服务. </p>
+<p>\function ble_cmd_ret_e ble_op_search_profile_all(void).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_search_profile_uuid16">
+<span class="target" id="ble__api_8h_1a501124c2db3c08286b2b720af8daa339"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_search_profile_uuid16</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">uuid16</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_search_profile_uuid16" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble 主机搜索指定UUID16服务. </p>
+<p>\function ble_cmd_ret_e ble_op_search_profile_uuid16(u16 uuid16).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>uuid16</strong> – <strong>[in]</strong> uuid.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_search_profile_uuid128">
+<span class="target" id="ble__api_8h_1a20267a79a2b987e148c362ba8c7e9d61"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_search_profile_uuid128</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">uuid128_pt</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_search_profile_uuid128" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble 主机搜索指定UUID128服务. </p>
+<p>\function ble_cmd_ret_e ble_op_search_profile_uuid128(const u8 *uuid128_pt).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>uuid128_pt</strong> – <strong>[in]</strong> uuid.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp macro">
+<dt class="sig sig-object cpp" id="c.ble_op_conn_param_update">
+<span class="target" id="ble__api_8h_1adb41d7ebcced690070d77e7149963812"></span><span class="sig-name descname"><span class="n"><span class="pre">ble_op_conn_param_update</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">con_handle</span></span>, <span class="n"><span class="pre">con_param</span></span><span class="sig-paren">)</span><a class="headerlink" href="#c.ble_op_conn_param_update" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble 主机更新连接参数. </p>
+<p>\function ble_cmd_ret_e ble_op_conn_param_update(u16 con_handle,struct conn_update_param_t *con_param).</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>con_handle</strong> – <strong>[in]</strong> range：&gt;0. </p></li>
+<li><p><strong>con_param</strong> – <strong>[in]</strong> (全局变量地址)，连接参数.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>see ble_cmd_ret_e. </p>
+</dd>
+</dl>
+</dd></dl>
+
+</div>
+<div class="breathe-sectiondef docutils container">
+<p class="breathe-sectiondef-title rubric" id="breathe-section-title-functions">Functions</p>
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv416gatt_client_initv">
+<span id="_CPPv316gatt_client_initv"></span><span id="_CPPv216gatt_client_initv"></span><span id="gatt_client_init__void"></span><span class="target" id="ble__api_8h_1a84e3591939165c2ae2d0daa8cf15a755"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">gatt_client_init</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">void</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv416gatt_client_initv" title="Permalink to this definition"></a><br /></dt>
+<dd><p>hci connection handle type </p>
+<p>-&amp;#8212;user (command) codes-&amp;#8212;</p>
+<p>Gatt client角色初始化. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv435gatt_client_register_packet_handler24btstack_packet_handler_t">
+<span id="_CPPv335gatt_client_register_packet_handler24btstack_packet_handler_t"></span><span id="_CPPv235gatt_client_register_packet_handler24btstack_packet_handler_t"></span><span id="gatt_client_register_packet_handler__btstack_packet_handler_t"></span><span class="target" id="ble__api_8h_1a6f1554a954d0bac276425ab1bab05b39"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">gatt_client_register_packet_handler</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">btstack_packet_handler_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">handler</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv435gatt_client_register_packet_handler24btstack_packet_handler_t" title="Permalink to this definition"></a><br /></dt>
+<dd><p>注册gatt client角色,事件回调函数. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>handler</strong> – <strong>[in]</strong> 事件处理函数. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv417le_device_db_initv">
+<span id="_CPPv317le_device_db_initv"></span><span id="_CPPv217le_device_db_initv"></span><span id="le_device_db_init__void"></span><span class="target" id="ble__api_8h_1a560b1ee534b9d7a76f4edd6c8f8384d8"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">le_device_db_init</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">void</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv417le_device_db_initv" title="Permalink to this definition"></a><br /></dt>
+<dd><p>初始化配对表. </p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>上电初始化一次. </p>
+</div>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv420reset_PK_cb_registerPFvP3u32E">
+<span id="_CPPv320reset_PK_cb_registerPFvP3u32E"></span><span id="_CPPv220reset_PK_cb_registerPFvP3u32E"></span><span class="target" id="ble__api_8h_1a678a55c95e9c61ce38746652e2f7a1c6"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">reset_PK_cb_register</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="p"><span class="pre">(</span></span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">reset_pk</span></span><span class="p"><span class="pre">)</span></span><span class="p"><span class="pre">(</span></span><span class="n"><span class="pre">u32</span></span><span class="p"><span class="pre">*</span></span><span class="p"><span class="pre">)</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv420reset_PK_cb_registerPFvP3u32E" title="Permalink to this definition"></a><br /></dt>
+<dd><p>注册passkey输入回调. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>reset_pk</strong> – <strong>[in]</strong> 复位按键输入. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv421le_controller_set_macPv">
+<span id="_CPPv321le_controller_set_macPv"></span><span id="_CPPv221le_controller_set_macPv"></span><span id="le_controller_set_mac__voidP"></span><span class="target" id="ble__api_8h_1a1d64cb4b33613aa52db34d8af6062e9e"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">le_controller_set_mac</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">addr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv421le_controller_set_macPv" title="Permalink to this definition"></a><br /></dt>
+<dd><p>设置ble蓝牙的public地址. </p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>可以结合接口 ble_op_set_ownaddress_type 配置选择地址类型. </p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>修改地址必须在ble非工作状态下才能生效( 没有scan,没有adv,没有connected). </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>addr</strong> – <strong>[in]</strong> public地址.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>0-&gt;success ,非0-&gt;fail.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv421le_controller_get_macPv">
+<span id="_CPPv321le_controller_get_macPv"></span><span id="_CPPv221le_controller_get_macPv"></span><span id="le_controller_get_mac__voidP"></span><span class="target" id="ble__api_8h_1aeebdb1c20c26ddbca0e9551106f03a96"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">le_controller_get_mac</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">addr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv421le_controller_get_macPv" title="Permalink to this definition"></a><br /></dt>
+<dd><p>获取ble蓝牙的public地址. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>addr</strong> – <strong>[out]</strong> pulic地址.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>0-&gt;success ,非0-&gt;fail. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv428le_controller_set_random_macPv">
+<span id="_CPPv328le_controller_set_random_macPv"></span><span id="_CPPv228le_controller_set_random_macPv"></span><span id="le_controller_set_random_mac__voidP"></span><span class="target" id="ble__api_8h_1ac2191941ff33738e9aaf6aa432099552"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">le_controller_set_random_mac</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">addr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv428le_controller_set_random_macPv" title="Permalink to this definition"></a><br /></dt>
+<dd><p>初始化ble蓝牙random地址. </p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>结合接口ble_op_set_own_address_type 配置选择地址类型. </p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>修改地址必须在ble非工作状态下才能生效(内有scan,没有adv,没connected). </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>addr</strong> – <strong>[in]</strong> random地址.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>0-&gt;success ,非0-&gt;fail.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv428le_controller_get_random_macPv">
+<span id="_CPPv328le_controller_get_random_macPv"></span><span id="_CPPv228le_controller_get_random_macPv"></span><span id="le_controller_get_random_mac__voidP"></span><span class="target" id="ble__api_8h_1a44bacfe5ea2134704dc94464edefa973"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">le_controller_get_random_mac</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">addr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv428le_controller_get_random_macPv" title="Permalink to this definition"></a><br /></dt>
+<dd><p>获取ble蓝牙的random地址. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>addr</strong> – <strong>[out]</strong> random地址.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>0-&gt;success ,非0-&gt;fail. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv419ble_stack_gatt_role2u8">
+<span id="_CPPv319ble_stack_gatt_role2u8"></span><span id="_CPPv219ble_stack_gatt_role2u8"></span><span id="ble_stack_gatt_role__u8"></span><span class="target" id="ble__api_8h_1acfd7b6fe41a1c992b042a00c2370ac1a"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ble_stack_gatt_role</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">role</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv419ble_stack_gatt_role2u8" title="Permalink to this definition"></a><br /></dt>
+<dd><p>配置协议栈 GATT 角色处理,default server. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>role</strong> – <strong>[in]</strong> GATT role: 0&amp;#8212;server ,1&amp;#8212;client ,2&amp;#8212;server + client. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv416user_client_init3u16P2u83u16">
+<span id="_CPPv316user_client_init3u16P2u83u16"></span><span id="_CPPv216user_client_init3u16P2u83u16"></span><span id="user_client_init__u16.u8P.u16"></span><span class="target" id="ble__api_8h_1a99f9beb8f6f2c6afb56b60cbcd2e2242"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">user_client_init</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">u16</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">handle</span></span>, <span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">buffer</span></span>, <span class="n"><span class="pre">u16</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">buffer_size</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv416user_client_init3u16P2u83u16" title="Permalink to this definition"></a><br /></dt>
+<dd><p>client 连接后初始化. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>handle</strong> – <strong>[in]</strong> range :&gt;0. </p></li>
+<li><p><strong>buffer</strong> – <strong>[in]</strong> 配置缓存地址. </p></li>
+<li><p><strong>buffer_size</strong> – <strong>[in]</strong> 缓存大小. </p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv424ble_vendor_get_peer_rssi3u16">
+<span id="_CPPv324ble_vendor_get_peer_rssi3u16"></span><span id="_CPPv224ble_vendor_get_peer_rssi3u16"></span><span id="ble_vendor_get_peer_rssi__u16"></span><span class="target" id="ble__api_8h_1a11674bc3acfd2ff1b132b6678ccb6c73"></span><span class="n"><span class="pre">s8</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ble_vendor_get_peer_rssi</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">u16</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">conn_handle</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv424ble_vendor_get_peer_rssi3u16" title="Permalink to this definition"></a><br /></dt>
+<dd><p>获取链路对方的信号强度. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>con_handle</strong> – <strong>[in]</strong> range :&gt;0.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>rssi 强度 ,range :-127 ~128 dbm. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv432ble_vendor_interval_event_enable3u16i">
+<span id="_CPPv332ble_vendor_interval_event_enable3u16i"></span><span id="_CPPv232ble_vendor_interval_event_enable3u16i"></span><span id="ble_vendor_interval_event_enable__u16.i"></span><span class="target" id="ble__api_8h_1aa168f5e3ff3136bcdfffb5d7cd7cd49b"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ble_vendor_interval_event_enable</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">u16</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">conn_handle</span></span>, <span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">enable</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv432ble_vendor_interval_event_enable3u16i" title="Permalink to this definition"></a><br /></dt>
+<dd><p>使能周期interval事件上报. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>con_handle</strong> – <strong>[in]</strong> range :&gt;0. </p></li>
+<li><p><strong>enable</strong> – <strong>[in]</strong> 1 or 0.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>true or false. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv430ble_vendor_set_default_att_mtu3u16">
+<span id="_CPPv330ble_vendor_set_default_att_mtu3u16"></span><span id="_CPPv230ble_vendor_set_default_att_mtu3u16"></span><span id="ble_vendor_set_default_att_mtu__u16"></span><span class="target" id="ble__api_8h_1af37c1c4fd7c4fe74c4b6044acd3692a9"></span><span class="n"><span class="pre">u16</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ble_vendor_set_default_att_mtu</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">u16</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">mtu_size</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv430ble_vendor_set_default_att_mtu3u16" title="Permalink to this definition"></a><br /></dt>
+<dd><p>配置协议栈ATT默认的MTU大小. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>mtu_size</strong> – <strong>[in]</strong> 配置MUT大小 ,range :23 ~517.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>配置后mtu_size的值. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv431user_client_set_search_completev">
+<span id="_CPPv331user_client_set_search_completev"></span><span id="_CPPv231user_client_set_search_completev"></span><span id="user_client_set_search_complete__void"></span><span class="target" id="ble__api_8h_1a3c0401778c85e02e09c0c35ff9b15afb"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">user_client_set_search_complete</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">void</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv431user_client_set_search_completev" title="Permalink to this definition"></a><br /></dt>
+<dd><p>设置 client 搜索结束. </p>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv434ble_vendor_random_address_generateP2u82u8">
+<span id="_CPPv334ble_vendor_random_address_generateP2u82u8"></span><span id="_CPPv234ble_vendor_random_address_generateP2u82u8"></span><span id="ble_vendor_random_address_generate__u8P.u8"></span><span class="target" id="ble__api_8h_1af484005c10d1ebbaac8375a9d3d4f07e"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ble_vendor_random_address_generate</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">address</span></span>, <span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">type</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv434ble_vendor_random_address_generateP2u82u8" title="Permalink to this definition"></a><br /></dt>
+<dd><p>提供生成ble对应的类型地址. </p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>生成RESOLVABLE_PRIVATE_ADDR,需要等协议栈初始化IRK后才能生成. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>address</strong> – <strong>[out]</strong> 类型对应地址. </p></li>
+<li><p><strong>type</strong> – <strong>[in]</strong> ble_type (eg:1.STATIC_DEVICE_ADDR. 2.NON_RESOLVABLE_PRIVATE_ADDR. 3.RESOLVABLE_PRIVATE_ADDR).</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>true or false.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv419bt_make_ble_addressP2u8P2u8">
+<span id="_CPPv319bt_make_ble_addressP2u8P2u8"></span><span id="_CPPv219bt_make_ble_addressP2u8P2u8"></span><span id="bt_make_ble_address__u8P.u8P"></span><span class="target" id="ble__api_8h_1a203cffcb222dc2f15633f3a115da970b"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">bt_make_ble_address</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">ble_address</span></span>, <span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">edr_address</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv419bt_make_ble_addressP2u8P2u8" title="Permalink to this definition"></a><br /></dt>
+<dd><p>根据提供的edr地址生成唯一对应的ble地址. </p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>用户可以自定义edr和ble地址关联规则,重写这个接口 </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>ble_adress</strong> – <strong>[out]</strong> BLE_address. </p></li>
+<li><p><strong>edr_adress</strong> – <strong>[in]</strong> EDR_address.</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv421ble_list_config_reset2u82u8">
+<span id="_CPPv321ble_list_config_reset2u82u8"></span><span id="_CPPv221ble_list_config_reset2u82u8"></span><span id="ble_list_config_reset__u8.u8"></span><span class="target" id="ble__api_8h_1aaa2afc4abd8ad37f6cf54b1911448152"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ble_list_config_reset</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">pair_devices_count</span></span>, <span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">is_allow_cover</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv421ble_list_config_reset2u82u8" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble master&amp;slave 配置配对表(可以不设置,使用sdk默认值). </p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>上电调用配置,若配置的个数跟之前不一样，默认清所有的配对表数据. </p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>VM 掉电记录保护. </p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>主从机共用一个配对表. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>pair_devices_count</strong> – <strong>[in]</strong> 记录配对设备,range: 0~10,默认10.若配置为0:则不使用配对表记录管理，不限制配对个数. </p></li>
+<li><p><strong>is_allow_cover</strong> – <strong>[in]</strong> 是否允许循环覆盖记录 1 or 0,默认1.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>true or false.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv420ble_list_pair_accept2u8">
+<span id="_CPPv320ble_list_pair_accept2u8"></span><span id="_CPPv220ble_list_pair_accept2u8"></span><span id="ble_list_pair_accept__u8"></span><span class="target" id="ble__api_8h_1a35b400c2c931adf97f2c1a7857ff6c94"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ble_list_pair_accept</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">enable</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv420ble_list_pair_accept2u8" title="Permalink to this definition"></a><br /></dt>
+<dd><p>配置是否接受新设备请求配对,记录在VM,(可以不设置,使用sdk默认值). </p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>VM 掉电记录保护. </p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>是否覆盖是由接口 ble_list_config_reset 的参数 is_allow_cover 决定. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>enable</strong> – <strong>[in]</strong> 允许新设备配对开关,1 or 0,默认1.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>true or false.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv418ble_list_get_countv">
+<span id="_CPPv318ble_list_get_countv"></span><span id="_CPPv218ble_list_get_countv"></span><span id="ble_list_get_count__void"></span><span class="target" id="ble__api_8h_1a1d0489fe562d164697d2bc50a3dda8c8"></span><span class="n"><span class="pre">u16</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ble_list_get_count</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">void</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv418ble_list_get_countv" title="Permalink to this definition"></a><br /></dt>
+<dd><p>获取配对表已有配对个数. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>0~10. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv423ble_list_bonding_remoteP2u82u8">
+<span id="_CPPv323ble_list_bonding_remoteP2u82u8"></span><span id="_CPPv223ble_list_bonding_remoteP2u82u8"></span><span id="ble_list_bonding_remote__u8P.u8"></span><span class="target" id="ble__api_8h_1a8b18d3e47a295dc407d45276d32b157a"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ble_list_bonding_remote</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">conn_addr</span></span>, <span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">conn_addr_type</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv423ble_list_bonding_remoteP2u82u8" title="Permalink to this definition"></a><br /></dt>
+<dd><p>绑定已配对的指定设备,清除其他配对设备. </p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>VM 掉电记录保护. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>conn_addr</strong> – <strong>[in]</strong> 对方地址6bytes. </p></li>
+<li><p><strong>conn_addr_type</strong> – <strong>[in]</strong> 对方地址类型range: 0~1.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>true or false.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv418ble_list_clear_allv">
+<span id="_CPPv318ble_list_clear_allv"></span><span id="_CPPv218ble_list_clear_allv"></span><span id="ble_list_clear_all__void"></span><span class="target" id="ble__api_8h_1a417133d8a16e15d4d44f0731bc5e8cf4"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ble_list_clear_all</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">void</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv418ble_list_clear_allv" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble 清空配对表. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>true or false. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv428ble_list_check_addr_is_existP2u82u8">
+<span id="_CPPv328ble_list_check_addr_is_existP2u82u8"></span><span id="_CPPv228ble_list_check_addr_is_existP2u82u8"></span><span id="ble_list_check_addr_is_exist__u8P.u8"></span><span class="target" id="ble__api_8h_1a194b9dd6e32f5531c7bd9262c44005a1"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ble_list_check_addr_is_exist</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">conn_addr</span></span>, <span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">conn_addr_type</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv428ble_list_check_addr_is_existP2u82u8" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble 检测连接地址是否在已配对表中. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>conn_addr</strong> – <strong>[in]</strong> 对方地址6bytes. </p></li>
+<li><p><strong>conn_addr_type</strong> – <strong>[in]</strong> 对方地址类型range: 0~1.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>true or false. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv422ble_list_delete_deviceP2u82u8">
+<span id="_CPPv322ble_list_delete_deviceP2u82u8"></span><span id="_CPPv222ble_list_delete_deviceP2u82u8"></span><span id="ble_list_delete_device__u8P.u8"></span><span class="target" id="ble__api_8h_1aeb4caf2a75c4a09b139c139f988829e8"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ble_list_delete_device</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">conn_addr</span></span>, <span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">conn_addr_type</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv422ble_list_delete_deviceP2u82u8" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble 把设备从配对表中删除. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>conn_addr</strong> – <strong>[in]</strong> 对方地址6bytes. </p></li>
+<li><p><strong>conn_addr_type</strong> – <strong>[in]</strong> 对方地址类型range: 0~1.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>true or false. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv425ble_list_get_last_id_addrP2u8">
+<span id="_CPPv325ble_list_get_last_id_addrP2u8"></span><span id="_CPPv225ble_list_get_last_id_addrP2u8"></span><span id="ble_list_get_last_id_addr__u8P"></span><span class="target" id="ble__api_8h_1a0c4b92feb665d7b150d4f93b0511104a"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ble_list_get_last_id_addr</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">id_addr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv425ble_list_get_last_id_addrP2u8" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble 获取配对表中最后连接设备的 id_address (public address). </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>id_addr</strong> – <strong>[out]</strong> 输出最后连接设备的id地址.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>true or false. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv420ble_list_get_id_addrP2u82u8P2u8">
+<span id="_CPPv320ble_list_get_id_addrP2u82u8P2u8"></span><span id="_CPPv220ble_list_get_id_addrP2u82u8P2u8"></span><span id="ble_list_get_id_addr__u8P.u8.u8P"></span><span class="target" id="ble__api_8h_1ae00da1fa35bb0cd3086dc30737ba2267"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ble_list_get_id_addr</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">conn_addr</span></span>, <span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">conn_addr_type</span></span>, <span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">id_addr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv420ble_list_get_id_addrP2u82u8P2u8" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble 获取已配对设备连接地址对应的 id_address (public address or static address). </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>conn_addr</strong> – <strong>[in]</strong> 对方连接地址6bytes. </p></li>
+<li><p><strong>conn_addr_type</strong> – <strong>[in]</strong> 对方连接地址类型range: 0~1. </p></li>
+<li><p><strong>id_addr</strong> – <strong>[out]</strong> 输出已配对设备的id地址.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>true or false. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv424ble_list_get_remote_typeP2u82u8P2u8">
+<span id="_CPPv324ble_list_get_remote_typeP2u82u8P2u8"></span><span id="_CPPv224ble_list_get_remote_typeP2u82u8P2u8"></span><span id="ble_list_get_remote_type__u8P.u8.u8P"></span><span class="target" id="ble__api_8h_1a0e2665a6ef2b5af745d43c9db4f9bea9"></span><span class="kt"><span class="pre">bool</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ble_list_get_remote_type</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">conn_addr</span></span>, <span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">conn_addr_type</span></span>, <span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">output_type</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv424ble_list_get_remote_typeP2u82u8P2u8" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble 获取已配对设备的系统类型. </p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>只支持作为从机获取手机类型. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>conn_addr</strong> – <strong>[in]</strong> 对方连接地址6bytes. </p></li>
+<li><p><strong>conn_addr_type</strong> – <strong>[in]</strong> 对方连接地址类型range: 0~1. </p></li>
+<li><p><strong>output_type</strong> – <strong>[out]</strong> 见 remote_type_e 定义.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>true or false.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv427att_server_set_exchange_mtu3u16">
+<span id="_CPPv327att_server_set_exchange_mtu3u16"></span><span id="_CPPv227att_server_set_exchange_mtu3u16"></span><span id="att_server_set_exchange_mtu__u16"></span><span class="target" id="ble__api_8h_1a4fd1961afcc7aaaf0483a99b6f06cdca"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">att_server_set_exchange_mtu</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">u16</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">con_handle</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv427att_server_set_exchange_mtu3u16" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble slave: att server 连接后主动发起请求MTU交换流程. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>handle</strong> – <strong>[in]</strong> range：&gt;0. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv422att_server_flow_enable2u8">
+<span id="_CPPv322att_server_flow_enable2u8"></span><span id="_CPPv222att_server_flow_enable2u8"></span><span id="att_server_flow_enable__u8"></span><span class="target" id="ble__api_8h_1a19ab65acb402f7976960167532fff64f"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">att_server_flow_enable</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">enable</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv422att_server_flow_enable2u8" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble slave: att server 使能流控功能. </p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>蓝牙初始化后可调用. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>handle</strong> – <strong>[in]</strong> range：&gt;0. </p></li>
+<li><p><strong>enable</strong> – <strong>[in]</strong> 1 or 0.</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv420att_server_flow_hold16hci_con_handle_t2u8">
+<span id="_CPPv320att_server_flow_hold16hci_con_handle_t2u8"></span><span id="_CPPv220att_server_flow_hold16hci_con_handle_t2u8"></span><span id="att_server_flow_hold__hci_con_handle_t.u8"></span><span class="target" id="ble__api_8h_1a20c6649b977eb2ff288db1d160927d9b"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">att_server_flow_hold</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">hci_con_handle_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">con_handle</span></span>, <span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">hold_flag</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv420att_server_flow_hold16hci_con_handle_t2u8" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble slave: att server 控制收数流控. </p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>蓝牙初始化后可调用,对方client要使用write的方式发送数据才能有流控生效 </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>handle</strong> – <strong>[in]</strong> range：&gt;0. </p></li>
+<li><p><strong>hold_flag</strong> – <strong>[in]</strong> 1&amp;#8212;停止收发数据，0&amp;#8212;开始正常收发数.</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv427att_server_set_check_remote3u16PFv3u1613remote_type_eE">
+<span id="_CPPv327att_server_set_check_remote3u16PFv3u1613remote_type_eE"></span><span id="_CPPv227att_server_set_check_remote3u16PFv3u1613remote_type_eE"></span><span class="target" id="ble__api_8h_1a5cc7755381b6678ea0e0d9943e8abb49"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">att_server_set_check_remote</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">u16</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">con_handle</span></span>, <span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="p"><span class="pre">(</span></span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">callback</span></span><span class="p"><span class="pre">)</span></span><span class="p"><span class="pre">(</span></span><span class="n"><span class="pre">u16</span></span><span class="w"> </span><span class="n"><span class="pre">con_handle</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="n"><span class="pre">remote_type_e</span></span><span class="w"> </span><span class="n"><span class="pre">remote_type</span></span><span class="p"><span class="pre">)</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv427att_server_set_check_remote3u16PFv3u1613remote_type_eE" title="Permalink to this definition"></a><br /></dt>
+<dd><p>ble slave: server 配对连接时，检查对方操作系统. </p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>在第一次配对连接时调用，HCI_EVENT_ENCRYPTION_CHANGE 事件后. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>handle</strong> – <strong>[in]</strong> range：&gt;0. </p></li>
+<li><p><strong>callback</strong> – <strong>[in]</strong> 检查完回调.</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv424att_send_check_multi_dev2u82u8">
+<span id="_CPPv324att_send_check_multi_dev2u82u8"></span><span id="_CPPv224att_send_check_multi_dev2u82u8"></span><span id="att_send_check_multi_dev__u8.u8"></span><span class="target" id="ble__api_8h_1a9d8e69274213d062af375e71afb43711"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">att_send_check_multi_dev</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">server_max</span></span>, <span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">client_max</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv424att_send_check_multi_dev2u82u8" title="Permalink to this definition"></a><br /></dt>
+<dd><p>检测协议栈att模块是否支持多机. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>server_max</strong> – <strong>[in]</strong> 传入判断的从机个数. </p></li>
+<li><p><strong>client_max</strong> – <strong>[in]</strong> 传入判断的主机个数·.</p></li>
+</ul>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>0-&gt;success ,非0-&gt;fail. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv425att_server_change_profilePK2u8">
+<span id="_CPPv325att_server_change_profilePK2u8"></span><span id="_CPPv225att_server_change_profilePK2u8"></span><span id="att_server_change_profile__u8CP"></span><span class="target" id="ble__api_8h_1a92303718e937389ecb7a0a868221b591"></span><span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">att_server_change_profile</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">profile_data</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv425att_server_change_profilePK2u8" title="Permalink to this definition"></a><br /></dt>
+<dd><p>可修改GATT服务的profile. </p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>蓝牙未连接状态下,可调用修改. </p>
+</div>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>profile_data</strong> – <strong>[in]</strong> gatt profile.</p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>0-&gt;success ,非0-&gt;fail.</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv437le_hw_check_all_instant_will_be_validv">
+<span id="_CPPv337le_hw_check_all_instant_will_be_validv"></span><span id="_CPPv237le_hw_check_all_instant_will_be_validv"></span><span id="le_hw_check_all_instant_will_be_valid__void"></span><span class="target" id="ble__api_8h_1ad7bcfdc63bce1dc4ae1884cc3e37d932"></span><span class="n"><span class="pre">u8</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">le_hw_check_all_instant_will_be_valid</span></span></span><span class="sig-paren">(</span><span class="kt"><span class="pre">void</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv437le_hw_check_all_instant_will_be_validv" title="Permalink to this definition"></a><br /></dt>
+<dd><p>检测是否有链路处于instant点. </p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>NULL.</strong> – <strong>[in]</strong> </p>
+</dd>
+<dt class="field-even">Returns<span class="colon">:</span></dt>
+<dd class="field-even"><p>1-&gt;有链路处于instant点 ,0-&gt;没有链路处于instant点. </p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv418att_send_ram_alloc8uint32_t">
+<span id="_CPPv318att_send_ram_alloc8uint32_t"></span><span id="_CPPv218att_send_ram_alloc8uint32_t"></span><span id="att_send_ram_alloc__uint32_t"></span><span class="target" id="ble__api_8h_1a07e06f8657226d43715c646e468b7251"></span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="sig-name descname"><span class="n"><span class="pre">att_send_ram_alloc</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">uint32_t</span></span><span class="w"> </span><span class="n sig-param"><span class="pre">size</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv418att_send_ram_alloc8uint32_t" title="Permalink to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+<dl class="cpp function">
+<dt class="sig sig-object cpp" id="_CPPv417att_send_ram_freeP7uint8_t">
+<span id="_CPPv317att_send_ram_freeP7uint8_t"></span><span id="_CPPv217att_send_ram_freeP7uint8_t"></span><span id="att_send_ram_free__uint8_tP"></span><span class="target" id="ble__api_8h_1a6a3f27397ceb777074dd8d36b023aecd"></span><span class="kt"><span class="pre">void</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">att_send_ram_free</span></span></span><span class="sig-paren">(</span><span class="n"><span class="pre">uint8_t</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="n sig-param"><span class="pre">ram_addr</span></span><span class="sig-paren">)</span><a class="headerlink" href="#_CPPv417att_send_ram_freeP7uint8_t" title="Permalink to this definition"></a><br /></dt>
+<dd></dd></dl>
+
+</div>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="index.html" class="btn btn-neutral float-left" title="1. 蓝牙说明" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="bt_profeil.html" class="btn btn-neutral float-right" title="1.2. 蓝牙协议简介" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

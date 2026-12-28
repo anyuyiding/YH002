@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3.4.9. APP - Google Fhn &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="3.4.10. APP - Apple fmy &amp; Google fhn" href="apple_google_findmy.html" />
+    <link rel="prev" title="3.4.8. APP - Fast Boot Soff" href="fast_boot_soff.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../hid/index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">3. TRANSFER DEMO说明</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="index.html#id1">3.1. 工程介绍</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#id2">3.2. 配置使用</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#transfer">3.3. TRANSFER应用运行流程介绍</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html#case">3.4. 选择case应用</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="spp_le.html">3.4.1. APP - TRANSFER</a></li>
+<li class="toctree-l3"><a class="reference internal" href="multi.html">3.4.2. APP - Bluetooth Multi connections</a></li>
+<li class="toctree-l3"><a class="reference internal" href="noconn_24g.html">3.4.3. APP - Nonconn_trans</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dual_mode_dongle.html">3.4.4. APP - Bluetooth Dual-Mode Dongle</a></li>
+<li class="toctree-l3"><a class="reference internal" href="at_moudle.html">3.4.5. APP - Bluetooth AT Moudle (char)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="custom_db_update.html">3.4.6. APP - Custom double update</a></li>
+<li class="toctree-l3"><a class="reference internal" href="findmy.html">3.4.7. APP - Findmy</a></li>
+<li class="toctree-l3"><a class="reference internal" href="fast_boot_soff.html">3.4.8. APP - Fast Boot Soff</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">3.4.9. APP - Google Fhn</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#google-fhn">3.4.9.1. Google Fhn原理简介和概述</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id1">3.4.9.2. 快速上手</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id5">3.4.9.3. 代码架构介绍</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id7">3.4.9.4. Google FHN状态介绍</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#play-sound">3.4.9.5. play sound功能</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id13">3.4.9.6. 按键调试</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id14">3.4.9.7. 电池相关功能</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id15">3.4.9.8. 常见问题汇总</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="apple_google_findmy.html">3.4.10. APP - Apple fmy &amp; Google fhn</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../driver/peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="index.html"><span class="section-number">3. </span>TRANSFER DEMO说明</a></li>
+      <li class="breadcrumb-item active"><span class="section-number">3.4.9. </span>APP - Google Fhn</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="app-google-fhn">
+<h1><span class="section-number">3.4.9. </span>APP - Google Fhn<a class="headerlink" href="#app-google-fhn" title="Permalink to this heading"></a></h1>
+<section id="google-fhn">
+<h2><span class="section-number">3.4.9.1. </span>Google Fhn原理简介和概述<a class="headerlink" href="#google-fhn" title="Permalink to this heading"></a></h2>
+<p><img alt="image1" src="../../_images/google_fhn_principle.png" /></p>
+<blockquote>
+<div><ul class="simple">
+<li><p>支持的板级： bd57</p></li>
+<li><p>支持的芯片： AW33N</p></li>
+</ul>
+</div></blockquote>
+<ol class="arabic simple">
+<li><p>Google FHN（Find Hub Network） 是谷歌公司提供的一种寻找丢失设备的服务和协议。“查找中心”网络 (FHN) 定义了一种端到端加密方法，用于跟踪信标低功耗蓝牙 (BLE) 设备。FHN 作为快速配对规范的扩展功能。如果提供商的设备与 FHN 兼容，并且愿意为这些设备启用位置信息跟踪功能，则应启用此扩展功能。</p></li>
+<li><p>在GFPS协议中主要可以分为以下角色：</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">快速配对搜索器（Fast</span> <span class="pre">Pair</span> <span class="pre">Seeker）</span></code>：搜索器通常是手机，用于寻找要配对的设备。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">快速配对提供方（Fast</span> <span class="pre">Pair</span> <span class="pre">Provider）</span></code>：提供方是广播其存在和配对就绪状态的设备（例如，可被发现的耳机）</p></li>
+</ul>
+</li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>由于地区网络限制，该Google FHN配对所需谷歌手机需要实现科学上网。</p>
+</div>
+</section>
+<section id="id1">
+<h2><span class="section-number">3.4.9.2. </span>快速上手<a class="headerlink" href="#id1" title="Permalink to this heading"></a></h2>
+<p>本章节主要介绍拿到sdk后如何快速运行google fhn应用功能</p>
+<section id="id2">
+<h3><span class="section-number">3.4.9.2.1. </span>开发环境搭建<a class="headerlink" href="#id2" title="Permalink to this heading"></a></h3>
+<ul class="simple">
+<li><p>首先请确保正确的搭建了 Windows 下的第三方集成开发环境 CodeBlocks和杰理的编译工具链 jl_toolchain。</p></li>
+</ul>
+<p>开发环境安装说明: <a class="reference external" href="https://doc.zh-jieli.com/Tools/zh-cn/dev_tools/dev_env/index.html#">https://doc.zh-jieli.com/Tools/zh-cn/dev_tools/dev_env/index.html#</a></p>
+</section>
+<section id="app">
+<h3><span class="section-number">3.4.9.2.2. </span>app应用选择和板级配置<a class="headerlink" href="#app" title="Permalink to this heading"></a></h3>
+<p>配置app选择：<code class="docutils literal notranslate"><span class="pre">apps\demo\transfer\include\app_config.h</span></code></p>
+<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="c1">//apps example 选择,只能选1个,要配置对应的board_config.h,配置应用切换时对应选择的应用都要置1</span>
+<span class="cp">#define CONFIG_APP_GOOGLE_FHN             0 </span><span class="c1">//Google fhn, 使用需要配置板级CONFIG_BOARD_AW33N_FHN</span>
+</pre></div>
+</div>
+<p>配置板级<code class="docutils literal notranslate"><span class="pre">apps\demo\transfer\board\bd57\board_config.h</span></code></p>
+<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="cm">/*</span>
+<span class="cm"> *  板级配置选择</span>
+<span class="cm"> */</span>
+<span class="cp">#define CONFIG_BOARD_AW33N_FHN</span>
+
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;board_aw33n_fhn_cfg.h&quot;</span>
+</pre></div>
+</div>
+</section>
+<section id="id">
+<h3><span class="section-number">3.4.9.2.3. </span>添加谷歌注册模型ID<a class="headerlink" href="#id" title="Permalink to this heading"></a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>所有提供方模型都必须先向 Google 注册，然后才能与快速配对搭配使用。注册后，Google 会分发模型 ID 和反欺骗公钥/私钥对。注册期间提供的信息会用于向用户显示的配对建议，也可能会用于其他用户体验。在SDK中JL提供测试用的模型ID，用于Google FHN测试体验。</p>
+</div>
+<p>模型ID信息的修改文件位于：<code class="docutils literal notranslate"><span class="pre">apps\demo\transfer\examples\google_fhn\ble_google_fhn.c</span></code></p>
+<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">google_model_id_used</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mh">0x48</span><span class="p">,</span><span class="w"> </span><span class="mh">0xE5</span><span class="p">,</span><span class="w"> </span><span class="mh">0x1E</span><span class="p">};</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">google_public_key_used</span><span class="p">[</span><span class="mi">64</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="mh">0x3F</span><span class="p">,</span><span class="w"> </span><span class="mh">0xD4</span><span class="p">,</span><span class="w"> </span><span class="mh">0x33</span><span class="p">,</span><span class="w"> </span><span class="mh">0xE2</span><span class="p">,</span><span class="w"> </span><span class="mh">0x60</span><span class="p">,</span><span class="w"> </span><span class="mh">0x15</span><span class="p">,</span><span class="w"> </span><span class="mh">0xDD</span><span class="p">,</span><span class="w"> </span><span class="mh">0xFE</span><span class="p">,</span><span class="w"> </span><span class="mh">0x46</span><span class="p">,</span><span class="w"> </span><span class="mh">0x29</span><span class="p">,</span><span class="w"> </span><span class="mh">0x88</span><span class="p">,</span><span class="w"> </span><span class="mh">0xD6</span><span class="p">,</span><span class="w"> </span><span class="mh">0x46</span><span class="p">,</span><span class="w"> </span><span class="mh">0xF6</span><span class="p">,</span><span class="w"> </span><span class="mh">0x45</span><span class="p">,</span><span class="w"> </span><span class="mh">0x1E</span><span class="p">,</span>
+<span class="w">    </span><span class="mh">0x59</span><span class="p">,</span><span class="w"> </span><span class="mh">0xAF</span><span class="p">,</span><span class="w"> </span><span class="mh">0xEA</span><span class="p">,</span><span class="w"> </span><span class="mh">0xDF</span><span class="p">,</span><span class="w"> </span><span class="mh">0xAD</span><span class="p">,</span><span class="w"> </span><span class="mh">0x10</span><span class="p">,</span><span class="w"> </span><span class="mh">0x55</span><span class="p">,</span><span class="w"> </span><span class="mh">0x33</span><span class="p">,</span><span class="w"> </span><span class="mh">0x14</span><span class="p">,</span><span class="w"> </span><span class="mh">0x80</span><span class="p">,</span><span class="w"> </span><span class="mh">0xBC</span><span class="p">,</span><span class="w"> </span><span class="mh">0x7B</span><span class="p">,</span><span class="w"> </span><span class="mh">0x61</span><span class="p">,</span><span class="w"> </span><span class="mh">0xE9</span><span class="p">,</span><span class="w"> </span><span class="mh">0x2F</span><span class="p">,</span><span class="w"> </span><span class="mh">0x93</span><span class="p">,</span>
+<span class="w">    </span><span class="mh">0x11</span><span class="p">,</span><span class="w"> </span><span class="mh">0x3F</span><span class="p">,</span><span class="w"> </span><span class="mh">0xC5</span><span class="p">,</span><span class="w"> </span><span class="mh">0x12</span><span class="p">,</span><span class="w"> </span><span class="mh">0x2A</span><span class="p">,</span><span class="w"> </span><span class="mh">0x5B</span><span class="p">,</span><span class="w"> </span><span class="mh">0x99</span><span class="p">,</span><span class="w"> </span><span class="mh">0xFC</span><span class="p">,</span><span class="w"> </span><span class="mh">0xDF</span><span class="p">,</span><span class="w"> </span><span class="mh">0x49</span><span class="p">,</span><span class="w"> </span><span class="mh">0xDF</span><span class="p">,</span><span class="w"> </span><span class="mh">0x4D</span><span class="p">,</span><span class="w"> </span><span class="mh">0x7A</span><span class="p">,</span><span class="w"> </span><span class="mh">0x50</span><span class="p">,</span><span class="w"> </span><span class="mh">0x9F</span><span class="p">,</span><span class="w"> </span><span class="mh">0xE8</span><span class="p">,</span>
+<span class="w">    </span><span class="mh">0xB5</span><span class="p">,</span><span class="w"> </span><span class="mh">0x5B</span><span class="p">,</span><span class="w"> </span><span class="mh">0xBB</span><span class="p">,</span><span class="w"> </span><span class="mh">0x33</span><span class="p">,</span><span class="w"> </span><span class="mh">0x0D</span><span class="p">,</span><span class="w"> </span><span class="mh">0xB9</span><span class="p">,</span><span class="w"> </span><span class="mh">0x42</span><span class="p">,</span><span class="w"> </span><span class="mh">0xC7</span><span class="p">,</span><span class="w"> </span><span class="mh">0x7C</span><span class="p">,</span><span class="w"> </span><span class="mh">0xB6</span><span class="p">,</span><span class="w"> </span><span class="mh">0xCF</span><span class="p">,</span><span class="w"> </span><span class="mh">0x35</span><span class="p">,</span><span class="w"> </span><span class="mh">0xC3</span><span class="p">,</span><span class="w"> </span><span class="mh">0x33</span><span class="p">,</span><span class="w"> </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x81</span>
+<span class="p">};</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">google_private_key_used</span><span class="p">[</span><span class="mi">32</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="mh">0x1A</span><span class="p">,</span><span class="w"> </span><span class="mh">0xFD</span><span class="p">,</span><span class="w"> </span><span class="mh">0x9A</span><span class="p">,</span><span class="w"> </span><span class="mh">0x90</span><span class="p">,</span><span class="w"> </span><span class="mh">0xE7</span><span class="p">,</span><span class="w"> </span><span class="mh">0x41</span><span class="p">,</span><span class="w"> </span><span class="mh">0xA1</span><span class="p">,</span><span class="w"> </span><span class="mh">0x9D</span><span class="p">,</span><span class="w"> </span><span class="mh">0xE0</span><span class="p">,</span><span class="w"> </span><span class="mh">0x51</span><span class="p">,</span><span class="w"> </span><span class="mh">0x7E</span><span class="p">,</span><span class="w"> </span><span class="mh">0x26</span><span class="p">,</span><span class="w"> </span><span class="mh">0x1F</span><span class="p">,</span><span class="w"> </span><span class="mh">0xC2</span><span class="p">,</span><span class="w"> </span><span class="mh">0xC7</span><span class="p">,</span><span class="w"> </span><span class="mh">0xFE</span><span class="p">,</span>
+<span class="w">    </span><span class="mh">0x15</span><span class="p">,</span><span class="w"> </span><span class="mh">0x1A</span><span class="p">,</span><span class="w"> </span><span class="mh">0xDE</span><span class="p">,</span><span class="w"> </span><span class="mh">0xEC</span><span class="p">,</span><span class="w"> </span><span class="mh">0xA1</span><span class="p">,</span><span class="w"> </span><span class="mh">0xFA</span><span class="p">,</span><span class="w"> </span><span class="mh">0x44</span><span class="p">,</span><span class="w"> </span><span class="mh">0x23</span><span class="p">,</span><span class="w"> </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x21</span><span class="p">,</span><span class="w"> </span><span class="mh">0x45</span><span class="p">,</span><span class="w"> </span><span class="mh">0xFB</span><span class="p">,</span><span class="w"> </span><span class="mh">0x1C</span><span class="p">,</span><span class="w"> </span><span class="mh">0x99</span><span class="p">,</span><span class="w"> </span><span class="mh">0x41</span><span class="p">,</span><span class="w"> </span><span class="mh">0xD6</span>
+<span class="p">};</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">google_model_id_used</span></code>：从Google申请的模型ID</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">google_public_key_used</span></code>：从Google申请的公钥</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">google_private_key_used</span></code>：从Google申请的私钥</p></li>
+</ul>
+</section>
+<section id="id3">
+<h3><span class="section-number">3.4.9.2.4. </span>烧录固件<a class="headerlink" href="#id3" title="Permalink to this heading"></a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>正确修改了sdk的Google授权信息,那么现在把Google FHN固件写入，打开codeblocks工程，<code class="docutils literal notranslate"><span class="pre">apps\demo\transfer\board\bd57\AW33N_transfer.cbp</span></code>,点击编译烧录，编译烧录教程参考：</p>
+</div>
+<p>链接：<a class="reference external" href="https://doc.zh-jieli.com/Tools/zh-cn/dev_tools/build_download/build_with_codeblocks.html">https://doc.zh-jieli.com/Tools/zh-cn/dev_tools/build_download/build_with_codeblocks.html</a></p>
+</section>
+<section id="id4">
+<h3><span class="section-number">3.4.9.2.5. </span>测试使用<a class="headerlink" href="#id4" title="Permalink to this heading"></a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>烧录完上电后，Google FHN配件会进入软关机状态，用户需要长按ADkey K1开机，开机后默认打开广播，此时用户可打开谷歌手机，手机在搜索到设备后会自动弹窗，用户便可以点击弹窗开始配网。如遇网络不好或手机不弹窗，可以重新刷新网络或重启手机。</p>
+</div>
+<ol class="arabic simple">
+<li><p>谷歌手机弹出<code class="docutils literal notranslate"><span class="pre">配对</span></code>窗口</p></li>
+</ol>
+<p><img alt="image2" src="../../_images/google_fhn_start.png" /></p>
+<ol class="arabic simple" start="2">
+<li><p><code class="docutils literal notranslate"><span class="pre">使用说明</span></code>弹窗</p></li>
+</ol>
+<p><img alt="image3" src="../../_images/google_fhn_continue.png" /></p>
+<ol class="arabic simple" start="3">
+<li><p>进行配对流程</p></li>
+</ol>
+<p><img alt="image4" src="../../_images/google_fhn_pair.png" /></p>
+<ol class="arabic simple" start="4">
+<li><p>配对完成</p></li>
+</ol>
+<p><img alt="image5" src="../../_images/google_fhn_done.png" /></p>
+<ol class="arabic simple" start="5">
+<li><p>设备界面</p></li>
+</ol>
+<p><img alt="image6" src="../../_images/google_fhn_device.png" /></p>
+<ol class="arabic simple" start="6">
+<li><p>操作响铃</p></li>
+</ol>
+<p><img alt="image7" src="../../_images/google_fhn_ring.png" /></p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>如果成功连接绑定连接并且可以控制播声，那么恭喜你！已经完成了JL Google FHN的上手使用，可以依靠后续章节去开发属于你的Google FHN应用</p>
+</div>
+</section>
+</section>
+<section id="id5">
+<h2><span class="section-number">3.4.9.3. </span>代码架构介绍<a class="headerlink" href="#id5" title="Permalink to this heading"></a></h2>
+<section id="google-fhn-sdk">
+<h3><span class="section-number">3.4.9.3.1. </span>Google FHN SDK框图介绍<a class="headerlink" href="#google-fhn-sdk" title="Permalink to this heading"></a></h3>
+<p><img alt="image8" src="../../_images/google_fhn_stack.png" /></p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>上图为JL Google FHN SDK的框图架构，依托杰理的平台和gfps协议库，用户工程师不需要关注gfps中google fhn状态机的转换运作原理，也不需要关注gfps协议是如何和谷歌手机进行加密交握手完成配对，只需要简单的在我们上层留出的接口和杰理SDK原有的功能去适配自己产品上层的交互逻辑和外设即可。</p>
+</div>
+</section>
+<section id="id6">
+<h3><span class="section-number">3.4.9.3.2. </span>应用层代码文件介绍<a class="headerlink" href="#id6" title="Permalink to this heading"></a></h3>
+<ul class="simple">
+<li><p>app_google_fhn.c — google fhn初始化</p></li>
+<li><p>ble_google_fhn.c/h — ble gatt初始化和数据收发</p></li>
+<li><p>ble_google_fhn_profile.h — ble gatt profile初始化，暂无定义</p></li>
+</ul>
+</section>
+</section>
+<section id="id7">
+<h2><span class="section-number">3.4.9.4. </span>Google FHN状态介绍<a class="headerlink" href="#id7" title="Permalink to this heading"></a></h2>
+<section id="id8">
+<h3><span class="section-number">3.4.9.4.1. </span>状态介绍<a class="headerlink" href="#id8" title="Permalink to this heading"></a></h3>
+<p>google fhn通过状态机的控制会在不同行为场景中转化为不同的状态,常见的状态如下：</p>
+<ol class="arabic simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">等待配对状态（pair</span> <span class="pre">mode）</span></code>：产品还未与谷歌设备配对时，或者产品恢复出厂设置时，此状态会发送等待配对的蓝牙广播。为了尽可能快的被谷歌设备发现，此状态会高速广播，功耗比较大。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">配对连接状态(pairing)</span></code>：产品与谷歌设备连接完成配对过程，此状态产品与谷歌设备交换大量的数据，功耗也比较大，因为此状态出现非常低频， 所以此状态对产品续航影响小。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">高速连接并寻找状态（产品响铃）(high</span> <span class="pre">connected)</span></code>：完成配对的产品，可以在查找中心应用中点击 “响铃”按钮，可以使产品响铃，来找到产品，因为此状态出现低频， 所以此状态对产品续航影响小。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">慢速广播状态（待机状态）(separated)</span></code>：如果已配对产品与谷歌设备远离，产品与苹果设备蓝牙断开了，此时产品就会发送慢速蓝牙广播，等待下一次重连被寻找，如果用户不尝试“响铃”功能，产品会一直处于此状态。</p></li>
+</ol>
+</section>
+<section id="id9">
+<h3><span class="section-number">3.4.9.4.2. </span>状态回调函数<a class="headerlink" href="#id9" title="Permalink to this heading"></a></h3>
+<ul class="simple">
+<li><p>JL Google FHN SDK中在外部设置定义了回调函数供用户捕捉对应的状态以便用户自定义外设行为（例如配对完成后或者解绑有特殊的铃声或者断连处理）。</p></li>
+</ul>
+<p><code class="docutils literal notranslate"><span class="pre">ble_google_fhn.c</span></code></p>
+<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="c1">//重写弱函数, 获取谷歌fhn的配网状态, 0: 开始进入配网  1: 配网完成</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">gfps_platform_state_callback</span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">state</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;gfps_platform_state_callback state %d&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">state</span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">state</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mh">0x01</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="cp">#if (CONFIG_APP_FMY_FHN_DUAL)</span>
+<span class="w">        </span><span class="c1">//记录谷歌fhn配网完成</span>
+<span class="w">        </span><span class="n">u8</span><span class="w"> </span><span class="n">protocol_init_state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x02</span><span class="p">;</span><span class="w"> </span><span class="c1">//GOOGLE_FHN_PAIRED_DONE</span>
+<span class="w">        </span><span class="n">syscfg_write</span><span class="p">(</span><span class="n">CFG_LAST_SW_APP_ID</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="o">&amp;</span><span class="n">protocol_init_state</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">protocol_init_state</span><span class="p">));</span>
+<span class="cp">#endif</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+
+<span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm"> *  \brief      蓝牙状态回调</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \param      [in]</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \return</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \note</span>
+<span class="cm"> */</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">gfps_ble_state_cb</span><span class="p">(</span><span class="n">ble_state_e</span><span class="w"> </span><span class="n">state</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;&gt;&gt;&gt; ble state 0x%x&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">state</span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">switch</span><span class="w"> </span><span class="p">(</span><span class="n">state</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="no">BLE_ST_CONNECT</span><span class="p">:</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;BLE_ST_CONNECT&quot;</span><span class="p">);</span>
+<span class="cp">#if (CONFIG_APP_FMY_FHN_DUAL)</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">((</span><span class="o">!</span><span class="n">get_gfps_pair_state</span><span class="p">())</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">apple_fmy_protocol_exit_flag</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="c1">//谷歌fhn连接后退出苹果fmy</span>
+<span class="w">            </span><span class="n">apple_fmy_protocol_exit_flag</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">            </span><span class="n">apple_fmy_protocol_exit</span><span class="p">();</span><span class="w"> </span><span class="c1">//退出苹果fmy协议</span>
+<span class="w">            </span><span class="c1">//TODO:双findmy应用共用同个蜂鸣器, 苹果fmy退出后会关闭该蜂鸣器, 谷歌需要重新打开配置</span>
+<span class="w">            </span><span class="n">FHN_DEV_SOUND_INIT</span><span class="p">();</span>
+<span class="w">            </span><span class="n">FHN_DEV_SOUND_STATE</span><span class="p">(</span><span class="n">PORT_VALUE_LOW</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="cp">#endif</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span>
+<span class="w">    </span><span class="k">default</span><span class="o">:</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</section>
+</section>
+<section id="play-sound">
+<h2><span class="section-number">3.4.9.5. </span>play sound功能<a class="headerlink" href="#play-sound" title="Permalink to this heading"></a></h2>
+<section id="id10">
+<h3><span class="section-number">3.4.9.5.1. </span>play sound功能介绍<a class="headerlink" href="#id10" title="Permalink to this heading"></a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>play sound功能是官方定义的近距离查找功能，<code class="docutils literal notranslate"><span class="pre">SDK中默认打开</span></code>，当谷歌终端靠近fhn设备并且点击查找中心的响铃的按键则可以通过ble连接gatt控制触发这种行为，SDK中默认的方案使用GPIO驱动蜂鸣器(有源或无源)来实现响声。</p>
+</div>
+</section>
+<section id="id11">
+<h3><span class="section-number">3.4.9.5.2. </span>play sound配置<a class="headerlink" href="#id11" title="Permalink to this heading"></a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">board_aw33n_fhn_cfg.h</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//*********************************************************************************//</span>
+<span class="c1">//                                 fhn蜂鸣器配置                                        //</span>
+<span class="c1">//*********************************************************************************//</span>
+<span class="cp">#define GPIO_MODE                           0                             </span><span class="c1">//蜂鸣器使用IO工作</span>
+<span class="cp">#define GPTIMER_PWM_MODE                    1                             </span><span class="c1">//蜂鸣器使用gptier pwm工作</span>
+<span class="cp">#define LED_PWM_MODE                        2                             </span><span class="c1">//蜂鸣器使用led_pwm模块工作,低功耗下可用</span>
+
+<span class="cp">#if TCFG_FMY_PERIPHERAL_SELECT</span>
+<span class="cp">#define SOUND_GPIO_PORT                     IO_PORTB_01                   </span><span class="c1">// 定义IO使能蜂鸣器,关闭请注释定义</span>
+<span class="cp">#else</span>
+<span class="cp">#define SOUND_GPIO_PORT                     IO_PORTB_00                   </span><span class="c1">// 定义IO使能蜂鸣器,关闭请注释定义</span>
+<span class="cp">#endif</span>
+
+<span class="cp">#define SOUND_PASSIVE_BUZZER                GPIO_MODE                     </span><span class="c1">// 无源蜂鸣器推声模式选择</span>
+
+<span class="cp">#if (SOUND_PASSIVE_BUZZER == GPTIMER_PWM_MODE)</span>
+<span class="cp">#define DEV_SOUND_GPTIM_PWM_FREQ            2000                          </span><span class="c1">//选择PWM输出频率, 默认2K</span>
+<span class="cp">#define DEV_SOUND_GPTIM_PWM_DUTY            7500                          </span><span class="c1">//选择PWM输出占空比, 默认75%</span>
+<span class="cp">#endif</span>
+
+<span class="cp">#if (SOUND_PASSIVE_BUZZER == LED_PWM_MODE)</span>
+<span class="cp">#define DEV_SOUND_PWM_CYCLE                 50                            </span><span class="c1">//选择PWM输出周期, 单位10us,默认500us</span>
+<span class="cp">#define DEV_SOUND_PWM_DUTY                  75                            </span><span class="c1">//选择PWM输出占空比, 默认75%</span>
+<span class="cp">#endif</span>
+</pre></div>
+</div>
+<p>其中：</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">SOUND_GPIO_PORT</span></code>为蜂鸣器驱动GPIO口</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SOUND_PASSIVE_BUZZER</span></code>为是否采用无源蜂鸣器发声（用pwm波推声），DISABLE则采用有源蜂鸣器驱动，只是简单的GPIO翻转来驱动发声</p></li>
+</ul>
+</section>
+<section id="id12">
+<h3><span class="section-number">3.4.9.5.3. </span>play sound 驱动函数<a class="headerlink" href="#id12" title="Permalink to this heading"></a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">ble_google_fhn.c</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">port_io_init</span><span class="p">(</span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">port_io</span><span class="p">,</span><span class="w"> </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">dir</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">gpio_hw_set_die</span><span class="p">(</span><span class="n">IO_PORT_SPILT</span><span class="p">(</span><span class="n">port_io</span><span class="p">),</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
+<span class="w">    </span><span class="n">gpio_hw_set_pull_down</span><span class="p">(</span><span class="n">IO_PORT_SPILT</span><span class="p">(</span><span class="n">port_io</span><span class="p">),</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+<span class="w">    </span><span class="n">gpio_hw_set_pull_up</span><span class="p">(</span><span class="n">IO_PORT_SPILT</span><span class="p">(</span><span class="n">port_io</span><span class="p">),</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+<span class="w">    </span><span class="n">gpio_hw_set_direction</span><span class="p">(</span><span class="n">IO_PORT_SPILT</span><span class="p">(</span><span class="n">port_io</span><span class="p">),</span><span class="w"> </span><span class="n">dir</span><span class="p">);</span>
+<span class="p">}</span>
+
+<span class="cp">#if (SOUND_PASSIVE_BUZZER == GPTIMER_PWM_MODE)</span>
+<span class="c1">// 无源蜂鸣器需要交流信号去驱动，用gptimer-pwm来推信号</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;gptimer.h&quot;</span>
+<span class="k">static</span><span class="w"> </span><span class="n">u32</span><span class="w"> </span><span class="n">gptimer_pwm_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">fhn_sound_passive_buzzer_init</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">gptimer_pwm_id</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">const</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">gptimer_config</span><span class="w"> </span><span class="n">pwm_config</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="p">.</span><span class="n">pwm</span><span class="p">.</span><span class="n">freq</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">DEV_SOUND_GPTIM_PWM_FREQ</span><span class="p">,</span><span class="w"> </span><span class="c1">//设置输出频率</span>
+<span class="w">            </span><span class="p">.</span><span class="n">pwm</span><span class="p">.</span><span class="n">duty</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">DEV_SOUND_GPTIM_PWM_DUTY</span><span class="p">,</span><span class="w"> </span><span class="c1">//设置占空比</span>
+<span class="w">            </span><span class="p">.</span><span class="n">pwm</span><span class="p">.</span><span class="n">port</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">((</span><span class="n">u32</span><span class="p">)(</span><span class="n">SOUND_GPIO_PORT</span><span class="p">))</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mi">16</span><span class="p">,</span><span class="w"> </span><span class="c1">//设置pwm输出IO_ PORTA_02</span>
+<span class="w">            </span><span class="p">.</span><span class="n">pwm</span><span class="p">.</span><span class="n">pin</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">BIT</span><span class="p">(((</span><span class="n">u32</span><span class="p">)(</span><span class="n">SOUND_GPIO_PORT</span><span class="p">))</span><span class="w"> </span><span class="o">%</span><span class="w"> </span><span class="mi">16</span><span class="p">),</span><span class="w"> </span><span class="c1">//设置pwm输出IO_PORTA_02</span>
+<span class="w">            </span><span class="p">.</span><span class="n">mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">GPTIMER_MODE_PWM</span><span class="p">,</span><span class="w"> </span><span class="c1">//设置工作模式</span>
+<span class="w">        </span><span class="p">};</span>
+<span class="w">        </span><span class="n">gptimer_pwm_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">gptimer_init</span><span class="p">(</span><span class="n">TIMER1</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">pwm_config</span><span class="p">);</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;gptimer pwm init id: 0x%x&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">gptimer_pwm_id</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">fhn_sound_passive_buzzer_deinit</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">gptimer_pwm_id</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">gptimer_deinit</span><span class="p">(</span><span class="n">gptimer_pwm_id</span><span class="p">);</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;gptimer pwm deinit id: 0x%x&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">gptimer_pwm_id</span><span class="p">);</span>
+<span class="w">        </span><span class="n">gptimer_pwm_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm"> *  \brief     提供开关sound</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \param      [in] pwm_ch, on_off: 1 or 0</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \return</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \note</span>
+<span class="cm"> */</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">fhn_sound_passive_onoff</span><span class="p">(</span><span class="kt">bool</span><span class="w"> </span><span class="n">on_off</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="c1">// 开关低功耗，pwm模块会在低功耗时被关闭</span>
+<span class="w">    </span><span class="n">fhn_state_idle_set_active</span><span class="p">(</span><span class="n">on_off</span><span class="p">);</span>
+<span class="w">    </span><span class="c1">// 开、关pwm输出</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">on_off</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">gpio_set_mode</span><span class="p">(</span><span class="n">IO_PORT_SPILT</span><span class="p">(</span><span class="n">SOUND_GPIO_PORT</span><span class="p">),</span><span class="w"> </span><span class="n">PORT_OUTPUT_LOW</span><span class="p">);</span><span class="w"> </span><span class="c1">//IO口设为输出</span>
+<span class="w">        </span><span class="n">gptimer_set_pwm_freq</span><span class="p">(</span><span class="n">gptimer_pwm_id</span><span class="p">,</span><span class="w"> </span><span class="n">DEV_SOUND_GPTIM_PWM_FREQ</span><span class="p">);</span>
+<span class="w">        </span><span class="n">gptimer_set_pwm_duty</span><span class="p">(</span><span class="n">gptimer_pwm_id</span><span class="p">,</span><span class="w"> </span><span class="n">DEV_SOUND_GPTIM_PWM_DUTY</span><span class="p">);</span><span class="w"> </span><span class="c1">//设置pwm占空比</span>
+<span class="w">        </span><span class="n">gptimer_start</span><span class="p">(</span><span class="n">gptimer_pwm_id</span><span class="p">);</span><span class="w"> </span><span class="c1">//启动timer</span>
+<span class="w">        </span><span class="n">gptimer_pwm_flip</span><span class="p">(</span><span class="n">gptimer_pwm_id</span><span class="p">);</span><span class="w"> </span><span class="c1">//pwm翻转</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;pwm on&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">gpio_set_mode</span><span class="p">(</span><span class="n">IO_PORT_SPILT</span><span class="p">(</span><span class="n">SOUND_GPIO_PORT</span><span class="p">),</span><span class="w"> </span><span class="n">PORT_HIGHZ</span><span class="p">);</span><span class="w"> </span><span class="c1">//IO口设为高阻</span>
+<span class="w">        </span><span class="n">gptimer_pause</span><span class="p">(</span><span class="n">gptimer_pwm_id</span><span class="p">);</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;pwm off&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+<span class="cp">#endif</span>
+
+<span class="cp">#if (SOUND_PASSIVE_BUZZER == LED_PWM_MODE)</span>
+<span class="c1">// 无源蜂鸣器需要交流信号去驱动，用pwm_led来推信号,低功耗模式下可用</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;led_api.h&quot;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;pwm_led.h&quot;</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">fhn_sound_passive_buzzer_init</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">led_board_cfg_t</span><span class="w"> </span><span class="n">buzzer_cfg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="p">.</span><span class="n">layout</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ONE_IO_ONE_LED</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">led0</span><span class="p">.</span><span class="n">port</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">SOUND_GPIO_PORT</span><span class="p">,</span><span class="w">  </span><span class="c1">//设置输出io</span>
+<span class="w">        </span><span class="p">.</span><span class="n">led0</span><span class="p">.</span><span class="n">logic</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">BRIGHT_BY_HIGH</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">led0</span><span class="p">.</span><span class="n">brightness</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">DEV_SOUND_PWM_DUTY</span><span class="p">,</span><span class="w">  </span><span class="c1">//设置占空比</span>
+<span class="w">    </span><span class="p">};</span>
+<span class="w">    </span><span class="n">led_effect_board_init</span><span class="p">(</span><span class="o">&amp;</span><span class="n">buzzer_cfg</span><span class="p">);</span>
+<span class="w">    </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;buzzer init &quot;</span><span class="p">);</span>
+
+<span class="p">}</span>
+
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">fhn_sound_passive_buzzer_deinit</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">pwm_led_hw_close</span><span class="p">();</span>
+<span class="w">    </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;buzzer deinit &quot;</span><span class="p">);</span>
+
+<span class="p">}</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm"> *  \brief     提供开关sound</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \param      [in] pwm_ch, on_off: 1 or 0</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \return</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \note</span>
+<span class="cm"> */</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">fhn_sound_passive_onoff</span><span class="p">(</span><span class="kt">bool</span><span class="w"> </span><span class="n">on_off</span><span class="p">)</span>
+<span class="p">{</span>
+
+<span class="w">    </span><span class="n">LED_PLATFORM_DATA_BEGIN</span><span class="p">(</span><span class="n">sound_data</span><span class="p">)</span>
+<span class="w">    </span><span class="p">.</span><span class="n">ctl_option</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">CTL_LED0_ONLY</span><span class="p">,</span>
+<span class="w">     </span><span class="p">.</span><span class="n">ctl_mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">CYCLE_ONCE_BRIGHT</span><span class="p">,</span>
+<span class="w">      </span><span class="p">.</span><span class="n">ctl_cycle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="c1">//*50 =1000</span>
+<span class="w">       </span><span class="p">.</span><span class="n">ctl_cycle_num</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">once_bright</span><span class="p">.</span><span class="n">bright_time</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">10</span><span class="p">,</span><span class="c1">//*50=500</span>
+<span class="w">                     </span><span class="n">LED_PLATFORM_DATA_END</span><span class="p">()</span>
+<span class="w">                     </span><span class="c1">// 开、关pwm输出</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">on_off</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">led_effect_output</span><span class="p">(</span><span class="o">&amp;</span><span class="n">sound_data</span><span class="p">);</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;pwm on&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">pwm_led_hw_close</span><span class="p">();</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;pwm off&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+<span class="cp">#endif</span>
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>用户可以自行修改这部分声音外设逻辑来达到自己的发声效果</p>
+</div>
+</section>
+</section>
+<section id="id13">
+<h2><span class="section-number">3.4.9.6. </span>按键调试<a class="headerlink" href="#id13" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>用户可以添加button行为来调试产品的一些按键特性</p></li>
+</ul>
+<p>配置io_key或者ad_key：<code class="docutils literal notranslate"><span class="pre">board_aw33n_fhn_cfg.h</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//*********************************************************************************//</span>
+<span class="c1">//                                 adkey 配置                                      //</span>
+<span class="c1">//*********************************************************************************//</span>
+<span class="cp">#define AD_KEY_IO		                    IO_PORTA_01      </span><span class="c1">// 可用的IO见adc_ch_io_table</span>
+<span class="cp">#define KEY_AD_EN				            DISABLE 		</span><span class="c1">//ENABLE           //&lt;AD按键使能</span>
+
+<span class="cp">#define EXTERN_R_UP     100</span><span class="c1">//220 -&gt; 22k,外挂上拉电阻,0使用内部上拉,内部上拉为10k</span>
+
+<span class="cp">#if EXTERN_R_UP</span>
+<span class="cp">#define R_UP       EXTERN_R_UP</span>
+<span class="cp">#else</span>
+<span class="cp">#define R_UP       100    </span><span class="c1">//内部上拉为10K，有20%误差</span>
+<span class="cp">#endif</span>
+
+<span class="cp">#define ADC10_33   (0x3ffL)</span>
+
+<span class="c1">// 根据具体电路配置</span>
+<span class="cp">#define ADC10_30   (ADC10_33 * 50   / (50 + R_UP))     </span><span class="c1">//5K</span>
+<span class="cp">#define ADC10_27   (ADC10_33 * 33.3 / (33.3  + R_UP))  </span><span class="c1">//3.33K</span>
+<span class="cp">#define ADC10_23   (ADC10_33 * 20   / (20  + R_UP))    </span><span class="c1">//2K</span>
+<span class="cp">#define ADC10_20   (ADC10_33 * 9.1  / (9.1  + R_UP))   </span><span class="c1">//0.91K</span>
+<span class="cp">#define ADC10_17   (ADC10_33 *   0  / (  0  + R_UP))   </span><span class="c1">//0Ω</span>
+<span class="cp">#define ADC10_13   (0)  </span><span class="c1">//NULL</span>
+<span class="cp">#define ADC10_10   (0)  </span><span class="c1">//NULL</span>
+<span class="cp">#define ADC10_07   (0)  </span><span class="c1">//NULL</span>
+<span class="cp">#define ADC10_04   (0)  </span><span class="c1">//NULL</span>
+<span class="cp">#define ADC10_00   (0)  </span><span class="c1">//NULL</span>
+
+<span class="cp">#define AD_NOKEY        ((ADC10_33 + ADC10_30) / 2)</span>
+<span class="cp">#define ADKEY1_0		((ADC10_30 + ADC10_27) / 2)</span>
+<span class="cp">#define ADKEY1_1		((ADC10_27 + ADC10_23) / 2)</span>
+<span class="cp">#define ADKEY1_2		((ADC10_23 + ADC10_20) / 2)</span>
+<span class="cp">#define ADKEY1_3		((ADC10_20 + ADC10_17) / 2)</span>
+<span class="cp">#define ADKEY1_4		((ADC10_33 + ADC10_30) / 2)</span>
+<span class="cp">#define ADKEY1_5		((ADC10_30 + ADC10_27) / 2)</span>
+<span class="cp">#define ADKEY1_6		((ADC10_27 + ADC10_23) / 2)</span>
+<span class="cp">#define ADKEY1_7		((ADC10_23 + ADC10_20) / 2)</span>
+<span class="cp">#define ADKEY1_8		((ADC10_20 + ADC10_17) / 2)</span>
+
+<span class="cp">#define TCFG_ADKEY_VALUE0                   0</span>
+<span class="cp">#define TCFG_ADKEY_VALUE1                   1</span>
+<span class="cp">#define TCFG_ADKEY_VALUE2                   2</span>
+<span class="cp">#define TCFG_ADKEY_VALUE3                   3</span>
+<span class="cp">#define TCFG_ADKEY_VALUE4                   4</span>
+<span class="cp">#define TCFG_ADKEY_VALUE5                   5</span>
+<span class="cp">#define TCFG_ADKEY_VALUE6                   6</span>
+<span class="cp">#define TCFG_ADKEY_VALUE7                   7</span>
+<span class="cp">#define TCFG_ADKEY_VALUE8                   8</span>
+<span class="cp">#define TCFG_ADKEY_VALUE9                   9</span>
+
+<span class="cp">#define TCFG_ADC_VTEMP_CH_EN                DISABLE </span><span class="c1">//温度采集功能</span>
+
+<span class="c1">//*********************************************************************************//</span>
+<span class="c1">//                                 iokey 配置                                      //</span>
+<span class="c1">//*********************************************************************************//</span>
+<span class="cp">#define KEY_IO_EN         	                ENABLE                  </span><span class="c1">//&lt;IO按键使能</span>
+<span class="cp">#define MOUSE_KEY_SCAN_MODE                 DISABLE_THIS_MOUDLE</span>
+<span class="cp">#define TCFG_IOKEY_POWER_CONNECT_WAY		ONE_PORT_TO_LOW    </span><span class="c1">//按键一端接低电平一端接IO</span>
+
+<span class="cp">#define TCFG_IOKEY_POWER_ONE_PORT			IO_PORTA_01        </span><span class="c1">//IO按键端口</span>
+<span class="cp">#define TCFG_IOKEY_POWER_ONE_PORT_VALUE		0x0                </span><span class="c1">//power port键值</span>
+<span class="c1">//#define TCFG_IOKEY_PREV_CONNECT_WAY			ONE_PORT_TO_LOW  //按键一端接低电平一端接IO</span>
+<span class="c1">//#define TCFG_IOKEY_PREV_ONE_PORT			IO_PORTA_03</span>
+<span class="c1">//#define TCFG_IOKEY_PREV_ONE_PORT_VALUE		0x1              //prev port键值</span>
+
+<span class="cp">#define TCFG_POWER_ON_NEED_KEY		        1                </span><span class="c1">//是否需要长按按键开机配置</span>
+</pre></div>
+</div>
+<p>按键行为控制：<code class="docutils literal notranslate"><span class="pre">ble_google_fhn.c</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">google_fhn_key_deal_test</span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">key_type</span><span class="p">,</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">key_value</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt; google_fhn key test %d %d&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">key_type</span><span class="p">,</span><span class="w"> </span><span class="n">key_value</span><span class="p">);</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">key_value</span><span class="w"> </span><span class="o">==</span><span class="w">  </span><span class="n">TCFG_ADKEY_VALUE0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">switch</span><span class="w"> </span><span class="p">(</span><span class="n">key_type</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">KEY_EVENT_CLICK</span><span class="p">:</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">fhn_sound_ctrl_timer_id</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;####################### fhn_ring_stop&quot;</span><span class="p">);</span>
+<span class="w">                </span><span class="n">sys_timeout_add</span><span class="p">(</span><span class="nb">NULL</span><span class="p">,</span><span class="w"> </span><span class="n">fhn_ring_test</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="cp">#if 0</span>
+<span class="c">            else {</span>
+<span class="c">                log_info(&quot;####################### gfps_set_pair_mode_by_user&quot;);</span>
+<span class="c">                fhn_sound_set_effect(1, 10);</span>
+<span class="c">                sys_timeout_add(NULL, gfps_set_pair_mode_by_user_test, 1);</span>
+<span class="c">            }</span>
+<span class="cp">#endif</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">KEY_EVENT_DOUBLE_CLICK</span><span class="p">:</span>
+<span class="w">            </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;####################### dult_set_identifier_enable&quot;</span><span class="p">);</span>
+<span class="w">            </span><span class="n">fhn_sound_set_effect</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="p">);</span>
+<span class="w">            </span><span class="n">sys_timeout_add</span><span class="p">(</span><span class="nb">NULL</span><span class="p">,</span><span class="w"> </span><span class="n">dult_set_identifier_enable_test</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">KEY_EVENT_TRIPLE_CLICK</span><span class="p">:</span>
+<span class="cp">#if 0</span>
+<span class="c">            log_info(&quot;#######################  gfps_test_bat_low_level&quot;);</span>
+<span class="c">            sys_timeout_add(NULL, gfps_test_bat_low_level, 1);</span>
+<span class="cp">#endif</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">KEY_EVENT_FOURTH_CLICK</span><span class="p">:</span>
+<span class="w">            </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;####################### gfps_factory_reset&quot;</span><span class="p">);</span>
+<span class="w">            </span><span class="n">fhn_sound_set_effect</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">100</span><span class="p">);</span>
+<span class="w">            </span><span class="n">sys_timeout_add</span><span class="p">(</span><span class="nb">NULL</span><span class="p">,</span><span class="w"> </span><span class="n">fhn_factory_reset_test</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">KEY_EVENT_LONG</span><span class="p">:</span>
+<span class="w">            </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;####################### gfps power off&quot;</span><span class="p">);</span>
+<span class="w">            </span><span class="n">app_power_event_to_user</span><span class="p">(</span><span class="n">POWER_EVENT_POWER_SOFTOFF</span><span class="p">);</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</section>
+<section id="id14">
+<h2><span class="section-number">3.4.9.7. </span>电池相关功能<a class="headerlink" href="#id14" title="Permalink to this heading"></a></h2>
+<p><strong>在配对时，谷歌主机将会读取配件的产品信息，其中包括此时产品的电量，用户根据产品电池特性来设置电池类型。</strong></p>
+<p><strong>使用杰理平台的电量检测来获取产品的电量数据</strong></p>
+<p><code class="docutils literal notranslate"><span class="pre">ble_google_fhn.c</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">u8</span><span class="w"> </span><span class="n">test_bat_low_level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="c1">//重写弱函数，获取电量</span>
+<span class="k">extern</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="nf">app_power_get_vbat_percent</span><span class="p">(</span><span class="kt">void</span><span class="p">);</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">generate_rfcomm_battery_data</span><span class="p">(</span><span class="n">u8</span><span class="w"> </span><span class="o">*</span><span class="n">data</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">self_val</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">app_power_get_vbat_percent</span><span class="p">();</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">gfps_fhn_enable</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">u8</span><span class="w"> </span><span class="n">bat_level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w">   </span><span class="c1">// 用户可以自行修改电量等级阈值</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">self_val</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">80</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">        </span><span class="c1">// 满电</span>
+<span class="w">            </span><span class="n">bat_level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">self_val</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">40</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="c1">// 中等</span>
+<span class="w">            </span><span class="n">bat_level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">self_val</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">20</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="c1">// 低电</span>
+<span class="w">            </span><span class="n">bat_level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">2</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span><span class="w">                    </span><span class="c1">// 严重低电</span>
+<span class="w">            </span><span class="n">bat_level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">3</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">test_bat_low_level</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">bat_level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">test_bat_low_level</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="n">dult_set_battery_level</span><span class="p">(</span><span class="n">bat_level</span><span class="p">);</span>
+<span class="w">        </span><span class="n">fhn_set_bat_status</span><span class="p">((</span><span class="n">bat_level</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">2</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">bat_level</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">data</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="nb">NULL</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">data</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">self_val</span><span class="p">;</span>
+<span class="w">        </span><span class="n">data</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="n">data</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;%s, l:%x, r:%x, case:%x&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">__func__</span><span class="p">,</span><span class="w"> </span><span class="n">data</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span><span class="w"> </span><span class="n">data</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span><span class="w"> </span><span class="n">data</span><span class="p">[</span><span class="mi">2</span><span class="p">]);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</section>
+<section id="id15">
+<h2><span class="section-number">3.4.9.8. </span>常见问题汇总<a class="headerlink" href="#id15" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>谷歌手机无法弹窗</p></li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>1、查看模型ID等数据是否填正确；2、如遇网络不好或手机不弹窗，可以重新刷新网络或重启手机。</p>
+</div>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="fast_boot_soff.html" class="btn btn-neutral float-left" title="3.4.8. APP - Fast Boot Soff" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="apple_google_findmy.html" class="btn btn-neutral float-right" title="3.4.10. APP - Apple fmy &amp; Google fhn" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>蓝牙键盘 &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../spple/index.html">3. TRANSFER DEMO说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../driver/peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">蓝牙键盘</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="id1">
+<h1>蓝牙键盘<a class="headerlink" href="#id1" title="Permalink to this heading"></a></h1>
+<ul class="simple">
+<li><p>本案例主要用于标准双模蓝牙键盘的实现，设备开机之后进入配对状态，用于可以与能搜索到 蓝牙 3.0、蓝牙 4.0 两种设备进行连接，连接成功之后，另一个会消失。SDK 默认支持 4 个设备连接 键盘（同时只能连接一个），通过按键进行切换设备。</p></li>
+<li><p>支持板级：br23、bd19 支持芯片：AC6351D、AC6321A</p></li>
+<li><p>对于bd19的键盘方案：新增加了按键扫描模块 AD15N，除了处理按键扫描有点区别外，其他部分 实现方式跟 AC6351D 实现方式是一致的，需要在批处理文件中添加.bin文件用于编译 tools/download/data_trans/download.bat。</p></li>
+</ul>
+<blockquote>
+<div><ul>
+<li><p>用记事本的方式打开 tools/download/data_trans/download.bat文件，并在下列位置添加 <strong>../../ex_mcu.bin</strong> 这行代码</p>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span>../../isd_download.exe ../../isd_config.ini -tonorflash -dev bd19 -boot 0x2000 -div8 -wait 300 -uboot ../../uboot.boot -app ../../app.bin ../../cfg_tool.bin -res ../../p11_code.bin `../../ex_mcu.bin` -uboot_compress
+</pre></div>
+</div>
+</div></blockquote>
+</li>
+</ul>
+</div></blockquote>
+<section id="case">
+<h2>蓝牙键盘case使用<a class="headerlink" href="#case" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>因为下列键盘使用的br23键盘举例，首先关闭之前bd19的工程，打开/fw-AC63_BT_SDK-ac63_bt_sdk_release_vx.x.x/apps/hid/board/br23下的AC635N_hid.cbp即可打开工程</p></li>
+<li><p>使用快捷键Alt + g 打开app_config.h，配置CONFIG_APP_KEYFOB使能</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//app case 选择,只选1,要配置对应的board_config.h</span>
+<span class="cp">#define CONFIG_APP_STANDARD_KEYBOARD        1</span><span class="c1">//标准HID键盘,board_ac6351d</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ul class="simple">
+<li><p>使用快捷键Alt + g 打开board_config.h，板级选择CONFIG_BOARD_AC6328A_KEYFOB</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">// 板级配置选择</span>
+<span class="cp">#define #define CONFIG_BOARD_AC6351D_KEYBOARD</span><span class="c1">//标准 HID 键盘,board_ac6351d</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ul>
+<li><p>按照 :<a class="reference internal" href="index.html#module-demo"><span class="std std-ref">HID DEMO说明</span></a> 编译下载代码、接线(接线参考下列)、复位设备,再使用手机搜索设备进行连接。</p>
+<blockquote>
+<div><p>MATRIX KEY: key接线需要打开board_ac6351d_keyboard.c查看MATRIX key接线，分别有行和列。</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cm">/************************** MATRIX KEY ****************************/</span>
+<span class="cp">#if TCFG_MATRIX_KEY_ENABLE</span>
+
+<span class="cp">#if TCFG_MATRIX_KEY_CORE == 1</span>
+<span class="k">static</span><span class="w"> </span><span class="n">u32</span><span class="w"> </span><span class="n">key_row</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="n">IO_PORTB_09</span><span class="p">,</span><span class="w"> </span><span class="n">IO_PORTB_07</span><span class="p">,</span><span class="w"> </span><span class="n">IO_PORTB_11</span><span class="p">,</span><span class="w"> </span><span class="n">IO_PORTC_07</span><span class="p">,</span><span class="w">    </span><span class="n">IO_PORTB_10</span><span class="p">,</span><span class="w"> </span><span class="n">IO_PORTC_06</span><span class="p">,</span><span class="w"> </span><span class="n">IO_PORTB_06</span><span class="p">,</span><span class="w"> </span><span class="n">IO_PORTB_08</span><span class="w"> </span><span class="p">};</span>
+
+<span class="k">static</span><span class="w"> </span><span class="n">u32</span><span class="w"> </span><span class="n">key_col</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="n">IO_PORTA_04</span><span class="p">,</span><span class="w"> </span><span class="n">IO_PORTA_00</span><span class="p">,</span><span class="w"> </span><span class="n">IO_PORTA_02</span><span class="p">,</span><span class="w"> </span><span class="n">IO_PORTA_01</span><span class="p">,</span><span class="w">    </span><span class="n">IO_PORTA_03</span><span class="p">,</span><span class="w"> </span><span class="n">IO_PORTA_05</span><span class="p">,</span><span class="w"> </span><span class="n">IO_PORTA_08</span><span class="p">,</span><span class="w"> </span><span class="n">IO_PORTA_06</span><span class="p">,</span><span class="w"> </span>\
+<span class="w">         </span><span class="n">IO_PORTA_07</span><span class="p">,</span><span class="w"> </span><span class="n">IO_PORTA_12</span><span class="p">,</span><span class="w"> </span><span class="n">IO_PORTC_00</span><span class="p">,</span><span class="w"> </span><span class="n">IO_PORTA_15</span><span class="p">,</span><span class="w">    </span><span class="n">IO_PORTC_01</span><span class="p">,</span><span class="w"> </span><span class="n">IO_PORTB_05</span><span class="p">,</span><span class="w"> </span><span class="n">IO_PORTA_13</span><span class="p">,</span><span class="w"> </span><span class="n">IO_PORTA_14</span><span class="p">,</span><span class="w"> </span>\
+<span class="w">         </span><span class="n">IO_PORTA_09</span><span class="p">,</span><span class="w"> </span><span class="n">IO_PORTA_11</span><span class="p">,</span><span class="w"> </span><span class="n">IO_PORTA_10</span><span class="p">,</span>
+<span class="w">       </span><span class="p">};</span>
+</pre></div>
+</div>
+<p>触摸板 KEY：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//*********************************************************************************//</span>
+<span class="c1">//                                 触摸板 配置                                      //</span>
+<span class="c1">//*********************************************************************************//</span>
+<span class="cp">#define TCFG_TOUCHPAD_ENABLE                DISABLE_THIS_MOUDLE</span>
+</pre></div>
+</div>
+</div></blockquote>
+</li>
+<li><p>开发者在具有键盘样机并在烧录代码后可以操作FN + 1 的组合按键（按下FN 不松开，在按下 1 即可）打开蓝牙功能，再使用电脑或者手机连接键盘使用。</p></li>
+</ul>
+</section>
+<section id="id2">
+<h2>按键唤醒说明<a class="headerlink" href="#id2" title="Permalink to this heading"></a></h2>
+<ul>
+<li><p>键盘进入低功耗之后需要通过按键唤醒cpu，635N支持8个普通IO、LVD唤醒、LDOIN唤醒（board_ac6351d_keyboard.c）</p>
+<ul>
+<li><p>普通IO唤醒：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">struct</span><span class="w"> </span><span class="nc">port_wakeup</span><span class="w"> </span><span class="n">port0</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="p">.</span><span class="n">pullup_down_enable</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ENABLE</span><span class="p">,</span><span class="w">                            </span><span class="c1">//配置I/O 内部上下拉是否使能</span>
+<span class="w">    </span><span class="p">.</span><span class="n">edge</span><span class="w">               </span><span class="o">=</span><span class="w"> </span><span class="n">FALLING_EDGE</span><span class="p">,</span><span class="w">                      </span><span class="c1">//唤醒方式选择,可选：上升沿\下降沿</span>
+<span class="w">    </span><span class="p">.</span><span class="n">attribute</span><span class="w">          </span><span class="o">=</span><span class="w"> </span><span class="n">BLUETOOTH_RESUME</span><span class="p">,</span><span class="w">                  </span><span class="c1">//保留参数</span>
+<span class="w">    </span><span class="p">.</span><span class="n">iomap</span><span class="w">              </span><span class="o">=</span><span class="w"> </span><span class="n">IO_PORTB_06</span><span class="p">,</span><span class="w">                       </span><span class="c1">//唤醒口选择</span>
+<span class="w">    </span><span class="p">.</span><span class="n">filter_enable</span><span class="w">      </span><span class="o">=</span><span class="w"> </span><span class="n">ENABLE</span><span class="p">,</span>
+<span class="p">};</span>
+<span class="k">const</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">wakeup_param</span><span class="w"> </span><span class="n">wk_param</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="p">.</span><span class="n">port</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&amp;</span><span class="n">port0</span><span class="p">,</span>
+<span class="w">    </span><span class="p">...</span>
+<span class="w">    </span><span class="p">...</span>
+<span class="w">    </span><span class="p">.</span><span class="n">port</span><span class="p">[</span><span class="mi">7</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&amp;</span><span class="n">port7</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">sub</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&amp;</span><span class="n">sub_wkup</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">charge</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&amp;</span><span class="n">charge_wkup</span><span class="p">,</span>
+<span class="p">};</span>
+</pre></div>
+</div>
+</li>
+<li><p>LVD唤醒，LDOIN唤醒为充电唤醒：</p>
+<ul class="simple">
+<li><p>lvd_extern_wakeup_enable();     //要根据封装来选择是否可以使用LVD唤醒， 6531C封装LVD是PB4</p></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</section>
+<section id="id3">
+<h2>键值的配置说明<a class="headerlink" href="#id3" title="Permalink to this heading"></a></h2>
+<ul>
+<li><p>app_standard_keyboard.c文件中定义了键盘的键值表matrix_key_table和 fn键重映射键值表fn_remap_event还要其他按键事件other_key_map</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>matrix_key_table 定义的是标准Keyboard的键值，如RCTRL、LCTRL、A、B等…, 用户根据方案选择键芯来修改键盘键值表，对应的键值功能定义在`apps/common/usb/host/usb_hid_keys.h`</p></li>
+<li><p>fn_remap_event分为两种，一种用于系统控制，如音量加键、搜索查找等，另一种为用于客户自定义的功能，如蓝牙切换等, is_user_key为0表示按键为系统控制用，键值可以在COUSTOM_CONTROL页里找。</p></li>
+<li><p>Is_user_key为1表示为用于自动义按键，跟标准HID无关，相关按键的处理再user_key_deal里处理。</p></li>
+</ul>
+</div></blockquote>
+</li>
+</ul>
+</section>
+<section id="id4">
+<h2>主要代码说明<a class="headerlink" href="#id4" title="Permalink to this heading"></a></h2>
+<p>APP注册运行：</p>
+<ul>
+<li><p>按照下述代码进行APP注册，执行配置好的app。之后进入APP_state_machine,根据状态机的不同状态执行不同的分支，第一次执行时进入APP_STA_CREATE分支，执行对应的app_start()。开始执行app_start()在该函数内进行时钟初始化，进行蓝牙模式选择，按键消息使能等一些初始化操作，其中按键使能使得系统在有外部按键事件发生时及时响应，进行事件处理。</p>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">REGISTER_LP_TARGET</span><span class="p">(</span><span class="n">app_hid_lp_target</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="p">.</span><span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;app_hid_deal&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">is_idle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">app_hid_idle_query</span><span class="p">,</span>
+<span class="p">};</span>
+
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">application_operation</span><span class="w"> </span><span class="n">app_hid_ops</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="p">.</span><span class="n">state_machine</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="n">state_machine</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">event_handler</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="n">event_handler</span><span class="p">,</span>
+<span class="p">};</span>
+<span class="cm">/*</span>
+<span class="cm"> * 注册AT Module模式</span>
+<span class="cm"> */</span>
+<span class="n">REGISTER_APPLICATION</span><span class="p">(</span><span class="n">app_hid</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="p">.</span><span class="n">name</span><span class="w">   </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;hid_key&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">action</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ACTION_KEYFOB</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">ops</span><span class="w">    </span><span class="o">=</span><span class="w"> </span><span class="o">&amp;</span><span class="n">app_hid_ops</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">state</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="n">APP_STA_DESTROY</span><span class="p">,</span>
+<span class="p">};</span>
+</pre></div>
+</div>
+</div></blockquote>
+</li>
+</ul>
+<p>APP 事件处理机制：</p>
+<ul>
+<li><p>事件的产生与定义</p>
+<ul class="simple">
+<li><p>外部事件的数据采集在系统软件定时器的中断服务函数中完成，采集的数据将被打包为相应的“事件”周期性地上报至全局事件列表。</p></li>
+<li><p>void sys_event_notify(struct sys_event <a href="#id5"><span class="problematic" id="id6">*</span></a>e)； 此函数为事件通知函数，系统有事件发生时调用。</p></li>
+</ul>
+</li>
+<li><p>事件的处理</p>
+<ul>
+<li><p>本案例中主要的事件处理包括连接事件处理、按键事件处理和LED事件处理，事件处理函数的共同入口都是event_handler().之后调用不同的函数实现不同类型事件的响应处理。</p></li>
+<li><p>蓝牙连接事件处理：在APP运行以后，首先进行的蓝牙连接事件处理，进行蓝牙初始化，HID描述符解读，蓝牙模式选择等，函数的第二个参数根据事件的不同，传入不同的事件类型，执行不同分支，如下（app_standard_keyboard.c）：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">stdkb_event_handler</span><span class="p">(</span><span class="k">struct</span><span class="w"> </span><span class="nc">application</span><span class="w"> </span><span class="o">*</span><span class="n">app</span><span class="p">,</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">sys_event</span><span class="w"> </span><span class="o">*</span><span class="n">event</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="cp">#if (TCFG_HID_AUTO_SHUTDOWN_TIME)</span>
+<span class="w">    </span><span class="c1">//重置无操作定时计数</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event</span><span class="o">-&gt;</span><span class="n">type</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">SYS_DEVICE_EVENT</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">DEVICE_EVENT_FROM_POWER</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">event</span><span class="o">-&gt;</span><span class="n">arg</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="c1">//过滤电源消息</span>
+<span class="w">        </span><span class="c1">//过滤掉sniff_enable or sniff_disable带来电源消息</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="p">(</span><span class="n">event</span><span class="o">-&gt;</span><span class="n">type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">SYS_BT_EVENT</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">event</span><span class="o">-&gt;</span><span class="n">arg</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">DEVICE_EVENT_FROM_CON</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">sys_timer_modify</span><span class="p">(</span><span class="n">g_auto_shutdown_timer</span><span class="p">,</span><span class="w"> </span><span class="n">TCFG_HID_AUTO_SHUTDOWN_TIME</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">1000</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="cp">#endif</span>
+
+<span class="cp">#if TCFG_USER_EDR_ENABLE</span>
+<span class="w">    </span><span class="n">bt_comm_edr_sniff_clean</span><span class="p">();</span>
+<span class="cp">#endif</span>
+
+<span class="w">    </span><span class="cm">/* log_info(&quot;event: %s&quot;, event-&gt;arg); */</span>
+<span class="w">    </span><span class="k">switch</span><span class="w"> </span><span class="p">(</span><span class="n">event</span><span class="o">-&gt;</span><span class="n">type</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="no">SYS_KEY_EVENT</span><span class="p">:</span>
+<span class="w">        </span><span class="cm">/* log_info(&quot;Sys Key : %s&quot;, event-&gt;arg); */</span>
+<span class="w">        </span><span class="n">stdkb_key_event_handler</span><span class="p">(</span><span class="n">event</span><span class="p">);</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>以下代码为蓝牙连接事件处理函数，进行蓝牙初始化以及模式选择（app_keyfob.c）。</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">stdkb_bt_connction_status_event_handler</span><span class="p">(</span><span class="k">struct</span><span class="w"> </span><span class="nc">bt_event</span><span class="w"> </span><span class="o">*</span><span class="n">bt</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">ret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;----%s %d&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">__FUNCTION__</span><span class="p">,</span><span class="w"> </span><span class="n">bt</span><span class="o">-&gt;</span><span class="n">event</span><span class="p">);</span>
+
+
+<span class="w">    </span><span class="k">switch</span><span class="w"> </span><span class="p">(</span><span class="n">bt</span><span class="o">-&gt;</span><span class="n">event</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="no">BT_STATUS_INIT_OK</span><span class="p">:</span>
+<span class="w">        </span><span class="cm">/*</span>
+<span class="cm">         * 蓝牙初始化完成</span>
+<span class="cm">         */</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>调用 stdkb__event_handler()，stdkb_bt_connction_status_event_handler()函数实现蓝牙连接等事件。</p></li>
+</ul>
+</li>
+<li><p>按键事件处理和 LED 事件处理：通过调用 app_keyfob_event_handler()函数进入按键事件处理流程，根据按键的类型和按键值进 入 app_key_deal_test()函数进行事件处理（app_standard_keyboard.c）。</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">app_keyfob_event_handler</span><span class="p">(</span><span class="k">struct</span><span class="w"> </span><span class="nc">sys_event</span><span class="w"> </span><span class="o">*</span><span class="n">event</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="cm">/* u16 cpi = 0; */</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">event_type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">key_value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event</span><span class="o">-&gt;</span><span class="n">arg</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="p">(</span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">DEVICE_EVENT_FROM_KEY</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">event_type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">key</span><span class="p">.</span><span class="n">event</span><span class="p">;</span>
+<span class="w">        </span><span class="n">key_value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">key</span><span class="p">.</span><span class="n">value</span><span class="p">;</span>
+<span class="w">        </span><span class="n">printf</span><span class="p">(</span><span class="s">&quot;app_key_evnet: %d,%d</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">event_type</span><span class="p">,</span><span class="w"> </span><span class="n">key_value</span><span class="p">);</span>
+<span class="w">        </span><span class="n">app_keyfob_deal_test</span><span class="p">(</span><span class="n">event_type</span><span class="p">,</span><span class="w"> </span><span class="n">key_value</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">app_keyfob_deal_test</span><span class="p">(</span><span class="n">u8</span><span class="w"> </span><span class="n">key_type</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">key_value</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">u16</span><span class="w"> </span><span class="n">key_msg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+
+<span class="cp">#if TCFG_USER_EDR_ENABLE</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">bt_hid_mode</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">HID_MODE_EDR</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="o">!</span><span class="n">edr_hid_is_connected</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">bt_connect_phone_back_start</span><span class="p">())</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="c1">//回连</span>
+<span class="w">            </span><span class="k">return</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="cp">#endif</span>
+
+<span class="w">    </span><span class="k">switch</span><span class="w"> </span><span class="p">(</span><span class="n">key_type</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>下图为 LED 工作状态部分实现函数（app_keyfob.c）。</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">led_on_off</span><span class="p">(</span><span class="n">u8</span><span class="w"> </span><span class="n">state</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">res</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="cm">/* if(led_state != state || (state == LED_KEY_HOLD)){ */</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="mi">1</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="c1">//相同状态也要更新时间</span>
+<span class="w">        </span><span class="n">u8</span><span class="w"> </span><span class="n">prev_state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">led_state</span><span class="p">;</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;led_state: %d&gt;&gt;&gt;%d&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">led_state</span><span class="p">,</span><span class="w"> </span><span class="n">state</span><span class="p">);</span>
+<span class="w">        </span><span class="n">led_state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">state</span><span class="p">;</span>
+<span class="w">        </span><span class="n">led_io_flash</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+</pre></div>
+</div>
+</li>
+</ul>
+</li>
+<li><p>按键事件处理和触摸板事件处理</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>通过调用stdkb_key_event_handler()函数进入按键事件处理流程，根据按键的类型和按键值进入matrix_key_map_deal()或者stdkb_touch_pad_event_deal，函数进行事件处理。</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">matrix_key_map_deal</span><span class="p">(</span><span class="n">u8</span><span class="w"> </span><span class="o">*</span><span class="n">map</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">row</span><span class="p">,</span><span class="w"> </span><span class="n">col</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="k">static</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">fn_press</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">keyboard_system</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">SYSTEM_ARD</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">special_key_deal</span><span class="p">(</span><span class="n">map</span><span class="p">,</span><span class="w"> </span><span class="n">fn_remap_key</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">fn_remap_key</span><span class="p">)</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">special_key</span><span class="p">),</span><span class="w"> </span><span class="n">fn_remap_event</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="cm">/* log_info(&quot;fn mark...\n&quot;); */</span>
+<span class="w">            </span><span class="k">return</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="n">stdkb_touch_pad_event_deal</span><span class="p">(</span><span class="k">struct</span><span class="w"> </span><span class="nc">sys_event</span><span class="w"> </span><span class="o">*</span><span class="n">event</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">mouse_report</span><span class="p">[</span><span class="mi">8</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mi">0</span><span class="p">};</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">((</span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">).</span><span class="n">touchpad</span><span class="p">.</span><span class="n">gesture_event</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="c1">//g_printf(&quot;touchpad gesture_event:0x%x\n&quot;, (event-&gt;u).touchpad.gesture_event);</span>
+<span class="w">        </span><span class="k">switch</span><span class="w"> </span><span class="p">((</span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">).</span><span class="n">touchpad</span><span class="p">.</span><span class="n">gesture_event</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="mh">0x1</span><span class="p">:</span>
+<span class="w">            </span><span class="n">mouse_report</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">|=</span><span class="w"> </span><span class="n">_KEY_MOD_LMETA</span><span class="p">;</span>
+<span class="w">            </span><span class="n">mouse_report</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">_KEY_EQUAL</span><span class="p">;</span>
+<span class="w">            </span><span class="n">hid_report_send</span><span class="p">(</span><span class="n">KEYBOARD_REPORT_ID</span><span class="p">,</span><span class="w"> </span><span class="n">mouse_report</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">);</span>
+<span class="w">            </span><span class="n">memset</span><span class="p">(</span><span class="n">mouse_report</span><span class="p">,</span><span class="w"> </span><span class="mh">0x0</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">);</span>
+<span class="w">            </span><span class="n">hid_report_send</span><span class="p">(</span><span class="n">KEYBOARD_REPORT_ID</span><span class="p">,</span><span class="w"> </span><span class="n">mouse_report</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">);</span>
+<span class="w">            </span><span class="k">return</span><span class="p">;</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="mh">0x2</span><span class="p">:</span>
+</pre></div>
+</div>
+</div></blockquote>
+</li>
+<li><p>数据发送：</p>
+<ul>
+<li><p>KEYBOARD属于HID设备范畴，数据的定义与发送要根据HID 设备描述符的内容进行确定，由下图的描述符可知，该描述符是一个用户自定义描述符，由KeyBoard、Consumer Control和Mouse组成， Keyboard主要实现普通按键的功能，Consumer Control实现多媒体系统控制， Mouse实现触摸板功能(app_standard_keyboard.c)。</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="w">    </span><span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">        </span><span class="c1">// Usage Page (Generic Desktop Ctrls)</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x06</span><span class="p">,</span><span class="w">        </span><span class="c1">// Usage (Keyboard)</span>
+<span class="w">    </span><span class="mh">0xA1</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">        </span><span class="c1">// Collection (Application)</span>
+<span class="w">    </span><span class="mh">0x85</span><span class="p">,</span><span class="w"> </span><span class="n">KEYBOARD_REPORT_ID</span><span class="p">,</span><span class="c1">//   Report ID (1)</span>
+<span class="w">    </span><span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x07</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Usage Page (Kbrd/Keypad)</span>
+<span class="w">    </span><span class="mh">0x19</span><span class="p">,</span><span class="w"> </span><span class="mh">0xE0</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Usage Minimum (0xE0)</span>
+<span class="w">    </span><span class="mh">0x29</span><span class="p">,</span><span class="w"> </span><span class="mh">0xE7</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Usage Maximum (0xE7)</span>
+<span class="w">    </span><span class="mh">0x15</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Logical Minimum (0)</span>
+<span class="w">    </span><span class="mh">0x25</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Logical Maximum (1)</span>
+<span class="w">    </span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Report Size (1)</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x08</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Report Count (8)</span>
+<span class="w">    </span><span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Input (Data,Var,Abs,No Wrap,Linear,Preferred State,No Null Position)</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Report Count (1)</span>
+<span class="w">    </span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x08</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Report Size (8)</span>
+<span class="w">    </span><span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Input (Const,Array,Abs,No Wrap,Linear,Preferred State,No Null Position)</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x03</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Report Count (3)</span>
+<span class="w">    </span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Report Size (1)</span>
+<span class="w">    </span><span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x08</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Usage Page (LEDs)</span>
+<span class="w">    </span><span class="mh">0x19</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Usage Minimum (Num Lock)</span>
+<span class="w">    </span><span class="mh">0x29</span><span class="p">,</span><span class="w"> </span><span class="mh">0x03</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Usage Maximum (Scroll Lock)</span>
+<span class="w">    </span><span class="mh">0x91</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Output (Data,Var,Abs,No Wrap,Linear,Preferred State,No Null Position,Non-volatile)</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x05</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Report Count (5)</span>
+<span class="w">    </span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Report Size (1)</span>
+<span class="w">    </span><span class="mh">0x91</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Output (Const,Array,Abs,No Wrap,Linear,Preferred State,No Null Position,Non-volatile)</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x06</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Report Count (6)</span>
+<span class="w">    </span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x08</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Report Size (8)</span>
+<span class="w">    </span><span class="mh">0x15</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Logical Minimum (0)</span>
+<span class="w">    </span><span class="mh">0x26</span><span class="p">,</span><span class="w"> </span><span class="mh">0xFF</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w">  </span><span class="c1">//   Logical Maximum (255)</span>
+<span class="w">    </span><span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x07</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Usage Page (Kbrd/Keypad)</span>
+<span class="w">    </span><span class="mh">0x19</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Usage Minimum (0x00)</span>
+<span class="w">    </span><span class="mh">0x2A</span><span class="p">,</span><span class="w"> </span><span class="mh">0xFF</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w">  </span><span class="c1">//   Usage Maximum (0xFF)</span>
+<span class="w">    </span><span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Input (Data,Array,Abs,No Wrap,Linear,Preferred State,No Null Position)</span>
+<span class="w">    </span><span class="mh">0xC0</span><span class="p">,</span><span class="w">              </span><span class="c1">// End Collection</span>
+<span class="w">    </span><span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x0C</span><span class="p">,</span><span class="w">        </span><span class="c1">// Usage Page (Consumer)</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">        </span><span class="c1">// Usage (Consumer Control)</span>
+<span class="w">    </span><span class="mh">0xA1</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">        </span><span class="c1">// Collection (Application)</span>
+<span class="w">    </span><span class="mh">0x85</span><span class="p">,</span><span class="w"> </span><span class="n">COUSTOM_CONTROL_REPORT_ID</span><span class="p">,</span><span class="c1">//   Report ID (3)</span>
+<span class="w">    </span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x10</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Report Size (16)</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Report Count (1)</span>
+<span class="w">    </span><span class="mh">0x15</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Logical Minimum (0)</span>
+<span class="w">    </span><span class="mh">0x26</span><span class="p">,</span><span class="w"> </span><span class="mh">0x8C</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w">  </span><span class="c1">//   Logical Maximum (652)</span>
+<span class="w">    </span><span class="mh">0x19</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Usage Minimum (Unassigned)</span>
+<span class="w">    </span><span class="mh">0x2A</span><span class="p">,</span><span class="w"> </span><span class="mh">0x8C</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w">  </span><span class="c1">//   Usage Maximum (AC Send)</span>
+<span class="w">    </span><span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w">        </span><span class="c1">//   Input (Data,Array,Abs,No Wrap,Linear,Preferred State,No Null Position)</span>
+<span class="w">    </span><span class="mh">0xC0</span><span class="p">,</span><span class="w">              </span><span class="c1">// End Collection</span>
+<span class="c1">//</span>
+<span class="w">    </span><span class="c1">// Dummy mouse collection starts here</span>
+<span class="w">    </span><span class="c1">//</span>
+<span class="w">    </span><span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">         </span><span class="c1">// USAGE_PAGE (Generic Desktop)</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w">         </span><span class="c1">// USAGE (Mouse)</span>
+<span class="w">    </span><span class="mh">0xa1</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">         </span><span class="c1">// COLLECTION (Application)</span>
+<span class="w">    </span><span class="mh">0x85</span><span class="p">,</span><span class="w"> </span><span class="n">MOUSE_POINT_REPORT_ID</span><span class="p">,</span><span class="w">     </span><span class="c1">//   REPORT_ID (Mouse)</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">         </span><span class="c1">//   USAGE (Pointer)</span>
+<span class="w">    </span><span class="mh">0xa1</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w">         </span><span class="c1">//   COLLECTION (Physical)</span>
+<span class="w">    </span><span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x09</span><span class="p">,</span><span class="w">         </span><span class="c1">//     USAGE_PAGE (Button)</span>
+<span class="w">    </span><span class="mh">0x19</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">         </span><span class="c1">//     USAGE_MINIMUM (Button 1)</span>
+<span class="w">    </span><span class="mh">0x29</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w">         </span><span class="c1">//     USAGE_MAXIMUM (Button 2)</span>
+<span class="w">    </span><span class="mh">0x15</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w">         </span><span class="c1">//     LOGICAL_MINIMUM (0)</span>
+<span class="w">    </span><span class="mh">0x25</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">         </span><span class="c1">//     LOGICAL_MAXIMUM (1)</span>
+<span class="w">    </span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">         </span><span class="c1">//     REPORT_SIZE (1)</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w">         </span><span class="c1">//     REPORT_COUNT (2)</span>
+<span class="w">    </span><span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w">         </span><span class="c1">//     INPUT (Data,Var,Abs)</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x06</span><span class="p">,</span><span class="w">         </span><span class="c1">//     REPORT_COUNT (6)</span>
+<span class="w">    </span><span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x03</span><span class="p">,</span><span class="w">         </span><span class="c1">//     INPUT (Cnst,Var,Abs)</span>
+<span class="w">    </span><span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">         </span><span class="c1">//     USAGE_PAGE (Generic Desktop)</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x30</span><span class="p">,</span><span class="w">         </span><span class="c1">//     USAGE (X)</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x31</span><span class="p">,</span><span class="w">         </span><span class="c1">//     USAGE (Y)</span>
+<span class="w">    </span><span class="mh">0x15</span><span class="p">,</span><span class="w"> </span><span class="mh">0x81</span><span class="p">,</span><span class="w">         </span><span class="c1">//     LOGICAL_MINIMUM (-127)</span>
+<span class="w">    </span><span class="mh">0x25</span><span class="p">,</span><span class="w"> </span><span class="mh">0x7f</span><span class="p">,</span><span class="w">         </span><span class="c1">//     LOGICAL_MAXIMUM (127)</span>
+<span class="w">    </span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x08</span><span class="p">,</span><span class="w">         </span><span class="c1">//     REPORT_SIZE (8)</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w">         </span><span class="c1">//     REPORT_COUNT (2)</span>
+<span class="w">    </span><span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x06</span><span class="p">,</span><span class="w">         </span><span class="c1">//     INPUT (Data,Var,Rel)</span>
+<span class="w">    </span><span class="mh">0xc0</span><span class="p">,</span><span class="w">              </span><span class="c1">//   END_COLLECTION</span>
+<span class="mh">0xc0</span><span class="w">              </span><span class="c1">// END_COLLECTION</span>
+</pre></div>
+</div>
+</li>
+<li><p>HID数据发送接口，根据当前连接模式来发送HID report。    app_standard_keyboard.c）。</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">hid_report_send</span><span class="p">(</span><span class="n">u8</span><span class="w"> </span><span class="n">report_id</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="o">*</span><span class="n">data</span><span class="p">,</span><span class="w"> </span><span class="n">u16</span><span class="w"> </span><span class="n">len</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">bt_hid_mode</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">HID_MODE_EDR</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="cp">#if TCFG_USER_EDR_ENABLE</span>
+<span class="w">        </span><span class="n">edr_hid_data_send</span><span class="p">(</span><span class="n">report_id</span><span class="p">,</span><span class="w"> </span><span class="n">data</span><span class="p">,</span><span class="w"> </span><span class="n">len</span><span class="p">);</span>
+<span class="cp">#endif</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="cp">#if TCFG_USER_BLE_ENABLE</span>
+<span class="w">        </span><span class="n">ble_hid_data_send</span><span class="p">(</span><span class="n">report_id</span><span class="p">,</span><span class="w"> </span><span class="n">data</span><span class="p">,</span><span class="w"> </span><span class="n">len</span><span class="p">);</span>
+<span class="cp">#endif</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</li>
+</ul>
+</li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

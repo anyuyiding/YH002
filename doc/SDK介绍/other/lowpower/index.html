@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>低功耗与唤醒 &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="快速唤醒" href="../quick_start/quick_start_aw31.html" />
+    <link rel="prev" title="DUT/FCC/" href="../dut/index.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/hid/index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/spple/index.html">3. TRANSFER DEMO说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../driver/peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">低功耗与唤醒</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#id2">1、低功耗相关参数配置</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id3">2、唤醒相关参数配置</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#powerdown-off">3、powerdown/off系统繁忙轮询机制</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#id4">4、低功耗相关函数</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#void-power-set-soft-poweroff-void">函数void power_set_soft_poweroff(void)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#void-board-set-soft-poweroff-void">函数void board_set_soft_poweroff(void)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#void-sys-power-down-u32-usec">函数void sys_power_down(u32 usec)</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#id5">5、唤醒相关函数</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#bool-is-wakeup-source-enum-wakeup-reason-index">函数bool is_wakeup_source(enum WAKEUP_REASON index)</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#id7">6、长短按复位相关函数</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#void-p33-mclr-sw-u8-en">函数void p33_mclr_sw(u8 en)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#gpio-longpress-pin0-reset-config-u32-pin-u32-level-u32-time-u32-release-u32-pull-enable">函数gpio_longpress_pin0_reset_config(u32 pin, u32 level, u32 time, u32 release, u32 pull_enable)</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">低功耗与唤醒</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="lowpower">
+<span id="id1"></span><h1>低功耗与唤醒<a class="headerlink" href="#lowpower" title="Permalink to this heading"></a></h1>
+<section id="id2">
+<h2>1、低功耗相关参数配置<a class="headerlink" href="#id2" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><dl>
+<dt>board_awxxx_cfg.h中可以配置进入低功耗的方式。</dt><dd><div class="line-block">
+<div class="line">1、区别在 <a class="reference internal" href="../../introduction/9.%E6%80%A7%E8%83%BD%E6%8C%87%E6%A0%87.html#id1"><span class="std std-ref">性能指标</span></a> 有提及。</div>
+</div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define TCFG_LOWPOWER_LOWPOWER_SEL  SLEEP_EN        </span><span class="c1">//powerdown配置</span>
+<span class="cp">#define TCFG_LOWPOWER_LOWPOWER_SEL  DEEP_SLEEP_EN   </span><span class="c1">//poweroff配置</span>
+</pre></div>
+</div>
+</dd>
+<dt>在board_awxxx_cfg.h文件中可配置VDDIO电压</dt><dd><div class="line-block">
+<div class="line">1、有正常运行vddio_m和低功耗的vddio_w。</div>
+</div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define TCFG_LOWPOWER_VDDIOM_LEVEL            VDDIOM_VOL_30V </span><span class="c1">//系统正常运行时的VDDIO电压；</span>
+<span class="cp">#define TCFG_LOWPOWER_VDDIOW_LEVEL            VDDIOW_VOL_28V </span><span class="c1">//系统低功耗时的VDDIO电压；</span>
+</pre></div>
+</div>
+</dd>
+<dt>如果需要配置系统为VDDIO供电：</dt><dd><div class="line-block">
+<div class="line">1、函数void board_power_init()中配置PCONTROL_POWER_SUPPLY模式为0</div>
+</div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">board_power_init</span><span class="p">()</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">GPIO_CONFIG_INIT</span><span class="p">();</span>
+
+<span class="w">    </span><span class="n">power_control</span><span class="p">(</span><span class="n">PCONTROL_POWER_SUPPLY</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span><span class="w"> </span><span class="c1">//设置为0，vddio供电</span>
+</pre></div>
+</div>
+</dd>
+<dt>Soft off调用power_set_soft_poweroff即可完成软关机</dt><dd><div class="line-block">
+<div class="line">1、全局搜索此接口如何使用，一般来说进入软关机前应该做好 <cite>数据备份</cite> 和 <cite>蓝牙断链</cite>。</div>
+</div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">power_set_soft_poweroff</span><span class="p">(</span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">priv</span><span class="p">);</span><span class="w"> </span><span class="c1">//软关机</span>
+</pre></div>
+</div>
+</dd>
+<dt>Power down/off sys_power_down低功耗接口</dt><dd><div class="line-block">
+<div class="line">1、TCFG_LOWPOWER_LOWPOWER_SEL选择了powerdown/poweroff就需要在主循环持续调用sys_power_down接口，保证一有空闲即进入低功耗。</div>
+<div class="line">2、usec：唤醒时间（微秒），该时间不可超过看门狗复位时间的一半；</div>
+</div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="n">sys_power_down</span><span class="p">(</span><span class="n">u32</span><span class="w"> </span><span class="n">usec</span><span class="p">)</span><span class="w">             </span><span class="c1">//进入低功耗接口</span>
+</pre></div>
+</div>
+</dd>
+<dt>Power down/off 某时刻不进入</dt><dd><div class="line-block">
+<div class="line">1、开发者想针对某时刻不想进入低功耗模式，可以在对应case中设置is_hidkey_active（以app_keyboard.c为例）为1即不允许进入低功耗，结束置0即可。</div>
+</div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//1-临界点,系统不允许进入低功耗，0-系统可以进入低功耗</span>
+<span class="k">static</span><span class="w"> </span><span class="k">volatile</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">is_hidkey_active</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+</pre></div>
+</div>
+</dd>
+</dl>
+</div></blockquote>
+</section>
+<hr class="docutils" />
+<section id="id3">
+<h2>2、唤醒相关参数配置<a class="headerlink" href="#id3" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><p>Soft off与Power down共用唤醒模块，AW33N最多可以设置12个IO唤醒源。可以在对应板级board_aw33xxx.c添加唤醒口增加唤醒源。</p>
+<p>参考iokey唤醒口可以知道，仅需要配置create_key_io_wakeup_config()即可，传参如下，</p>
+<p>gpio: 唤醒IO口。支持所有PA口和USB_io；</p>
+<p>gpio_mode：上/下拉模式；</p>
+<dl>
+<dt>filter：边沿唤醒选择消抖的脉冲时长;</dt><dd><div class="line-block">
+<div class="line">①　PORT_FLT_DISABLE；</div>
+<div class="line">②　PORT_FLT_16us；</div>
+<div class="line">③　PORT_FLT_128us；</div>
+<div class="line">④　PORT_FLT_1ms；</div>
+</div>
+</dd>
+<dt>edge：边沿触发方式；</dt><dd><div class="line-block">
+<div class="line">①　RISING_EDGE：上升沿；</div>
+<div class="line">②　FALLING_EDGE：下降沿唤醒；</div>
+<div class="line">③　BOTH_ENGE：双边沿唤醒；</div>
+</div>
+</dd>
+</dl>
+<p>callback：唤醒回调；</p>
+<p><em>注：使用边沿唤醒的应用，注意唤醒IO在唤醒时的电平不可位于1.3~1.7V，该范围的电压处于芯片高电平和低电平之间的中间态，可能出现无法唤醒的现象。</em></p>
+</div></blockquote>
+</section>
+<hr class="docutils" />
+<section id="powerdown-off">
+<h2>3、powerdown/off系统繁忙轮询机制<a class="headerlink" href="#powerdown-off" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><p>AW33N的powerdown/off在系统休眠前新增了系统模块空闲链表查询的机制，只要有一个模块标志不处于空闲，系统就不会进入休眠并且退出powerdown/off函数，当所有模块都处于空闲时系统才能进入休眠。</p>
+<p><em>注：该机制轮询的位置已关闭总中断，对于定时响应的任务或者对时间要求比较苛刻的中断应用可能会造成影响。</em></p>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm"> *  \brief      注册控制是否进入sleep</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \param      [in]</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \return</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \note</span>
+<span class="cm"> */</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="c1">//-----------------------</span>
+<span class="c1">//system check go sleep is ok</span>
+<span class="k">static</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="nf">hidkey_app_idle_query</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="o">!</span><span class="n">is_hidkey_active</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="n">REGISTER_LP_TARGET</span><span class="p">(</span><span class="n">app_hidkey_lp_target</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="p">.</span><span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;app_hidkey_deal&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">is_idle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">hidkey_app_idle_query</span><span class="p">,</span>
+<span class="p">};</span>
+</pre></div>
+</div>
+</div></blockquote>
+<p>参考上述案例，用户可以自行编写一个函数(如图中的hidkey_app_idle_query函数)，然后注册到结构体中，需要自定义结构体名(括号中的app_hidkey_lp_target为用户自定义的结构体名)。当用户调用sys_power_down函数时，powerdown/off内部会查询用户所有已注册函数的返回值。当返回值为0时，会自动退出powerdown/off；当返回值为1时，就会进入休眠。</p>
+</div></blockquote>
+</section>
+<hr class="docutils" />
+<section id="id4">
+<h2>4、低功耗相关函数<a class="headerlink" href="#id4" title="Permalink to this heading"></a></h2>
+<section id="void-power-set-soft-poweroff-void">
+<h3>函数void power_set_soft_poweroff(void)<a class="headerlink" href="#void-power-set-soft-poweroff-void" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>此函数实现使系统进入软关机。</p>
+</div>
+</div></blockquote>
+</section>
+<section id="void-board-set-soft-poweroff-void">
+<h3>函数void board_set_soft_poweroff(void)<a class="headerlink" href="#void-board-set-soft-poweroff-void" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>此函数实现在进入软关机之前将IO口设置成高阻，并将唤醒引脚设为对应的待唤醒状态，若需要保留某些I/O口原来状态，可在gpio_config_soft_poweroff调用函数PORT_PROTECT(u32 gpio)。</p>
+</div>
+<img alt="&quot;唤醒IO保护“" class="align-center" src="../../_images/aw31_io_protect.png" />
+<p class="centered">
+<strong>唤醒IO保护</strong></p></div></blockquote>
+</section>
+<section id="void-sys-power-down-u32-usec">
+<h3>函数void sys_power_down(u32 usec)<a class="headerlink" href="#void-sys-power-down-u32-usec" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>此函数实现进入系统power down，并通过延时或者触发唤醒。其中参数：</p>
+<p>1.usec：唤醒时间（微秒），该时间不可超过看门狗复位时间的一半；</p>
+</div>
+</div></blockquote>
+</section>
+</section>
+<section id="id5">
+<span id="id6"></span><h2>5、唤醒相关函数<a class="headerlink" href="#id5" title="Permalink to this heading"></a></h2>
+<section id="bool-is-wakeup-source-enum-wakeup-reason-index">
+<h3>函数bool is_wakeup_source(enum WAKEUP_REASON index)<a class="headerlink" href="#bool-is-wakeup-source-enum-wakeup-reason-index" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>此函数实现查询传入的唤醒源参数，是否与系统soft off的唤醒源一致。该接口需要在系统初始化power_early_flowing()之后调用，否则获取的唤醒源不准确，其中参数：</p>
+<dl>
+<dt>1.index：唤醒端口；</dt><dd><div class="line-block">
+<div class="line">①　PWR_WK_REASON_FALLING_EDGE：io下降沿唤醒源0~11;</div>
+<div class="line">②　具体可传入的唤醒源请查看power_wakeup.h中的WAKEUP_REASON枚举；</div>
+</div>
+</dd>
+<dt>2.返回值：</dt><dd><div class="line-block">
+<div class="line">1  传入的唤醒源为本次系统的唤醒源；</div>
+<div class="line">0  传入的唤醒源非本次系统的唤醒源；</div>
+</div>
+</dd>
+</dl>
+</div>
+</div></blockquote>
+</section>
+</section>
+<section id="id7">
+<h2>6、长短按复位相关函数<a class="headerlink" href="#id7" title="Permalink to this heading"></a></h2>
+<section id="void-p33-mclr-sw-u8-en">
+<h3>函数void p33_mclr_sw(u8 en)<a class="headerlink" href="#void-p33-mclr-sw-u8-en" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><p>此函数实现开关PA0短按复位功能。其中参数：</p>
+<blockquote>
+<div><dl>
+<dt>1.en：</dt><dd><div class="line-block">
+<div class="line">1 开启短按复位使能</div>
+<div class="line">0 关闭短按复位使能</div>
+</div>
+</dd>
+</dl>
+</div></blockquote>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>此函数在使用前需要将短按复位口设置成上拉数字输入</p>
+</div>
+</div></blockquote>
+</section>
+<section id="gpio-longpress-pin0-reset-config-u32-pin-u32-level-u32-time-u32-release-u32-pull-enable">
+<h3>函数gpio_longpress_pin0_reset_config(u32 pin, u32 level, u32 time, u32 release, u32 pull_enable)<a class="headerlink" href="#gpio-longpress-pin0-reset-config-u32-pin-u32-level-u32-time-u32-release-u32-pull-enable" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>此函数实现配置长按复位功能。其中参数</p>
+<p>1.pin：长按复位IO, 默认使用PA3，支持任意PA口、PB口和USB_io</p>
+<p>2.level：io口输入上下拉配置。1为上拉, 0为下拉</p>
+<p>3.time：长按复位时间。支持1s、2s、4s、8s、16s。时间设为0时会关闭长按复位功能。</p>
+<p>4.release： 0 等到io电平反转再释放系统运行 1 立即释放系统运行</p>
+<p>5.pull_enable：上下拉使能</p>
+</div>
+</div></blockquote>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="../dut/index.html" class="btn btn-neutral float-left" title="DUT/FCC/" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="../quick_start/quick_start_aw31.html" class="btn btn-neutral float-right" title="快速唤醒" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

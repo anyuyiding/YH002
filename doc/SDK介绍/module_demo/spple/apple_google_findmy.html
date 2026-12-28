@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3.4.10. APP - Apple fmy &amp; Google fhn &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="1. 外设驱动" href="../../driver/peripheral/index.html" />
+    <link rel="prev" title="3.4.9. APP - Google Fhn" href="google_fhn.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../hid/index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">3. TRANSFER DEMO说明</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="index.html#id1">3.1. 工程介绍</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#id2">3.2. 配置使用</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#transfer">3.3. TRANSFER应用运行流程介绍</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html#case">3.4. 选择case应用</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="spp_le.html">3.4.1. APP - TRANSFER</a></li>
+<li class="toctree-l3"><a class="reference internal" href="multi.html">3.4.2. APP - Bluetooth Multi connections</a></li>
+<li class="toctree-l3"><a class="reference internal" href="noconn_24g.html">3.4.3. APP - Nonconn_trans</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dual_mode_dongle.html">3.4.4. APP - Bluetooth Dual-Mode Dongle</a></li>
+<li class="toctree-l3"><a class="reference internal" href="at_moudle.html">3.4.5. APP - Bluetooth AT Moudle (char)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="custom_db_update.html">3.4.6. APP - Custom double update</a></li>
+<li class="toctree-l3"><a class="reference internal" href="findmy.html">3.4.7. APP - Findmy</a></li>
+<li class="toctree-l3"><a class="reference internal" href="fast_boot_soff.html">3.4.8. APP - Fast Boot Soff</a></li>
+<li class="toctree-l3"><a class="reference internal" href="google_fhn.html">3.4.9. APP - Google Fhn</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">3.4.10. APP - Apple fmy &amp; Google fhn</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#id1">3.4.10.1. 概述</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id2">3.4.10.2. 工程配置</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id3">3.4.10.3. 主要功能说明</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id4">3.4.10.4. 主要代码讲解</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#case-aw33n-findmy-demo">3.4.10.5. case默认应用资源（默认使用AW33N Findmy DEMO开发板）</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../driver/peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="index.html"><span class="section-number">3. </span>TRANSFER DEMO说明</a></li>
+      <li class="breadcrumb-item active"><span class="section-number">3.4.10. </span>APP - Apple fmy &amp; Google fhn</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="app-apple-fmy-google-fhn">
+<h1><span class="section-number">3.4.10. </span>APP - Apple fmy &amp; Google fhn<a class="headerlink" href="#app-apple-fmy-google-fhn" title="Permalink to this heading"></a></h1>
+<section id="id1">
+<h2><span class="section-number">3.4.10.1. </span>概述<a class="headerlink" href="#id1" title="Permalink to this heading"></a></h2>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>同时支持Apple fmy和Google fhn功能。</p>
+</div>
+</section>
+<section id="id2">
+<h2><span class="section-number">3.4.10.2. </span>工程配置<a class="headerlink" href="#id2" title="Permalink to this heading"></a></h2>
+<p>配置app选择：<code class="docutils literal notranslate"><span class="pre">apps/demo/transfer/include/app_config.h</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//apps example 选择,只能选1个,要配置对应的board_config.h,配置应用切换时对应选择的应用都要置1</span>
+<span class="cp">#define CONFIG_APP_FMY_FHN_DUAL           1 </span><span class="c1">//Apple fmy和Google fhn双系统应用, 使用需要配置板级CONFIG_BOARD_AW33N_FMY_FHN</span>
+</pre></div>
+</div>
+<p>板级选择,接着在文件(apps/demo/transfer/board/bd57/board_config.h)下进行对应的板级选择如下:</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define CONFIG_BOARD_AW33N_FMY_FHN</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;board_aw33n_fmy_fhn_cfg.h&quot;</span>
+</pre></div>
+</div>
+</section>
+<section id="id3">
+<h2><span class="section-number">3.4.10.3. </span>主要功能说明<a class="headerlink" href="#id3" title="Permalink to this heading"></a></h2>
+<ol class="arabic simple">
+<li><p>本demo同时支持Apple fmy和Google fhn功能，整合了两者的功能逻辑。</p></li>
+<li><p>烧录完上电后，demo会进入软关机状态，用户需要长按ADkey K1开机，开机后默认打开广播（同时发出双路广播），</p></li>
+<li><p>用户可打开谷歌手机或者苹果手机，用户只能选择一种配网模式，不能同时进行。</p></li>
+<li><p>具体配网逻辑和功能使用，可分别查看 <code class="docutils literal notranslate"><span class="pre">Google</span> <span class="pre">Fhn</span></code> 或者 <code class="docutils literal notranslate"><span class="pre">Findmy</span></code> 章节</p></li>
+</ol>
+</section>
+<section id="id4">
+<h2><span class="section-number">3.4.10.4. </span>主要代码讲解<a class="headerlink" href="#id4" title="Permalink to this heading"></a></h2>
+<p><code class="docutils literal notranslate"><span class="pre">apps\demo\transfer\examples\fmy_fhn_dual\ble_fmy_fhn_dual.c</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm"> *  \brief      模块初始化</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \param      [in]</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \return</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \note</span>
+<span class="cm"> */</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">fmy_fhn_dual_bt_ble_init</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;%s&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">__FUNCTION__</span><span class="p">);</span>
+<span class="w">    </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;ble_file: %s&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">__FILE__</span><span class="p">);</span>
+
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">protocol_init_state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">APP_NO_PAIRED_STATE</span><span class="p">;</span>
+<span class="w">    </span><span class="n">syscfg_read</span><span class="p">(</span><span class="n">CFG_LAST_SW_APP_ID</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="o">&amp;</span><span class="n">protocol_init_state</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">protocol_init_state</span><span class="p">));</span>
+
+<span class="w">    </span><span class="n">apple_fmy_common_init</span><span class="p">();</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">((</span><span class="n">protocol_init_state</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">APPLE_FMY_PAIRED_DONE</span><span class="p">)</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="p">(</span><span class="n">protocol_init_state</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">APP_NO_PAIRED_STATE</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">apple_fmy_protocol_init</span><span class="p">();</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">((</span><span class="n">protocol_init_state</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">GOOGLE_FHN_PAIRED_DONE</span><span class="p">)</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="p">(</span><span class="n">protocol_init_state</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">APP_NO_PAIRED_STATE</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">google_fhn_protocol_init</span><span class="p">();</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+
+<span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm"> *  \brief      按键处理模块</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \param      [in]</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \return</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \note</span>
+<span class="cm"> */</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">fmy_fhn_dual_key_deal_test</span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">key_type</span><span class="p">,</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">key_value</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt; google_fhn key test %d %d&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">key_type</span><span class="p">,</span><span class="w"> </span><span class="n">key_value</span><span class="p">);</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">key_value</span><span class="w"> </span><span class="o">==</span><span class="w">  </span><span class="n">TCFG_ADKEY_VALUE0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">switch</span><span class="w"> </span><span class="p">(</span><span class="n">key_type</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">KEY_EVENT_CLICK</span><span class="p">:</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">KEY_EVENT_DOUBLE_CLICK</span><span class="p">:</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">KEY_EVENT_TRIPLE_CLICK</span><span class="p">:</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">KEY_EVENT_FOURTH_CLICK</span><span class="p">:</span>
+<span class="w">            </span><span class="c1">//双findmy系统记录配网状态</span>
+<span class="w">            </span><span class="n">u8</span><span class="w"> </span><span class="n">protocol_init_state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">APP_NO_PAIRED_STATE</span><span class="p">;</span>
+<span class="w">            </span><span class="n">syscfg_write</span><span class="p">(</span><span class="n">CFG_LAST_SW_APP_ID</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="o">&amp;</span><span class="n">protocol_init_state</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">protocol_init_state</span><span class="p">));</span>
+<span class="w">            </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;&gt;&gt;&gt;test to reset accessory&quot;</span><span class="p">);</span>
+<span class="w">            </span><span class="c1">//恢复苹果fmy出厂设置</span>
+<span class="w">            </span><span class="n">fmy_info_save_before_factory_reset</span><span class="p">();</span>
+<span class="w">            </span><span class="n">fmna_plaform_reset_config</span><span class="p">();</span>
+<span class="w">            </span><span class="c1">//恢复谷歌fhn出厂设置</span>
+<span class="w">            </span><span class="n">fhn_sound_set_effect</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">100</span><span class="p">);</span>
+<span class="w">            </span><span class="n">sys_timeout_add</span><span class="p">(</span><span class="nb">NULL</span><span class="p">,</span><span class="w"> </span><span class="n">fhn_factory_reset_test</span><span class="p">,</span><span class="w"> </span><span class="mi">100</span><span class="p">);</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">KEY_EVENT_LONG</span><span class="p">:</span>
+<span class="w">            </span><span class="n">printf</span><span class="p">(</span><span class="s">&quot;####################### gfps power off&quot;</span><span class="p">);</span>
+<span class="w">            </span><span class="n">app_power_event_to_user</span><span class="p">(</span><span class="n">POWER_EVENT_POWER_SOFTOFF</span><span class="p">);</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+
+</pre></div>
+</div>
+</section>
+<section id="case-aw33n-findmy-demo">
+<h2><span class="section-number">3.4.10.5. </span>case默认应用资源（默认使用AW33N Findmy DEMO开发板）<a class="headerlink" href="#case-aw33n-findmy-demo" title="Permalink to this heading"></a></h2>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>demo默认占用外设资源如下，具体可以查看board_aw33n_fmy_fhn_cfg.h</p>
+</div>
+<p>I/O口占用情况</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>PA口 I/O</p></th>
+<th class="head"><p>默认占用情况</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>PA3</p></td>
+<td><p>默认打印UART0引脚</p></td>
+</tr>
+<tr class="row-odd"><td><p>PA1</p></td>
+<td><p>iokey检测引脚</p></td>
+</tr>
+</tbody>
+</table>
+<p>硬件定时器占用情况</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>定时器</p></th>
+<th class="head"><p>默认占用情况</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>TIMER0</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+<tr class="row-odd"><td><p>TIMER1</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+<tr class="row-even"><td><p>TIMER2</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+<tr class="row-odd"><td><p>TIMER3</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+</tbody>
+</table>
+<p>串口占用情况</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>串口</p></th>
+<th class="head"><p>默认占用情况</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>UART0</p></td>
+<td><p>SDK打印</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART1</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+<tr class="row-even"><td><p>UART2</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="google_fhn.html" class="btn btn-neutral float-left" title="3.4.9. APP - Google Fhn" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="../../driver/peripheral/index.html" class="btn btn-neutral float-right" title="1. 外设驱动" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

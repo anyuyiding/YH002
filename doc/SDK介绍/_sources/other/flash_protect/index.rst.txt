@@ -1,0 +1,7 @@
+
+FLASH硬件写保护功能
+=========================================
+
+- 部分芯片支持新的内封flash写保护策略，此部分请参考AW33： `FLASH硬件写保护功能 <https://doc.zh-jieli.com/Tools/zh-cn/dev_tools/toolchains/otp_cfg.html#>`_  。
+
+- 最新的flash_param.bin可通过上述链接获取。

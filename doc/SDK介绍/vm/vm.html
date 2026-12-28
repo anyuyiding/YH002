@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VM 掉电存储详细说明 &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+        <script src="../_static/jquery.js"></script>
+        <script src="../_static/underscore.js"></script>
+        <script src="../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../_static/doctools.js"></script>
+        <script src="../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../module_demo/index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../module_demo/hid/index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../module_demo/spple/index.html">3. TRANSFER DEMO说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../driver/peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">VM 掉电存储详细说明</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="vm">
+<span id="id1"></span><h1>VM 掉电存储详细说明<a class="headerlink" href="#vm" title="Permalink to this heading"></a></h1>
+<p>AW33N SDK提供了VM 掉电存储模块。</p>
+<dl class="simple">
+<dt>下面分为7个部分来介绍VM功能：</dt><dd><ol class="arabic simple">
+<li><p>“<a class="reference internal" href="#id2"><span class="std std-ref">VM 掉电存储作用和数据存储</span></a>”</p></li>
+<li><p>“<a class="reference internal" href="#id4"><span class="std std-ref">VM 掉电存储使用说明</span></a>”</p></li>
+<li><p>“<a class="reference internal" href="#id6"><span class="std std-ref">VM 掉电存储版本简单说明</span></a>”</p></li>
+<li><p>“<a class="reference internal" href="#id8"><span class="std std-ref">新旧VM文件组成及版本选择</span></a>”</p></li>
+<li><p>“<a class="reference internal" href="#id10"><span class="std std-ref">VM相关参数介绍</span></a>”</p></li>
+<li><p>“<a class="reference internal" href="#id22"><span class="std std-ref">VM掉电记忆存储接口</span></a>”</p></li>
+<li><p>“<a class="reference internal" href="#id24"><span class="std std-ref">VM常见问题介绍</span></a>”</p></li>
+</ol>
+</dd>
+</dl>
+<section id="id2">
+<span id="id3"></span><h2>VM 掉电存储作用和数据存储<a class="headerlink" href="#id2" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><p>SDK提供了 vm掉电记忆存储功能 ，该功能用于在 内置flash里保存断电之后还需要保存的信息。</p>
+<p>使用VM存储的数据会记忆在FLASH的”EEPROM”区域，该区域大小可由下载目录的”isd_config.ini”文件配置，使用VM功能时EEPROM空间不得低于8K字节，且需为8K字节的倍数（即8K，16K，24K 以此类推）。</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">EEPROM_ADR</span><span class="o">=</span><span class="n">AUTO</span><span class="p">;</span>
+<span class="n">EEPROM_LEN</span><span class="o">=</span><span class="mi">24</span><span class="n">K</span><span class="p">;</span>
+<span class="n">EEPROM_OPT</span><span class="o">=</span><span class="mi">1</span><span class="p">;</span>
+</pre></div>
+</div>
+</div></blockquote>
+<hr class="docutils" />
+</section>
+<section id="id4">
+<span id="id5"></span><h2>VM 掉电存储使用说明<a class="headerlink" href="#id4" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><dl class="simple">
+<dt><strong>VM记忆存储使用的步骤分为三步：</strong></dt><dd><ul class="simple">
+<li><p>第一步：系统初始化时，调用函数vm_init_api()初始化VM功能。</p></li>
+<li><p>第二步：使用sysmem_write_api()接口把需要保存的数据写入FLASH。</p></li>
+<li><p>第三步：使用sysmem_read_api()接口读取写入的数据。</p></li>
+</ul>
+</dd>
+</dl>
+<p>可参考”<a class="reference internal" href="#vmdemo"><span class="std std-ref">VM简单使用demo：</span></a>”</p>
+</div></blockquote>
+<hr class="docutils" />
+</section>
+<section id="id6">
+<span id="id7"></span><h2>VM 掉电存储版本简单说明<a class="headerlink" href="#id6" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><p>目前SDK中VM有新旧两个版本可以选择, <code class="docutils literal notranslate"><span class="pre">默认选择新版本</span></code>：</p>
+</div></blockquote>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>旧版VM：</p>
+<ol class="arabic simple">
+<li><p>可存储id号数量：128个；</p></li>
+<li><p>单次写入最大数据长度：128个byte；</p></li>
+<li><p>没有cache管理；</p></li>
+<li><p>没有预擦除功能；</p></li>
+</ol>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>新版VM</p>
+<ol class="arabic simple">
+<li><p>可存储id号数量：512个；</p></li>
+<li><p>单次写入最大数据长度：4096个byte；（若EEPROM分配给VM区域只有8K，则单次写入最大数据长度为：4092个byte）；</p></li>
+<li><p>增加cache管理，提升读取速度；</p></li>
+<li><p>增加预擦除功能。</p></li>
+</ol>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>新旧版本VM功能对比：</p>
+<ol class="arabic simple">
+<li><p>新版VM id号数量增多；</p></li>
+<li><p>新版VM 单次写入最大数据长度增多；</p></li>
+<li><p>新版VM 增加cache管理，提升VM读取速度；</p></li>
+<li><p>新版VM 增加预擦除功能，可以在系统空闲时进行预擦除操作，可尽可能避免VM整理时关闭flash时间过长导致的卡音问题；</p></li>
+<li><p>新版ID号 与 旧版index句柄 含义相同；</p></li>
+</ol>
+</div>
+<hr class="docutils" />
+</section>
+<section id="id8">
+<span id="id9"></span><h2>新旧VM文件组成及版本选择<a class="headerlink" href="#id8" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><p>vm模块由vm_api.c和vm_api.h文件构成API层，包含vm_api.c和nvm_api.c文件；</p>
+</div></blockquote>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>用户可在 <strong>board_awxxx_cfg.h</strong> 文件里选择使用新 / 旧版VM.</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define USE_NEW_VM                                              1</span>
+<span class="cp">#define USE_OLD_VM                                              2</span>
+<span class="cp">#define SYS_MEMORY_SELECT                               USE_NEW_VM</span>
+</pre></div>
+</div>
+</div>
+</section>
+<section id="id10">
+<span id="id11"></span><h2>VM相关参数介绍<a class="headerlink" href="#id10" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><p>对于用户，我们需要关心的参数分别为：</p>
+<ol class="arabic simple">
+<li><p>“<a class="reference internal" href="#id-vm-api-h"><span class="std std-ref">ID号（vm_api.h）</span></a>”</p></li>
+<li><p>“<a class="reference internal" href="#id13"><span class="std std-ref">读/写入数据长度</span></a>”</p></li>
+<li><p>“<a class="reference internal" href="#id15"><span class="std std-ref">vm存储区域大小</span></a>”</p></li>
+</ol>
+</div></blockquote>
+<p>对于新版VM</p>
+<blockquote>
+<div><ol class="arabic simple" start="4">
+<li><p>“<a class="reference internal" href="#id17"><span class="std std-ref">新版VM格式整理时缓存空间设置new_vm_buff（new_vm.h）</span></a>”</p></li>
+<li><p>“<a class="reference internal" href="#id18"><span class="std std-ref">新版vm格式整理后是否立即擦除旧半区区域功能</span></a>”</p></li>
+<li><p>“<a class="reference internal" href="#id20"><span class="std std-ref">新版vm是否支持多段读功能</span></a>”</p></li>
+</ol>
+<p>下面逐一介绍：</p>
+</div></blockquote>
+<section id="id-vm-api-h">
+<span id="id12"></span><h3>ID号（vm_api.h）<a class="headerlink" href="#id-vm-api-h" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><img alt="&quot;sysmem_write_api 参数 id“" class="align-center" src="../_images/1-2-nvm_id.png" />
+<p class="centered">
+<strong>sysmem_write_api 参数</strong></p></div></blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>旧版VM  ID号最多128个，新版VM  ID号最多512个；（旧版VM  index号在新版vm仍可通用）</p>
+<p>新版VM  ID号最多支持512个，且不再需要自定义对应ID的数据长度。</p>
+<p>用户可在sys_memory.h的VM_INDEX里添加自己的id号。</p>
+<p><strong>注意：</strong>
+1~32号ID为系统使用，用户不可修改
+33~99号ID为 <code class="docutils literal notranslate"><span class="pre">开发者使用</span></code> ，用户可修改，在user_cfg_id.h可添加
+100~号ID为 <code class="docutils literal notranslate"><span class="pre">sdk保留配置项</span></code> ，用户不可修改</p>
+</div>
+<hr class="docutils" />
+</section>
+<section id="id13">
+<span id="id14"></span><h3>读/写入数据长度<a class="headerlink" href="#id13" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><img alt="&quot;sysmem_write_api 参数 length&quot;" class="align-center" src="../_images/1-4-nvm_len.png" />
+<p class="centered">
+<strong>sysmem_write_api 参数length</strong></p></div></blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>旧版VM读/写长度最多支持128个byte；</p>
+<p>新版VM读/写长度最多支持4096个byte；</p>
+</div>
+<hr class="docutils" />
+</section>
+<section id="id15">
+<span id="id16"></span><h3>vm存储区域大小<a class="headerlink" href="#id15" title="Permalink to this heading"></a></h3>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>VM记忆的数据 是 EEPROM区划分出一定空间大小给VM使用，该区域大小可由下载目录里的isd_config.ini文件配置。
+(该配置参数详细说明可参考” <a class="reference external" href="https://doc.zh-jieli.com/AW30/zh-cn/master/download_and_tools_introduction/download_and_tools_introduction.html#isd-config-ini">isd_config.ini文件介绍</a> “)</p>
+<dl>
+<dt><strong>注意：</strong></dt><dd><p>VM存储区域大小分配的EEPROM空间不得低于8K字节，且需为8K字节的倍速，即8K，16K，24K等等。</p>
+<p><strong>补充说明：因为要做擦除备份，实际可用存储数据的空间大小只能是配置的一半，例如配置了8K，则可用存储空间即是4K。</strong></p>
+</dd>
+</dl>
+<img alt="&quot;VM区域大小设置&quot;" class="align-center" src="../_images/vm_area_config.png" />
+<p class="centered">
+<strong>VM区域大小设置”</strong></p></div>
+<hr class="docutils" />
+</section>
+<section id="vmnew-vm-buff-new-vm-h">
+<span id="id17"></span><h3>新版VM格式整理时缓存空间设置new_vm_buff（new_vm.h）<a class="headerlink" href="#vmnew-vm-buff-new-vm-h" title="Permalink to this heading"></a></h3>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>new_vm_buff，该buff用于vm格式整理时数据的缓存。</p>
+<p>该buff由 <strong>用户自定义最大id数量(BIT_MAP_SIZE)</strong> + <strong>单个id在整理时数据缓存的最大长度(BIT_MAX_LEN)</strong> 两部分组成。</p>
+<p><strong>BIT_MAP_SIZE</strong> ：即BIT_MAP：vm最多可以存储的id数量，固定为512个。</p>
+<p><strong>BIT_MAX_LEN</strong> ：即VM格式整理时数据缓存的大小，该值越大，则整理速度越快，该值越小，则整理速度越慢。（注意：该buf与读/写数据最大长度为两个概念）</p>
+<img alt="&quot;VM掉电存储记忆项的定义（nvm_api.c和new_vm.h）“" class="align-center" src="../_images/1-1-nvm_api.png" />
+<p class="centered">
+<strong>VM掉电存储记忆项的定义（nvm_api.c和new_vm.h）</strong></p></div>
+</section>
+<section id="id18">
+<span id="id19"></span><h3>新版vm格式整理后是否立即擦除旧半区区域功能<a class="headerlink" href="#id18" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><img alt="&quot;config_vm_erasure_after_format_en“" class="align-center" src="../_images/vm_special_cfg.png" />
+<p class="centered">
+<strong>config_vm_erasure_after_format_en</strong></p><div class="line-block">
+<div class="line">config_vm_erasure_after_format_en 用于控制新版vm格式整理后是否立即擦除旧半区区域；</div>
+<div class="line">0 ： 不立即擦除（默认值）</div>
+<div class="line">1 ： 立即擦除</div>
+</div>
+<p>而默认关闭该功能时，系统在vm操作时，进行VM格式整理却不会进行擦除动作，而是等到系统空闲时进行擦除动作。</p>
+</div></blockquote>
+</section>
+<section id="id20">
+<span id="id21"></span><h3>新版vm是否支持多段读功能<a class="headerlink" href="#id20" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><img alt="&quot;config_vm_multiple_read_en“" class="align-center" src="../_images/vm_special_cfg.png" />
+<p class="centered">
+<strong>config_vm_multiple_read_en</strong></p><div class="line-block">
+<div class="line">config_vm_multiple_read_en 用于控制新版vm是否支持多段读功能；</div>
+<div class="line">0 ： 不支持多段读（默认值）</div>
+<div class="line">1 ： 支持多段读</div>
+</div>
+</div></blockquote>
+</section>
+</section>
+<section id="id22">
+<span id="id23"></span><h2>VM掉电记忆存储接口<a class="headerlink" href="#id22" title="Permalink to this heading"></a></h2>
+<p>函数接口在sys_memory.c</p>
+<section id="u32-syscfg-vm-init-u32-mem-addr-u32-mem-size">
+<h3>函数u32 syscfg_vm_init(u32 mem_addr, u32 mem_size)<a class="headerlink" href="#u32-syscfg-vm-init-u32-mem-addr-u32-mem-size" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><p>此函数用来初始化vm虚拟存储系统，其中参数：</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>1. eeprom_saddr：vm区域的起始地址。
+2. eeprom_size：vm区域的空间长度。
+3. 返回值：
+        成功：0；
+        失败：错误号，可参考errno-base.h；
+</pre></div>
+</div>
+</div></blockquote>
+</section>
+<section id="u32-sysmem-write-api-u32-id-u8-data-buf-u32-len">
+<h3>函数u32 sysmem_write_api(u32 id,u8 *data_buf, u32 len)<a class="headerlink" href="#u32-sysmem-write-api-u32-id-u8-data-buf-u32-len" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><p>此函数用来把对应hdl的数据存储到vm虚拟存储系统，其中参数：</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>1. hdl：访问vm的id。
+2. buf：vm读数据buffer。
+3. len：数据长度。
+4. 返回值：
+        成功：成功写入VM数据长度；
+        失败：错误号，可参考errno-base.h；
+</pre></div>
+</div>
+</div></blockquote>
+</section>
+<section id="u32-sysmem-read-api-u32-id-u8-data-buf-u32-len">
+<h3>函数u32 sysmem_read_api(u32 id ,u8 *data_buf, u32 len)<a class="headerlink" href="#u32-sysmem-read-api-u32-id-u8-data-buf-u32-len" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><p>此函数用来把对应hdl的数据从vm虚拟存储系统读出来，其中参数：</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>1. id：访问vm的id。
+2. buf：vm读数据buffer。
+3. len：数据长度。
+4. 返回值：
+        成功：成功获取到的数据长度；
+        失败：错误号，可参考errno-base.h；
+</pre></div>
+</div>
+</div></blockquote>
+</section>
+<section id="u32-sysmem-pre-erase-api-void">
+<h3>函数 u32 sysmem_pre_erase_api(void)<a class="headerlink" href="#u32-sysmem-pre-erase-api-void" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><div class="line-block">
+<div class="line">此函数用于预擦除设备，在系统空闲时主动调用提前擦除flash，可尽量避免VM做整理时关flash时间过长导致卡音问题；</div>
+<div class="line">该函数只有在新版VM处生效，旧版VM没有该功能。</div>
+<div class="line">示例：音乐模式下，500MS消息来时若系统处于空闲状态，则会进行预擦除动作：</div>
+</div>
+<img alt="&quot;图2.1 系统空闲预擦除动作“" class="align-center" src="../_images/2-1-pre_erase.png" />
+<p class="centered">
+<strong>图2.1 系统空闲预擦除动作</strong></p></div></blockquote>
+</section>
+<section id="void-nvm-pre-erasure-next-new-vm-obj-p-nvm-u16-using-next-u16-idle-next">
+<h3>函数void nvm_pre_erasure_next(NEW_VM_OBJ *p_nvm, u16 using_next, u16 idle_next)<a class="headerlink" href="#void-nvm-pre-erasure-next-new-vm-obj-p-nvm-u16-using-next-u16-idle-next" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><p>此函数为NEW VM中独有接口，由2.4 函数 u32 vm_pre_erase() 调用，用于系统空闲时选择擦除当前VM已存储的数据往后的flash扇区，以及空闲VM需要往后擦除的flash扇区数，用户可自行修改需要擦除的flash扇区数，其中参数：</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>1、p_nvm：NEW VM句柄指针；
+2、using_next：当前VM存储块需要往后擦除的flash扇区数；
+3、idle_next：空闲VM存储块需要往后擦除的flash扇区数；
+4、返回值：无
+</pre></div>
+</div>
+</div></blockquote>
+</section>
+</section>
+<section id="id24">
+<span id="id25"></span><h2>VM常见问题介绍<a class="headerlink" href="#id24" title="Permalink to this heading"></a></h2>
+<section id="vmdemo">
+<span id="id26"></span><h3>VM简单使用demo：<a class="headerlink" href="#vmdemo" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><p>用户可在app/bsp/start/flash_init.c里的vm_init_api()函数找到demo示例。</p>
+<img alt="&quot;vm_demo“" class="align-center" src="../_images/vm_demo.png" />
+<p class="centered">
+<strong>vm_demo</strong></p></div></blockquote>
+</section>
+<section id="id27">
+<h3>调整VM区域大小设置：<a class="headerlink" href="#id27" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><p>节省VM占用系统空间可以从两个地方入手：</p>
+<ol class="arabic">
+<li><dl class="simple">
+<dt>减少VM区域大小。</dt><dd><p>具体参考上面”<a class="reference internal" href="#id15"><span class="std std-ref">vm存储区域大小</span></a>”章节的 vm存储区域大小 部分</p>
+</dd>
+</dl>
+</li>
+<li><dl>
+<dt>新版VM可以减少VM格式整理时的缓存new_vm_buff</dt><dd><p>可以适当减少BIT_MAX_LEN的长度。</p>
+<p>具体参考上面”<a class="reference internal" href="#id17"><span class="std std-ref">新版VM格式整理时缓存空间设置new_vm_buff（new_vm.h）</span></a>”章节的 新版VM格式整理时缓存空间设置 部分。</p>
+</dd>
+</dl>
+</li>
+</ol>
+</div></blockquote>
+</section>
+<hr class="docutils" />
+<section id="vmbug">
+<h3>新版VM在关机或者掉电后可能存在数据丢失BUG：<a class="headerlink" href="#vmbug" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><p>该问题主要原因为系统在关机前格式整理后没有做预擦除动作。</p>
+<p>具体原因及解决办法说明可以参考以下链接：</p>
+<p><a class="reference external" href="https://gitee.com/Jieli-Tech/fw-AD15N/issues/I7SD1A">FAQ：AD14/15/17/AC104 new_vm功能在关机或者掉电后可能存在数据丢失BUG</a></p>
+</div></blockquote>
+</section>
+<section id="id28">
+<h3>VM格式整理原理：<a class="headerlink" href="#id28" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><p><strong>VM格式整理原理：</strong></p>
+<div class="line-block">
+<div class="line">VM功能将EEPROM区域划分为A、B两块，A块记录VM数据，B块处于空闲状态，</div>
+<div class="line">当A块数据接近饱和时，会擦除B块并将A块的数据整合到B块，后续B块记录VM数据，A块处于空闲状态，以此往复。</div>
+</div>
+</div></blockquote>
+</section>
+<section id="id29">
+<h3>VM卡音问题原因和解决办法：<a class="headerlink" href="#id29" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><p><strong>问题原因：</strong></p>
+<blockquote>
+<div><p>VM格式整理时 数据整合过程需要关中断并擦除空闲块的flash扇区，时间较长可能会导致解码卡音/蓝牙无法收发等问题；</p>
+</div></blockquote>
+<p><strong>解决办法：</strong></p>
+<blockquote>
+<div><div class="line-block">
+<div class="line">NEW VM可以在系统空闲状态时调用sysmem_pre_erase_api()函数；</div>
+<div class="line">该函数作用是提前擦除当前已存储数据往后的flash扇区，以及空闲块的flash扇区数（内部会限制不超出EEPROM区域扇区数），即把格式整理的VM擦除提前处理。</div>
+</div>
+</div></blockquote>
+<p>SDK上常见操作如：</p>
+<p>（一）切换模式时做擦除动作；</p>
+<p>（二）500ms时，系统空闲会做擦除动作；</p>
+<p>（三）系统关机/睡眠前会做擦除动作；</p>
+</div></blockquote>
+</section>
+<section id="vmid">
+<h3>VM删除id功能：<a class="headerlink" href="#vmid" title="Permalink to this heading"></a></h3>
+<blockquote>
+<div><p>AW31的新版VM提供了可以删除ID功能，目前暂未提供应用接口，用户可以直接调用底层接口进行删除。
+添加接口形式如下图：</p>
+<img alt="&quot;vm_delete_id“" class="align-center" src="../_images/vm_delete_id_api.png" />
+<p class="centered">
+<strong>vm_delete_id“</strong></p><p>使用原理：输入位图（ignore_map），bit几对应id号，置1表示删除该id。</p>
+<dl>
+<dt>使用参数：</dt><dd><div class="line-block">
+<div class="line">1. ignore_map：位图，bit几对应id号</div>
+<div class="line">2. ignore_len：位图长度（要删除的id号不应超过位图长度）</div>
+</div>
+</dd>
+</dl>
+<img alt="&quot;vm_delete_id_demo" class="align-center" src="../_images/vm_delete_demo.png" />
+<p class="centered">
+<strong>vm_delete_id_demo</strong></p><p>使用示例代码：</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>#include &quot;new_vm.h&quot;
+void test()
+{
+    log_info(&quot;test\n&quot;);
+    u8 buf1[5] = {1,2,3,4,5};
+    u8 buf2[5] = {0};
+    u8 buf3[5] = {0};
+    u8 buf4[5] = {0};
+    u8 buf5[5] = {0};
+    u32 ignore_bit_map[BIT_MAP_SIZE / 4] = {0};
+
+    log_info(&quot;write 0 1 77 99\n&quot;);
+    nvm_write_api(0, buf1, 5);          //往id 0 写入{1,2,3,4,5}
+    nvm_write_api(1, buf1, 5);
+    nvm_write_api(77, buf1, 5);
+    nvm_write_api(99, buf1, 5);
+
+    log_info(&quot;read 0 1 77 99\n&quot;);
+    nvm_read_api(0, buf2, 5);           //读取是否写入成功
+    nvm_read_api(1, buf3, 5);
+    nvm_read_api(77, buf4, 5);
+    nvm_read_api(99, buf5, 5);
+
+    log_info(&quot;read first 0 1 77 99\n&quot;);
+    log_info_hexdump((u8*)buf2 ,sizeof(buf2));  //打印读到的数据
+    log_info_hexdump((u8*)buf3 ,sizeof(buf3));
+    log_info_hexdump((u8*)buf4 ,sizeof(buf4));
+    log_info_hexdump((u8*)buf5 ,sizeof(buf5));
+
+    //在位图置上想要删除的id对应的bit位
+    ignore_bit_map[0] |= BIT(0);                //如：删除id 0
+    ignore_bit_map[2] |= BIT(13);               //如：删除id 77
+    ignore_bit_map[3] |= BIT(3);                //如：删除id 99
+    log_info(&quot;delete 0 77 99\n&quot;);
+    nvm_delete_id(ignore_bit_map, BIT_MAP);     //调用删除接口
+
+    log_info(&quot;buff reset\n&quot;);
+    memset(buf2, 0, 5);
+    memset(buf3, 0, 5);
+    memset(buf4, 0, 5);
+    memset(buf5, 0, 5);
+
+    log_info(&quot;read 0 1 77 99\n&quot;);
+    nvm_read_api(0, buf2, 5);           //再次读取数据，确认是否删除成功
+    nvm_read_api(1, buf3, 5);
+    nvm_read_api(77, buf4, 5);
+    nvm_read_api(99, buf5, 5);
+
+    log_info(&quot;read twice 0 1 77 99\n&quot;);
+    log_info_hexdump((u8*)buf2 ,sizeof(buf2));  //打印读到的数据
+    log_info_hexdump((u8*)buf3 ,sizeof(buf3));
+    log_info_hexdump((u8*)buf4 ,sizeof(buf4));
+    log_info_hexdump((u8*)buf5 ,sizeof(buf5));
+}
+</pre></div>
+</div>
+</div></blockquote>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APP - Bluetooth Multi connections &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../hid/index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="index.html">3. TRANSFER DEMO说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../driver/peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">APP - Bluetooth Multi connections</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="app-bluetooth-multi-connections">
+<span id="multi"></span><h1>APP - Bluetooth Multi connections<a class="headerlink" href="#app-bluetooth-multi-connections" title="Permalink to this heading"></a></h1>
+<section id="id1">
+<h2>2.13.1概述<a class="headerlink" href="#id1" title="Permalink to this heading"></a></h2>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>ble多连例子，目前支持做单ble从机或者单ble主机，支持2.4g模式。</p>
+</div>
+</section>
+<section id="id2">
+<h2>工程配置<a class="headerlink" href="#id2" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>app配置,在工程代码中找到对应的文件(apps/demo/transfer/include/app_config.h)进行APP选择，本案例中选择多连，其结果如下图所示：</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//apps example 选择,只能选1个,要配置对应的board_config.h</span>
+<span class="cp">#define CONFIG_APP_LE_TRANS               0 </span><span class="c1">// LE&#39;s slave</span>
+<span class="cp">#define CONFIG_APP_MULTI                  1 </span><span class="c1">//蓝牙LE多连 支持2.4g code</span>
+<span class="cp">#define CONFIG_APP_NONCONN_24G            0 </span><span class="c1">//2.4G 非连接收发</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ul class="simple">
+<li><p>配置选择ble从机还是ble主机（配置CONFIG_BT_GATT_CLIENT_NUM或者CONFIG_BT_GATT_SERVER_NUM）以及2.4G连接模式</p></li>
+<li><p>ble主机默认不开低功耗</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#elif CONFIG_APP_MULTI</span>
+<span class="cp">#define CONFIG_BT_GATT_COMMON_ENABLE       1</span>
+<span class="cp">#define CONFIG_BT_SM_SUPPORT_ENABLE        0</span>
+<span class="cp">#define CONFIG_BT_GATT_CLIENT_NUM          1 </span><span class="c1">//range(0~1)</span>
+<span class="cp">#define CONFIG_BT_GATT_SERVER_NUM          0 </span><span class="c1">//range(0~1)</span>
+<span class="c1">//2.4G模式: 0---ble, 非0---2.4G配对码; !!!主从欲连接,需保持配对码一致</span>
+<span class="c1">//!!!初始化之后任意非连接时刻修改配对码API:rf_set_conn_24g_coded</span>
+<span class="cp">#define CFG_USE_24G_CODE_ID_ADV            0</span>
+<span class="cp">#define CFG_USE_24G_CODE_ID_SCAN           0</span>
+<span class="cp">#define CFG_RF_24G_CODE_ID_SCAN            (0x5555AAAA) </span><span class="c1">//&lt;=24bits 主机扫描2.4G配对码</span>
+<span class="cp">#define CFG_RF_24G_CODE_ID_ADV             (0x5555AAAA) </span><span class="c1">//&lt;=24bits 从机广播2.4G配对码</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ul class="simple">
+<li><p>板级选择,接着在文件(apps/demo/transfer/board/bd57/board config.h)下进行对应的板级选择如下:</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define CONFIG_BOARD_AW33N_DEMO</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;board_aw33n_demo_cfg.h&quot;</span>
+</pre></div>
+</div>
+</div></blockquote>
+</section>
+<section id="id3">
+<h2>主要文件代码说明<a class="headerlink" href="#id3" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>LE公共处理 ble_multi_conn.c,配置Gatt common模块初始化，蓝牙初始化等操作</p></li>
+<li><p>LE的GATT server实现 ble_multi_peripheral.c,配置Gatt Server端的广播、连接、事件处理等，和le_trans case工程功能类似，就不重点讲解</p></li>
+<li><p>LE的GATT client 实现 ble_multi_central.c,配置Gatt Cleint端的搜索、连接、事件处理等</p></li>
+</ul>
+</section>
+<section id="ble-ble-multi-central-c">
+<h2>ble主机主要代码讲解（ble_multi_central.c）<a class="headerlink" href="#ble-ble-multi-central-c" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>指定scan ble从机名字进行主动连接，以及指定的uuid控制，如下代码所示：</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="w">        </span><span class="c1">//指定搜索uuid</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">target_uuid_t</span><span class="w">  </span><span class="n">multi_client_search_uuid_table</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+
+<span class="w">        </span><span class="c1">// for uuid16</span>
+<span class="w">        </span><span class="c1">// PRIMARY_SERVICE, ae30</span>
+<span class="w">        </span><span class="c1">// CHARACTERISTIC,  ae01, WRITE_WITHOUT_RESPONSE | DYNAMIC,</span>
+<span class="w">        </span><span class="c1">// CHARACTERISTIC,  ae02, NOTIFY,</span>
+
+<span class="w">        </span><span class="p">{</span>
+<span class="w">                </span><span class="p">.</span><span class="n">services_uuid16</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0xae30</span><span class="p">,</span>
+<span class="w">                </span><span class="p">.</span><span class="n">characteristic_uuid16</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0xae01</span><span class="p">,</span>
+<span class="w">                </span><span class="p">.</span><span class="n">opt_type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ATT_PROPERTY_WRITE_WITHOUT_RESPONSE</span><span class="p">,</span>
+<span class="w">        </span><span class="p">},</span>
+
+<span class="w">        </span><span class="p">{</span>
+<span class="w">                </span><span class="p">.</span><span class="n">services_uuid16</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0xae30</span><span class="p">,</span>
+<span class="w">                </span><span class="p">.</span><span class="n">characteristic_uuid16</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0xae02</span><span class="p">,</span>
+<span class="w">                </span><span class="p">.</span><span class="n">opt_type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ATT_PROPERTY_NOTIFY</span><span class="p">,</span>
+<span class="w">        </span><span class="p">},</span>
+
+<span class="w">        </span><span class="c1">//for uuid128,sample</span>
+<span class="w">        </span><span class="c1">//      PRIMARY_SERVICE, 0000F530-1212-EFDE-1523-785FEABCD123</span>
+<span class="w">        </span><span class="c1">//      CHARACTERISTIC,  0000F531-1212-EFDE-1523-785FEABCD123, NOTIFY,</span>
+<span class="w">        </span><span class="c1">//      CHARACTERISTIC,  0000F532-1212-EFDE-1523-785FEABCD123, WRITE_WITHOUT_RESPONSE | DYNAMIC,</span>
+<span class="w">        </span><span class="cm">/*</span>
+<span class="cm">                {</span>
+<span class="cm">                        .services_uuid16 = 0,</span>
+<span class="cm">                        .services_uuid128 =       {0x00,0x00,0xF5,0x30 ,0x12,0x12 ,0xEF, 0xDE ,0x15,0x23 ,0x78,0x5F,0xEA ,0xBC,0xD1,0x23} ,</span>
+<span class="cm">                        .characteristic_uuid16 = 0,</span>
+<span class="cm">                        .characteristic_uuid128 = {0x00,0x00,0xF5,0x31 ,0x12,0x12 ,0xEF, 0xDE ,0x15,0x23 ,0x78,0x5F,0xEA ,0xBC,0xD1,0x23},</span>
+<span class="cm">                        .opt_type = ATT_PROPERTY_NOTIFY,</span>
+<span class="cm">                },</span>
+
+<span class="cm">                {</span>
+<span class="cm">                        .services_uuid16 = 0,</span>
+<span class="cm">                        .services_uuid128 =       {0x00,0x00,0xF5,0x30 ,0x12,0x12 ,0xEF, 0xDE ,0x15,0x23 ,0x78,0x5F,0xEA ,0xBC,0xD1,0x23} ,</span>
+<span class="cm">                        .characteristic_uuid16 = 0,</span>
+<span class="cm">                        .characteristic_uuid128 = {0x00,0x00,0xF5,0x32 ,0x12,0x12 ,0xEF, 0xDE ,0x15,0x23 ,0x78,0x5F,0xEA ,0xBC,0xD1,0x23},</span>
+<span class="cm">                        .opt_type = ATT_PROPERTY_WRITE_WITHOUT_RESPONSE,</span>
+<span class="cm">                },</span>
+<span class="cm">        */</span>
+
+<span class="p">};</span>
+
+<span class="c1">//配置多个扫描匹配设备</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">multi_client_test_remoter_name1</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;AW31N_BLE&quot;</span><span class="p">;</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">client_match_cfg_t</span><span class="w"> </span><span class="n">multi_client_match_table</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="p">{</span>
+<span class="w">                </span><span class="p">.</span><span class="n">create_conn_mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">BIT</span><span class="p">(</span><span class="n">CLI_CREAT_BY_NAME</span><span class="p">),</span>
+<span class="w">                </span><span class="p">.</span><span class="n">compare_data_len</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">multi_client_test_remoter_name1</span><span class="p">)</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="c1">//去结束符</span>
+<span class="w">                </span><span class="p">.</span><span class="n">compare_data</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">multi_client_test_remoter_name1</span><span class="p">,</span>
+<span class="w">                </span><span class="p">.</span><span class="n">filter_pdu_bitmap</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">        </span><span class="p">},</span>
+<span class="p">};</span>
+
+<span class="c1">//配置扫描匹配连接的设备，已经连上后搜索匹配的profile uuid</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="n">gatt_search_cfg_t</span><span class="w"> </span><span class="n">multi_client_search_config</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="p">.</span><span class="n">match_devices</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">multi_client_match_table</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">match_devices_count</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="k">sizeof</span><span class="p">(</span><span class="n">multi_client_match_table</span><span class="p">)</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">client_match_cfg_t</span><span class="p">)),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">match_rssi_enable</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+
+<span class="w">        </span><span class="p">.</span><span class="n">search_uuid_group</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">multi_client_search_uuid_table</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">search_uuid_count</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="k">sizeof</span><span class="p">(</span><span class="n">multi_client_search_uuid_table</span><span class="p">)</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">target_uuid_t</span><span class="p">)),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">auto_enable_ccc</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span>
+<span class="p">};</span>
+
+<span class="c1">//配置扫描匹配连接绑定后的设备</span>
+<span class="k">static</span><span class="w"> </span><span class="n">gatt_search_cfg_t</span><span class="w"> </span><span class="n">multi_client_bond_config</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="p">.</span><span class="n">match_devices</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">NULL</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">match_devices_count</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">match_rssi_enable</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+
+<span class="w">        </span><span class="p">.</span><span class="n">search_uuid_group</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">multi_client_search_uuid_table</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">search_uuid_count</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="k">sizeof</span><span class="p">(</span><span class="n">multi_client_search_uuid_table</span><span class="p">)</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">target_uuid_t</span><span class="p">)),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">auto_enable_ccc</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span>
+<span class="p">};</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ul class="simple">
+<li><p>在(ble_multi_central.c)中打开MULTI_TEST_WRITE_SEND_DATA使能（数据发送使能）：</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define  MULTI_TEST_WRITE_SEND_DATA      1   \ *</span><span class="c1">//测试发数</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ul class="simple">
+<li><p>连接从机之后，可以通过按键来发送ble数据来控制从机，下图为测试发送接口：</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">multi_client_write_data</span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="o">*</span><span class="n">data</span><span class="p">,</span><span class="w"> </span><span class="kt">uint16_t</span><span class="w"> </span><span class="n">send_len</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="cp">#if MULTI_TEST_WRITE_SEND_DATA</span>
+<span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="n">ret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="kt">uint16_t</span><span class="w"> </span><span class="n">tmp_handle</span><span class="p">;</span>
+<span class="w">        </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">SUPPORT_MAX_GATT_CLIENT</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">tmp_handle</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ble_comm_dev_get_handle</span><span class="p">(</span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="n">GATT_ROLE_CLIENT</span><span class="p">);</span>
+<span class="w">                </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ble_comm_att_check_send</span><span class="p">(</span><span class="n">tmp_handle</span><span class="p">,</span><span class="w"> </span><span class="n">send_len</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                        </span><span class="n">ret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ble_comm_att_send_data</span><span class="p">(</span><span class="n">tmp_handle</span><span class="p">,</span><span class="w"> </span><span class="n">multi_client_write_handle</span><span class="p">,</span><span class="w"> </span><span class="n">data</span><span class="p">,</span><span class="w"> </span><span class="n">send_len</span><span class="p">,</span><span class="w"> </span><span class="n">ATT_OP_WRITE_WITHOUT_RESPOND</span><span class="p">);</span>
+<span class="w">                </span><span class="p">}</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="cp">#endif</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ul class="simple">
+<li><p>按键发送数据，搭配le_trans case ble从机测试，完成连接后，按键发送数据控制从机led灯亮灭（单击k1 led1亮，双击灭，单击k2 led3亮，双击灭）</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">multi_client_key_test</span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">key_type</span><span class="p">,</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">key_value</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">        </span><span class="c1">// ble主从通信test,</span>
+<span class="w">        </span><span class="c1">// k1单击亮led1，k1双击灭led1</span>
+<span class="w">        </span><span class="c1">// k2单机亮led2，k2双击灭led2</span>
+<span class="w">        </span><span class="n">on_off_opcode_t</span><span class="w"> </span><span class="n">on_off_opcode</span><span class="p">;</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;cetl_client_app key test&quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="n">on_off_opcode</span><span class="p">.</span><span class="n">led_opcode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">LED_ON_OFF_OPCODE</span><span class="p">;</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">key_value</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">TCFG_ADKEY_VALUE0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">on_off_opcode</span><span class="p">.</span><span class="n">led_num</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">LED1</span><span class="p">;</span>
+<span class="w">                </span><span class="n">on_off_opcode</span><span class="p">.</span><span class="n">led_status</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">key_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_CLICK</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="n">LED_ON_STATUS</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">LED_OFF_STATUS</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">key_value</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">TCFG_ADKEY_VALUE1</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">on_off_opcode</span><span class="p">.</span><span class="n">led_num</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">LED2</span><span class="p">;</span>
+<span class="w">                </span><span class="n">on_off_opcode</span><span class="p">.</span><span class="n">led_status</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">key_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_CLICK</span><span class="p">)</span><span class="w"> </span><span class="o">?</span><span class="w"> </span><span class="n">LED_ON_STATUS</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">LED_OFF_STATUS</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">key_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_DOUBLE_CLICK</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">on_off_opcode</span><span class="p">.</span><span class="n">led_status</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">LED_OFF_STATUS</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="n">multi_client_write_data</span><span class="p">(</span><span class="o">&amp;</span><span class="n">on_off_opcode</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">on_off_opcode_t</span><span class="p">));</span>
+
+<span class="p">}</span>
+</pre></div>
+</div>
+</div></blockquote>
+</section>
+<section id="case-aw31n-demo">
+<h2>case默认应用资源（默认使用AW31N DEMO开发板）<a class="headerlink" href="#case-aw31n-demo" title="Permalink to this heading"></a></h2>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>demo默认占用外设资源如下，具体可以查看<code class="docutils literal notranslate"><span class="pre">board_aw31n_demo_cfg.h</span></code></p>
+</div>
+<p>I/O口占用情况</p>
+<blockquote>
+<div><table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>PA口 I/O</p></th>
+<th class="head"><p>默认占用情况</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>PA3</p></td>
+<td><p>默认打印UART0引脚</p></td>
+</tr>
+<tr class="row-odd"><td><p>PA8</p></td>
+<td><p>adkey检测引脚</p></td>
+</tr>
+<tr class="row-even"><td><p>PA9</p></td>
+<td><p>LED控制引脚</p></td>
+</tr>
+</tbody>
+</table>
+</div></blockquote>
+<p>硬件定时器占用情况</p>
+<blockquote>
+<div><table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>定时器</p></th>
+<th class="head"><p>默认占用情况</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>TIMER0</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+<tr class="row-odd"><td><p>TIMER1</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+<tr class="row-even"><td><p>TIMER2</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+<tr class="row-odd"><td><p>TIMER3</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+</tbody>
+</table>
+</div></blockquote>
+<p>串口占用情况</p>
+<blockquote>
+<div><table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>串口</p></th>
+<th class="head"><p>默认占用情况</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>UART0</p></td>
+<td><p>SDK打印</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART1</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+<tr class="row-even"><td><p>UART2</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+</tbody>
+</table>
+</div></blockquote>
+</section>
+<section id="case">
+<h2>case默认应用功能现象<a class="headerlink" href="#case" title="Permalink to this heading"></a></h2>
+<p>（默认使用AW31N DEMO开发板 LED1-PA9 LED2-PA10(开启LED2宏) ADKEY-PA8） 需与TRANSFER BLE从机联动功能测试
+（默认ble主机功能即CONFIG_BT_GATT_CLIENT_NUM选择1）</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>操作</p></th>
+<th class="head"><p>现象结果</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>扫描scan功能，上电会自动连接上ble从机</p></td>
+<td><p>能够连接并且进行ble数据传输</p></td>
+</tr>
+<tr class="row-odd"><td><p>ble主从数据
+传输led控制（见BLE从机应用UART功能）</p></td>
+<td><p>应用UART功能</p></td>
+</tr>
+<tr class="row-even"><td><p>K1按三下软关机</p></td>
+<td><p>出现正确现象</p></td>
+</tr>
+<tr class="row-odd"><td><p>K1单击:控制ble
+从机LED1开（需要与BLE从机做功能联动）</p></td>
+<td><p>出现正确现象</p></td>
+</tr>
+<tr class="row-even"><td><p>K1双击:控制ble
+从机LED1关（需要与BLE从机做功能联动）</p></td>
+<td><p>出现正确现象</p></td>
+</tr>
+<tr class="row-odd"><td><p>K2单击:控制
+对方LED2开（需要与BLE从机做功能联动）</p></td>
+<td><p>出现正确现象</p></td>
+</tr>
+<tr class="row-even"><td><p>K2双击:控制
+对方LED2关（需要与BLE从机做功能联动）</p></td>
+<td><p>出现正确现象</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

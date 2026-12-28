@@ -1,0 +1,1442 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5.1. 串口调试 &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="1. 概述" href="../../module_demo/index.html" />
+    <link rel="prev" title="5. 调试方式" href="index.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">5. 调试方式</a><ul class="current">
+<li class="toctree-l2 current"><a class="current reference internal" href="#">5.1. 串口调试</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#id2">5.1.1. 常规调试信息</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#debug-module-switch">5.1.1.1. 调试信息使能配置</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id4">5.1.1.2. 添加自己的调试信息</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="#id7">5.1.2. 系统异常信息</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#id8">5.1.2.1. 异常信息输出使能配置</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#chip-exception-table">5.1.2.2. 各系列异常信息列表</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id11">5.1.2.3. 异常位置定位方法</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id13">5.1.2.4. 常见异常信息案例分析</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id28">5.1.2.5. 异常信息相关术语与缩写词</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/hid/index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/spple/index.html">3. TRANSFER DEMO说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../driver/peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="index.html"><span class="section-number">5. </span>调试方式</a></li>
+      <li class="breadcrumb-item active"><span class="section-number">5.1. </span>串口调试</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="id1">
+<h1><span class="section-number">5.1. </span>串口调试<a class="headerlink" href="#id1" title="Permalink to this heading"></a></h1>
+<p>在嵌入式平台开发中， <strong>串口调试</strong> 以其依赖硬件结构简单和稳定可靠的优点，被誉为硬件状态和软件运行结果的 <code class="docutils literal notranslate"><span class="pre">听诊器</span></code> ，成为调试软件的重要手段。SDK中串口可以输出的信息有：</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ol class="arabic simple">
+<li><p>常规调试信息</p></li>
+<li><p>系统异常信息</p></li>
+</ol>
+</div>
+<p>以下章节分别进行说明。</p>
+<section id="id2">
+<h2><span class="section-number">5.1.1. </span>常规调试信息<a class="headerlink" href="#id2" title="Permalink to this heading"></a></h2>
+<p>SDK发布时会附带一些基本的调试信息，比如输出上电流程的各个模块的基本信息和状态。</p>
+<section id="debug-module-switch">
+<span id="id3"></span><h3><span class="section-number">5.1.1.1. </span>调试信息使能配置<a class="headerlink" href="#debug-module-switch" title="Permalink to this heading"></a></h3>
+<ol class="arabic">
+<li><p>打开lib库总开关</p>
+<p>修改文件位置： <code class="file docutils literal notranslate"><span class="pre">apps/xxx/include/app_config.h</span></code></p>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="cp">#ifndef APP_CONFIG_H</span>
+<span class="linenos"> 2</span><span class="cp">#define APP_CONFIG_H</span>
+<span class="linenos"> 3</span>
+<span class="linenos"> 4</span><span class="cm">/*</span>
+<span class="linenos"> 5</span><span class="cm">* 系统打印总开关</span>
+<span class="linenos"> 6</span><span class="cm">*/</span>
+<span class="linenos"> 7</span>
+<span class="linenos"> 8</span>
+<span class="linenos"> 9</span><span class="cp">#ifdef CONFIG_RELEASE_ENABLE</span>
+<span class="linenos">10</span><span class="cp">#define LIB_DEBUG    1</span>
+<span class="linenos">11</span><span class="cp">#else</span>
+<span class="linenos">12</span><span class="cp">#define LIB_DEBUG    1</span>
+<span class="linenos">13</span><span class="cp">#endif</span>
+<span class="linenos">14</span><span class="cp">#define CONFIG_DEBUG_LIB(x)         (x &amp; LIB_DEBUG)</span>
+<span class="linenos">15</span><span class="cp">#define CONFIG_DEBUG_ENABLE</span>
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>需要修改点:</p>
+<ol class="arabic simple">
+<li><p>宏LIB_DEBUG配置为1.</p></li>
+<li><p>宏CONFIG_DEBUG_ENABLE需要被定义.</p></li>
+</ol>
+</div>
+</div></blockquote>
+</li>
+<li><p>某些模块的的调试信息可能还有自己的单独开关</p>
+<p>相关文件路径: <code class="file docutils literal notranslate"><span class="pre">sdk/apps/xxx/config/lib_xxx_config.c</span></code>, 不同模块存放于不同问题中。举例文件 <code class="file docutils literal notranslate"><span class="pre">sdk/apps/hid/config/lib_system_config.c</span></code>, 该文件存放与系统相关的打印开关, 比如sys_timer模块:</p>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_v_SYS_TMR</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">CONFIG_DEBUG_LIB</span><span class="p">(</span><span class="n">FALSE</span><span class="p">);</span>
+<span class="linenos">2</span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_i_SYS_TMR</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">CONFIG_DEBUG_LIB</span><span class="p">(</span><span class="n">FALSE</span><span class="p">);</span>
+<span class="linenos">3</span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_d_SYS_TMR</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">CONFIG_DEBUG_LIB</span><span class="p">(</span><span class="n">FALSE</span><span class="p">);</span>
+<span class="linenos">4</span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_w_SYS_TMR</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">CONFIG_DEBUG_LIB</span><span class="p">(</span><span class="n">TRUE</span><span class="p">);</span>
+<span class="linenos">5</span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_e_SYS_TMR</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">CONFIG_DEBUG_LIB</span><span class="p">(</span><span class="n">TRUE</span><span class="p">);</span>
+</pre></div>
+</div>
+<p>每个模块有4个调试级别的开关:</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ol class="arabic simple">
+<li><p>log_tag_const_v_xxx: verbose, 模块中比较冗余的信息。</p></li>
+<li><p>log_tag_const_i_xxx: info, 模块中一些基本的状态信息。</p></li>
+<li><p>log_tag_const_d_xxx: debug, 模块中用于定位问题的基本信息。</p></li>
+<li><p>log_tag_const_w_xxx: warning, 模块中用于定位问题的警告信息。</p></li>
+<li><p>log_tag_const_e_xxx: error, 模块中用于定位问题的错误信息。</p></li>
+</ol>
+</div>
+<p>用户可以将需要看调试信息的模块对应的开关置位 <strong>TURE</strong> 。</p>
+</div></blockquote>
+</li>
+<li><p>使能硬件驱动开关</p>
+<p>除了上述的逻辑开关外，还需要确认对应硬件配置，举例文件 <code class="file docutils literal notranslate"><span class="pre">apps/demo/hid/board/bd57/board_aw33n_demo_cfg.h</span></code> ，相关配置如下：</p>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="c1">//*********************************************************************************//</span>
+<span class="linenos">2</span><span class="c1">//                                 UART配置                                        //</span>
+<span class="linenos">3</span><span class="c1">//*********************************************************************************//</span>
+<span class="linenos">4</span><span class="cp">#define TCFG_UART0_ENABLE       ENABLE_THIS_MOUDLE       </span><span class="c1">//串口打印模块使能</span>
+<span class="linenos">5</span><span class="cp">#define TCFG_UART0_RX_PORT      NO_CONFIG_PORT           </span><span class="c1">//串口接收脚配置（用于打印可以选择NO_CONFIG_PORT）</span>
+<span class="linenos">6</span><span class="cp">#define TCFG_UART0_TX_PORT      IO_PORTA_04              </span><span class="c1">//串口发送脚配置</span>
+<span class="linenos">7</span><span class="cp">#define TCFG_UART0_BAUDRATE     2000000                  </span><span class="c1">//串口波特率配置</span>
+</pre></div>
+</div>
+</div></blockquote>
+<p>用户根据实际硬件平台可灵活配置 <strong>TX</strong> 和 <strong>BAUD</strong> 参数。</p>
+</li>
+</ol>
+</section>
+<section id="id4">
+<h3><span class="section-number">5.1.1.2. </span>添加自己的调试信息<a class="headerlink" href="#id4" title="Permalink to this heading"></a></h3>
+<p>用户在开发自己软件流程时, 经常需要添加自己的调试信息，SDK中支持的输出调试信息的接口有</p>
+<ol class="arabic">
+<li><p>printf</p>
+<p><strong>printf</strong> 是计算机行业内通用的终端打印信息的标准接口, 在开发环境中添加如下头文件后即可使用</p>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;generic/printf.h&quot;</span>
+</pre></div>
+</div>
+<p>相应的，如果有需要打印一块内存的十六进制数据，可使用put_buf接口，使用示例如下；</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;generic/printf.h&quot;</span>
+<span class="linenos"> 2</span>
+<span class="linenos"> 3</span><span class="kt">void</span><span class="w"> </span><span class="nf">printf_foo</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="linenos"> 4</span><span class="p">{</span>
+<span class="linenos"> 5</span><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">tmp</span><span class="p">[</span><span class="mi">50</span><span class="p">];</span>
+<span class="linenos"> 6</span><span class="w">    </span><span class="n">printf</span><span class="p">(</span><span class="s">&quot;Test Demo: %s:%d</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">__func__</span><span class="p">,</span><span class="w"> </span><span class="n">__LINE__</span><span class="p">);</span>
+<span class="linenos"> 7</span>
+<span class="linenos"> 8</span><span class="w">    </span><span class="n">memset</span><span class="p">(</span><span class="n">tmp</span><span class="p">,</span><span class="w"> </span><span class="mh">0x5A</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">tmp</span><span class="p">));</span>
+<span class="linenos"> 9</span><span class="w">    </span><span class="n">put_buf</span><span class="p">(</span><span class="n">tmp</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">tmp</span><span class="p">));</span>
+<span class="linenos">10</span>
+<span class="linenos">11</span><span class="w">    </span><span class="k">return</span><span class="p">;</span>
+<span class="linenos">12</span><span class="p">}</span>
+</pre></div>
+</div>
+</div></blockquote>
+</li>
+<li><p>log_xxx族接口</p>
+<blockquote>
+<div><p>log_xxx族接口与printf的区别是该接口可以分模块控制，以及输出信息可以带模块名前缀，可以快速定位到对应模块输出的信息。举例文件举例文件 <code class="file docutils literal notranslate"><span class="pre">sdk/apps/hid/app_main.c</span></code>, 使用步骤如下：</p>
+<ol class="arabic">
+<li><p>在模块对应C文件开头增加如下修改</p>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="cp">#define LOG_TAG_CONST       APP</span>
+<span class="linenos">2</span><span class="cp">#define LOG_TAG             &quot;[APP]&quot;</span>
+<span class="linenos">3</span><span class="cp">#define LOG_ERROR_ENABLE</span>
+<span class="linenos">4</span><span class="cp">#define LOG_DEBUG_ENABLE</span>
+<span class="linenos">5</span><span class="cp">#define LOG_INFO_ENABLE</span>
+<span class="linenos">6</span><span class="cm">/* #define LOG_DUMP_ENABLE */</span>
+<span class="linenos">7</span><span class="cp">#define LOG_CLI_ENABLE</span>
+<span class="linenos">8</span><span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;debug.h&quot;</span>
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>修改注意点:</p>
+<ol class="arabic simple">
+<li><p>定义LOG_TAG_CONST宏的命令与模块Debug名相同。</p></li>
+<li><p><code class="file docutils literal notranslate"><span class="pre">debug.h</span></code> 文件被include的位置必须位于这些宏定义之后。</p></li>
+</ol>
+</div>
+</div></blockquote>
+</li>
+<li><p>增加模块打印开关控制变量, 文件夹路径 <code class="file docutils literal notranslate"><span class="pre">apps/xxx/config/</span></code> 用户应根据自己模块的属性放到合适的文件, 举例将app模块的控制开关放在 :file:<a href="#id5"><span class="problematic" id="id6">`</span></a>apps/hid/config/log_config.c`文件, 增加变量声明如下：</p>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_v_APP</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="linenos">2</span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_i_APP</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="linenos">3</span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_d_APP</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="linenos">4</span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_w_APP</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="linenos">5</span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_e_APP</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+</pre></div>
+</div>
+</div></blockquote>
+</li>
+<li><p>在对应模块添加调试信息，可用接口示例如下：</p>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="kt">void</span><span class="w"> </span><span class="nf">log_foo</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="linenos"> 2</span><span class="w"> </span><span class="p">{</span>
+<span class="linenos"> 3</span><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">tmp</span><span class="p">[</span><span class="mi">10</span><span class="p">];</span>
+<span class="linenos"> 4</span>
+<span class="linenos"> 5</span><span class="w">    </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;I am info Message.</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">);</span>
+<span class="linenos"> 6</span><span class="w">    </span><span class="n">log_debug</span><span class="p">(</span><span class="s">&quot;I am debug Message.</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">);</span>
+<span class="linenos"> 7</span><span class="w">    </span><span class="n">log_error</span><span class="p">(</span><span class="s">&quot;I am error Message.</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">);</span>
+<span class="linenos"> 8</span>
+<span class="linenos"> 9</span><span class="w">    </span><span class="n">memset</span><span class="p">(</span><span class="n">tmp</span><span class="p">,</span><span class="w"> </span><span class="mh">0x5A</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">tmp</span><span class="p">));</span>
+<span class="linenos">10</span><span class="w">    </span><span class="n">log_info_hexdump</span><span class="p">(</span><span class="n">tmp</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">tmp</span><span class="p">));</span><span class="w"> </span><span class="c1">//输出十六进制数据</span>
+<span class="linenos">11</span><span class="w">    </span><span class="n">log_error_hexdump</span><span class="p">(</span><span class="n">tmp</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">tmp</span><span class="p">));</span><span class="w"> </span><span class="c1">//输出十六进制数据</span>
+<span class="linenos">12</span>
+<span class="linenos">13</span><span class="w">    </span><span class="k">return</span><span class="p">;</span>
+<span class="linenos">14</span><span class="w"> </span><span class="p">}</span>
+</pre></div>
+</div>
+<p>上述示例输出信息如下：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="p">[</span><span class="mo">00</span><span class="o">:</span><span class="mo">00</span><span class="o">:</span><span class="mf">00.246</span><span class="p">][</span><span class="n">Info</span><span class="p">]</span><span class="o">:</span><span class="w"> </span><span class="p">[</span><span class="n">APP</span><span class="p">]</span><span class="n">I</span><span class="w"> </span><span class="n">am</span><span class="w"> </span><span class="n">info</span><span class="w"> </span><span class="n">Message</span><span class="p">.</span>
+
+<span class="p">[</span><span class="mo">00</span><span class="o">:</span><span class="mo">00</span><span class="o">:</span><span class="mf">00.246</span><span class="p">][</span><span class="n">Debug</span><span class="p">]</span><span class="o">:</span><span class="w"> </span><span class="p">[</span><span class="n">APP</span><span class="p">]</span><span class="n">I</span><span class="w"> </span><span class="n">am</span><span class="w"> </span><span class="n">debug</span><span class="w"> </span><span class="n">Message</span><span class="p">.</span>
+
+<span class="p">[</span><span class="mo">00</span><span class="o">:</span><span class="mo">00</span><span class="o">:</span><span class="mf">00.247</span><span class="p">](</span><span class="n">error</span><span class="p">)</span><span class="o">:</span><span class="w"> </span><span class="o">&lt;</span><span class="n">Error</span><span class="o">&gt;:</span><span class="w"> </span><span class="p">[</span><span class="n">APP</span><span class="p">]</span><span class="n">I</span><span class="w"> </span><span class="n">am</span><span class="w"> </span><span class="n">error</span><span class="w"> </span><span class="n">Message</span><span class="p">.</span>
+
+<span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span>
+<span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span>
+<span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span>
+
+<span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span>
+<span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span>
+<span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span>
+</pre></div>
+</div>
+</div></blockquote>
+</li>
+<li><p>系统时间戳</p>
+<blockquote>
+<div><p>在输出的log中存在系统时间戳，该时间戳代表输出该log时距离系统的上电时间，如果用户不需要输出该时间戳，可以通过修改文件 <code class="file docutils literal notranslate"><span class="pre">sdk/apps/xxx/config/lib_system_config.c</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">///打印是否时间打印信息</span>
+<span class="k">const</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">config_printf_time</span><span class="w">         </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+</pre></div>
+</div>
+<p>将config_printf_time变量修改为0，可以关闭log打印中输出时间戳。</p>
+</div></blockquote>
+</li>
+</ol>
+</div></blockquote>
+</li>
+</ol>
+</section>
+</section>
+<section id="id7">
+<h2><span class="section-number">5.1.2. </span>系统异常信息<a class="headerlink" href="#id7" title="Permalink to this heading"></a></h2>
+<p>系统异常指芯片在运行的代码时，由于软件/硬件状态出错，当该错误状态未在硬件/软件程序设计覆盖的容错范围，就会引起的系统处于未知状态的 <strong>异常</strong> ，异常的结果是触发 <code class="docutils literal notranslate"><span class="pre">系统复位</span></code> 或者进入 <code class="docutils literal notranslate"><span class="pre">系统异常中断函数</span></code> ，常见的异常原因主要有：</p>
+<ol class="arabic simple">
+<li><dl class="simple">
+<dt>CPU内部触发的异常：</dt><dd><ul class="simple">
+<li><p><strong>程序跑飞</strong> ： CPU运行到程序员非指定地址软件流程，该异常通常由一些没有正确初始化的 <strong>函数指针变量</strong> 引起。</p></li>
+<li><p><strong>除0异常</strong> ： CPU在除法运算中除数为0，就会触发除0异常。</p></li>
+<li><p><strong>非对齐内存访问</strong> ：CPU运行word内存访问指令时，寻址寄存器不是4对齐的值，或者运行half-word内存访问指令时，寻址寄存器不是2对齐的值，就会触发非对齐内存访问异常。</p></li>
+<li><p><strong>堆栈溢出</strong> ：但CPU的堆栈超出所设定的限制范围时，就会出现堆栈溢出异常，该异常通常与任务用到的堆栈大于配置的堆栈大小引起。</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>与内存相关触发的异常：</dt><dd><ul class="simple">
+<li><p><strong>读写非法内存地址</strong> ： 当CPU读写到非法的内存地址，非法内存地址主要包括：空白地址，只读地址、程序员使用MPU保护的内存地址，当CPU读写到没有权限的内存地址时，就会触发异常异常，该异常主要由于buf野指针引起，或者动态申请中在free buf后，还在访问buf的数据。</p></li>
+<li><p><strong>外设DMA读写非法地址</strong> ： 与CPU读写非法内存地址类似，当外设DMA读写到了没有读写权限的非法地址，就会触发外设的读写非法地址异常。</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+<li><dl class="simple">
+<dt>与外设相关触发的异常：</dt><dd><ul class="simple">
+<li><p><strong>看门狗超时</strong> ： 系统由于长时间没有清看门狗导致的系统异常，该问题常见原因是CPU负载过高，长时间没有进idle任务，或者在某个软件流程死循环，导致系统没有清看门狗。</p></li>
+</ul>
+</dd>
+</dl>
+</li>
+</ol>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>各系列详细异常原因可根据芯片型号查询：</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#exception-table-v2"><span class="std std-ref">AW33N异常信息列表</span></a></p></li>
+<li><p><a class="reference internal" href="#exception-table-v2"><span class="std std-ref">AC632N异常信息列表</span></a></p></li>
+<li><p><a class="reference internal" href="#exception-table-v2"><span class="std std-ref">AC630N异常信息列表</span></a></p></li>
+<li><p><a class="reference internal" href="#exception-table-v2"><span class="std std-ref">AC631N异常信息列表</span></a></p></li>
+<li><p><a class="reference internal" href="#exception-table-v1"><span class="std std-ref">AC635N异常信息列表</span></a></p></li>
+<li><p><a class="reference internal" href="#exception-table-v1"><span class="std std-ref">AC636N异常信息列表</span></a></p></li>
+<li><p><a class="reference internal" href="#exception-table-v2"><span class="std std-ref">AC637N异常信息列表</span></a></p></li>
+<li><p><a class="reference internal" href="#exception-table-v2"><span class="std std-ref">AC638N异常信息列表</span></a></p></li>
+</ul>
+</div>
+<section id="id8">
+<h3><span class="section-number">5.1.2.1. </span>异常信息输出使能配置<a class="headerlink" href="#id8" title="Permalink to this heading"></a></h3>
+<p>用户在软件调试过程中，当出现一些错误级别的的打印，或者打印到某个地方之后就出现了 <em>系统复位</em> ，<strong>复位情况</strong> 打印举例如下：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span>[00:00:00.238][Info]: [BOARD]board_init
+[00:00:00.239][Info]: [TEST-UPDATE]testbox msg handle reg:1e125b8
+
+[00:00:00.240]app_update_cfg:0,0,1
+[00:00:00.242][Info]: [APP-UPDATE]&lt;--------update_result_deal=0x5a00 0---------&gt;
+
+<span class="hll">[00:00:00.243]&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;app_main...
+</span>[00:00:00.100]--P3 Reset Source : 0x40
+[00:00:00.100]SOFT RESET
+[00:00:00.102]=================Version===============
+[00:00:00.102]BTCTRLER-@20221123-$c284473
+[00:00:00.103]UPDATE-@20221123-$330d72d
+[00:00:00.104]=======================================
+[00:00:00.106][Info]: [SDFILE]VM size: 0x40000 @ 0x3e000
+[00:00:00.108][Info]: [SDFILE]disk capacity 2048 KB
+[00:00:00.109]last file_addr:35780 8520
+[00:00:00.110]end_addr:3e000
+</pre></div>
+</div>
+<p>从打印可以看出，打印到</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="p">[</span><span class="mo">00</span><span class="o">:</span><span class="mo">00</span><span class="o">:</span><span class="mf">00.243</span><span class="p">]</span><span class="o">&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;</span><span class="n">app_main</span><span class="p">...</span>
+</pre></div>
+</div>
+<p>这一行后就出现了系统复位，复位源显示是 <code class="docutils literal notranslate"><span class="pre">SOFT</span> <span class="pre">RESET</span></code> ， 遇到这种情况说明系统在运行代码过程中遇到了一些 <strong>异常</strong> ，SDK在发布时，默认会设置为所有异常都会触发 <strong>系统复位</strong> ，从这个信息还不能确认系统遇到什么异常，这时需要把系统的异常复位模式配置为异常中断模式，相关配置位于文件 <code class="file docutils literal notranslate"><span class="pre">apps/xxx/config/lib_system_config.c</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="c1">///异常中断，asser打印开启</span>
+<span class="linenos">2</span><span class="cp">#ifdef CONFIG_RELEASE_ENABLE</span>
+<span class="linenos">3</span><span class="k">const</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">config_asser</span><span class="w">         </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="linenos">4</span><span class="cp">#else</span>
+<span class="linenos">5</span><span class="k">const</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">config_asser</span><span class="w">         </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="linenos">6</span><span class="cp">#endif</span>
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>config_asser变量配置定义如下：</p>
+<ol class="arabic simple">
+<li><p>配置为0：系统异常触发复位</p></li>
+<li><p>配置为1：系统异常输出异常信息</p></li>
+</ol>
+</div>
+<p>在将config_asser变量修改为1后，上述的异常情况的打印会变成如下输出信息：</p>
+<div class="literal-block-wrapper docutils container" id="id9">
+<span id="exception-demo-log"></span><div class="code-block-caption"><span class="caption-text">异常信息示例</span><a class="headerlink" href="#id9" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="p">[</span><span class="mo">00</span><span class="o">:</span><span class="mo">00</span><span class="o">:</span><span class="mf">00.237</span><span class="p">][</span><span class="n">Info</span><span class="p">]</span><span class="o">:</span><span class="w"> </span><span class="p">[</span><span class="n">BOARD</span><span class="p">]</span><span class="n">board_init</span>
+<span class="p">[</span><span class="mo">00</span><span class="o">:</span><span class="mo">00</span><span class="o">:</span><span class="mf">00.238</span><span class="p">][</span><span class="n">Info</span><span class="p">]</span><span class="o">:</span><span class="w"> </span><span class="p">[</span><span class="n">TEST</span><span class="o">-</span><span class="n">UPDATE</span><span class="p">]</span><span class="n">testbox</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="n">handle</span><span class="w"> </span><span class="n">reg</span><span class="o">:</span><span class="mf">1e12</span><span class="n">b8a</span>
+
+<span class="p">[</span><span class="mo">00</span><span class="o">:</span><span class="mo">00</span><span class="o">:</span><span class="mf">00.239</span><span class="p">]</span><span class="n">app_update_cfg</span><span class="o">:</span><span class="mi">0</span><span class="p">,</span><span class="mi">0</span><span class="p">,</span><span class="mi">1</span>
+<span class="p">[</span><span class="mo">00</span><span class="o">:</span><span class="mo">00</span><span class="o">:</span><span class="mf">00.241</span><span class="p">][</span><span class="n">Info</span><span class="p">]</span><span class="o">:</span><span class="w"> </span><span class="p">[</span><span class="n">APP</span><span class="o">-</span><span class="n">UPDATE</span><span class="p">]</span><span class="o">&lt;--------</span><span class="n">update_result_deal</span><span class="o">=</span><span class="mh">0x5a00</span><span class="w"> </span><span class="n">eafa</span><span class="o">---------&gt;</span>
+
+<span class="p">[</span><span class="mo">00</span><span class="o">:</span><span class="mo">00</span><span class="o">:</span><span class="mf">00.242</span><span class="p">]</span><span class="o">&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;</span><span class="n">app_main</span><span class="p">...</span><span class="n">xFFFFFFFF</span>
+<span class="nl">usp</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="mh">0x00200B28</span>
+<span class="nl">ssp</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="mh">0x00011200</span>
+<span class="nl">sp</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="mh">0x000111A0</span>
+<span class="nl">Stack</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="mh">0x00011200</span>
+<span class="nl">rets</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="mh">0x01E0F26C</span>
+<span class="nl">reti</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="mh">0x01E125BE</span>
+<span class="nl">retx</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="mh">0x00000000</span>
+<span class="nl">rete</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="mh">0x00000000</span>
+<span class="nl">psr</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="mh">0x00000006</span>
+<span class="nl">icfg</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="mh">0x07010280</span>
+<span class="n">CPU</span><span class="w"> </span><span class="n">trace</span><span class="o">:</span><span class="w"> </span><span class="mh">0x00014220</span><span class="w"> </span><span class="o">--&gt;</span><span class="mh">0x01E0C2F8</span><span class="w"> </span><span class="o">--&gt;</span><span class="mh">0x01E0F252</span><span class="w"> </span><span class="o">--&gt;</span><span class="mh">0x01E125BE</span>
+
+<span class="o">--</span><span class="n">i</span><span class="o">---</span>
+
+<span class="n">BF</span><span class="w"> </span><span class="n">EA</span><span class="w"> </span><span class="mi">5</span><span class="n">D</span><span class="w"> </span><span class="n">CD</span><span class="w"> </span><span class="mi">40</span><span class="w"> </span><span class="n">E0</span><span class="w"> </span><span class="n">DC</span><span class="w"> </span><span class="mi">2</span><span class="n">B</span><span class="w"> </span><span class="mi">40</span><span class="w"> </span><span class="mi">18</span><span class="w"> </span><span class="n">BF</span><span class="w"> </span><span class="n">EA</span><span class="w"> </span><span class="mi">58</span><span class="w"> </span><span class="n">CD</span><span class="w"> </span><span class="n">BF</span><span class="w"> </span><span class="n">EA</span>
+<span class="mi">65</span><span class="w"> </span><span class="n">F6</span><span class="w"> </span><span class="n">F7</span><span class="w"> </span><span class="mf">9F</span><span class="w"> </span><span class="mo">01</span><span class="w"> </span><span class="mi">16</span><span class="w"> </span><span class="mi">60</span><span class="w"> </span><span class="mi">20</span><span class="w"> </span><span class="n">D8</span><span class="w"> </span><span class="n">EA</span><span class="w"> </span><span class="n">CD</span><span class="w"> </span><span class="mi">2</span><span class="n">B</span><span class="w"> </span><span class="mi">50</span><span class="w"> </span><span class="mi">20</span><span class="w"> </span><span class="n">F7</span><span class="w"> </span><span class="mi">9</span><span class="n">A</span>
+<span class="n">F7</span><span class="w"> </span><span class="mi">9</span><span class="n">D</span><span class="w"> </span><span class="mi">7</span><span class="n">A</span><span class="w"> </span><span class="mo">04</span><span class="w"> </span><span class="mi">14</span><span class="w"> </span><span class="mi">16</span><span class="w"> </span><span class="mi">09</span><span class="w"> </span><span class="mi">16</span><span class="w"> </span><span class="n">B8</span><span class="w"> </span><span class="n">E1</span><span class="w"> </span><span class="mi">10</span><span class="w"> </span><span class="mo">06</span><span class="w"> </span><span class="n">A4</span><span class="w"> </span><span class="n">F9</span><span class="w"> </span><span class="mi">20</span><span class="w"> </span><span class="mo">00</span>
+<span class="n">B0</span><span class="w"> </span><span class="n">E1</span><span class="w"> </span><span class="mi">10</span><span class="w"> </span><span class="mo">04</span><span class="w"> </span><span class="mo">00</span><span class="w"> </span><span class="mi">5</span><span class="n">D</span><span class="w"> </span><span class="n">AA</span><span class="w"> </span><span class="n">E0</span><span class="w"> </span><span class="mi">10</span><span class="w"> </span><span class="mo">00</span><span class="w"> </span><span class="mi">16</span><span class="w"> </span><span class="mf">3F</span><span class="w"> </span><span class="n">C6</span><span class="w"> </span><span class="mi">21</span><span class="w"> </span><span class="mi">0</span><span class="n">A</span><span class="w"> </span><span class="n">E9</span>
+
+<span class="o">--</span><span class="n">r</span><span class="o">---</span>
+
+<span class="n">E2</span><span class="w"> </span><span class="mo">01</span><span class="w"> </span><span class="n">BF</span><span class="w"> </span><span class="n">EA</span><span class="w"> </span><span class="mi">28</span><span class="w"> </span><span class="n">E8</span><span class="w"> </span><span class="mi">40</span><span class="w"> </span><span class="mi">28</span><span class="w"> </span><span class="mi">40</span><span class="w"> </span><span class="n">EA</span><span class="w"> </span><span class="mi">5</span><span class="n">A</span><span class="w"> </span><span class="mo">00</span><span class="w"> </span><span class="mi">40</span><span class="w"> </span><span class="n">E0</span><span class="w"> </span><span class="mo">04</span><span class="w"> </span><span class="mo">02</span>
+<span class="n">D8</span><span class="w"> </span><span class="n">EE</span><span class="w"> </span><span class="n">C0</span><span class="w"> </span><span class="mo">00</span><span class="w"> </span><span class="mi">80</span><span class="w"> </span><span class="mi">5</span><span class="n">E</span><span class="w"> </span><span class="mi">86</span><span class="w"> </span><span class="mi">14</span><span class="w"> </span><span class="mi">45</span><span class="w"> </span><span class="n">E0</span><span class="w"> </span><span class="mi">7</span><span class="n">C</span><span class="w"> </span><span class="mo">01</span><span class="w"> </span><span class="mi">80</span><span class="w"> </span><span class="n">EA</span><span class="w"> </span><span class="n">A9</span><span class="w"> </span><span class="mi">19</span>
+<span class="mi">80</span><span class="w"> </span><span class="n">EA</span><span class="w"> </span><span class="mi">28</span><span class="w"> </span><span class="mi">2</span><span class="n">E</span><span class="w"> </span><span class="mo">04</span><span class="w"> </span><span class="mi">16</span><span class="w"> </span><span class="mo">00</span><span class="w"> </span><span class="n">E1</span><span class="w"> </span><span class="mi">32</span><span class="w"> </span><span class="mi">82</span><span class="w"> </span><span class="mi">41</span><span class="w"> </span><span class="mi">16</span><span class="w"> </span><span class="n">BF</span><span class="w"> </span><span class="n">EA</span><span class="w"> </span><span class="n">F0</span><span class="w"> </span><span class="n">E6</span>
+<span class="n">D8</span><span class="w"> </span><span class="n">ED</span><span class="w"> </span><span class="n">C8</span><span class="w"> </span><span class="mo">05</span><span class="w"> </span><span class="mo">00</span><span class="w"> </span><span class="n">E9</span><span class="w"> </span><span class="mo">06</span><span class="w"> </span><span class="mi">40</span><span class="w"> </span><span class="n">C7</span><span class="w"> </span><span class="mi">21</span><span class="w"> </span><span class="mi">70</span><span class="w"> </span><span class="mi">17</span><span class="w"> </span><span class="mi">46</span><span class="w"> </span><span class="mi">20</span><span class="w"> </span><span class="mi">80</span><span class="w"> </span><span class="n">F9</span>
+
+<span class="mi">0</span><span class="o">---</span><span class="n">DEBUG_MSG</span><span class="w"> </span><span class="mh">0x04100000</span>
+<span class="n">DSPCON</span><span class="w"> </span><span class="mh">0x7FF23100</span>
+<span class="n">EMU_CON</span><span class="w"> </span><span class="mh">0x0000000F</span>
+<span class="n">EMU_MSG</span><span class="w"> </span><span class="mh">0x00000000</span>
+<span class="n">PRP_MMU_MSG</span><span class="w"> </span><span class="mh">0x00000000</span>
+<span class="n">LSB_MMU_MSG_CH</span><span class="w"> </span><span class="mh">0x00000001</span>
+<span class="n">PRP_WR_LIMIT_MSG</span><span class="w"> </span><span class="mh">0x00000000</span>
+<span class="n">LSB_WR_LIMIT_CH</span><span class="w"> </span><span class="mh">0x00000000</span>
+<span class="n">PRP_SRM_INV_MSG</span><span class="w"> </span><span class="mh">0x00000800</span>
+<span class="n">LSB_SRM_INV_CH</span><span class="w"> </span><span class="mh">0x00000000</span><span class="w"> </span><span class="mh">0x01E38840</span><span class="w"> </span><span class="mh">0x0001596B</span><span class="w"> </span><span class="mh">0x00000F00</span><span class="w"> </span><span class="mh">0x00000000</span><span class="w"> </span><span class="mh">0x00000000</span>
+<span class="nl">ZZcurr_task</span><span class="p">:</span><span class="n">app_core</span>
+<span class="nl">sem_rets</span><span class="p">:</span><span class="w"> </span><span class="mh">0x01E0DC5A</span>
+<span class="nl">mutex_rets</span><span class="p">:</span><span class="w"> </span><span class="mh">0x00000000</span>
+<span class="n">debug</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">peripheral_access_reserved_address</span>
+<span class="n">debug</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">cpu_write_reserved_address</span>
+<span class="mi">0</span><span class="o">=</span><span class="mh">0x00000000</span>
+<span class="mi">1</span><span class="o">=</span><span class="mh">0x00000000</span>
+<span class="mi">2</span><span class="o">=</span><span class="mh">0x00000000</span>
+<span class="mi">3</span><span class="o">=</span><span class="mh">0x00000000</span>
+<span class="mi">4</span><span class="o">=</span><span class="mh">0x00005A00</span>
+<span class="mi">5</span><span class="o">=</span><span class="mh">0x0000017C</span>
+<span class="mi">6</span><span class="o">=</span><span class="mh">0x00000000</span>
+<span class="mi">7</span><span class="o">=</span><span class="mh">0x00000000</span>
+<span class="mi">8</span><span class="o">=</span><span class="mh">0x01E1ABF0</span>
+<span class="mi">9</span><span class="o">=</span><span class="mh">0x01E1EC00</span>
+<span class="n">A</span><span class="o">=</span><span class="mh">0x00012A9C</span>
+<span class="n">B</span><span class="o">=</span><span class="mh">0x0070000F</span>
+<span class="n">C</span><span class="o">=</span><span class="mh">0x00013050</span>
+<span class="n">D</span><span class="o">=</span><span class="mh">0x10F3D121</span>
+<span class="n">E</span><span class="o">=</span><span class="mh">0xDB55F7E2</span>
+<span class="n">F</span><span class="o">=</span><span class="mh">0xCBA1E4FE</span>
+</pre></div>
+</div>
+</div>
+<p>当系统异常被触发之后，会进入系统异常函数，在异常异常函数会输出系统异常信息，用户可以根据上述信息进行分析，可在 <a class="reference internal" href="#chip-exception-table"><span class="std std-ref">各系列异常信息列表</span></a> 查询相关异常原因。</p>
+</section>
+<section id="chip-exception-table">
+<span id="id10"></span><h3><span class="section-number">5.1.2.2. </span>各系列异常信息列表<a class="headerlink" href="#chip-exception-table" title="Permalink to this heading"></a></h3>
+<span id="exception-table-v1"></span><table class="docutils align-center" id="id29">
+<caption><span class="caption-text">异常信息列表V1(适用AC635N, AC636N)</span><a class="headerlink" href="#id29" title="Permalink to this table"></a></caption>
+<tbody>
+<tr class="row-odd"><td><p><strong>异常信息</strong></p></td>
+<td><p><strong>异常描述</strong></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#misalign-err-case"><span class="std std-ref">misalign_err</span></a></p></td>
+<td><p>内存非对齐异常访问</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#illegal-err-case"><span class="std std-ref">illeg_err</span></a></p></td>
+<td><p>非法指令异常</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#stack-ov-err-case"><span class="std std-ref">stack_overflow_err</span></a></p></td>
+<td><p>堆栈溢出异常</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#pc-limit-err-case"><span class="std std-ref">cpu_execute_over_limit</span></a></p></td>
+<td><p>程序跑飞异常</p></td>
+</tr>
+<tr class="row-even"><td><p>fpu_ine_err</p></td>
+<td><p>浮点不精确异常</p></td>
+</tr>
+<tr class="row-odd"><td><p>fpu_huge_err</p></td>
+<td><p>浮点上溢出异常</p></td>
+</tr>
+<tr class="row-even"><td><p>fpu_tiny</p></td>
+<td><p>浮点下溢出异常</p></td>
+</tr>
+<tr class="row-odd"><td><p>fpu_inf_err</p></td>
+<td><p>浮点无穷大异常</p></td>
+</tr>
+<tr class="row-even"><td><p>fpu_inv_err</p></td>
+<td><p>浮点NaN异常</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#mpu-err-case"><span class="std std-ref">peripheral_write_data_over_limit</span></a></p></td>
+<td><p>设备(CPU/外设)写地址超出权限范围</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#watchdog-err-case"><span class="std std-ref">watchdog time out</span></a></p></td>
+<td><p>看门狗超时异常</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#mmu-err-case"><span class="std std-ref">peripheral_access_mmu_error</span></a></p></td>
+<td><p>设备(CPU/外设)写了没有被映射的mmu虚拟空间</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#mpu-err-case"><span class="std std-ref">cpu_write_data_over_limit</span></a></p></td>
+<td><p>CPU写地址超出权限范围</p></td>
+</tr>
+<tr class="row-odd"><td><p>peripheral_read_external_memory_when_cache_disable</p></td>
+<td><p>Cache被关闭时设备(CPU/外设)读外存异常</p></td>
+</tr>
+<tr class="row-even"><td><p>peripheral_write_external_memory_when_cache_disable</p></td>
+<td><p>Cache被关闭时设备(CPU/外设)写外存异常</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#hmem-err-case"><span class="std std-ref">peripheral_access_reserved_address</span></a></p></td>
+<td><p>设备(CPU/外设)访问空白地址异常</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#pc-limit-err-case"><span class="std std-ref">cpu_instruction_fetch_from_reserved_address</span></a></p></td>
+<td><p>CPU在 <a class="reference internal" href="#term-0"><span class="xref std std-term">空白地址</span></a> 取指令异常</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#hmem-err-case"><span class="std std-ref">cpu_read_reserved_address</span></a></p></td>
+<td><p>CPU读 <a class="reference internal" href="#term-0"><span class="xref std std-term">空白地址</span></a> 异常</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#hmem-err-case"><span class="std std-ref">cpu_write_reserved_address</span></a></p></td>
+<td><p>CPU写 <a class="reference internal" href="#term-0"><span class="xref std std-term">空白地址</span></a> 异常</p></td>
+</tr>
+<tr class="row-odd"><td><p>access_sbcRam_is_not_sbc</p></td>
+<td><p>sbc设备内部RAM被其他设备访问异常</p></td>
+</tr>
+<tr class="row-even"><td><p>access_IcacheRam_or_DcacheRam</p></td>
+<td><p>Icache/Dcache Ram不可直接访问异常</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#mmu-err-case"><span class="std std-ref">prp wr mmu err msg : CPU/USB/…</span></a></p></td>
+<td><p>CPU/USB/其他设备访问了没有被映射的mmu虚拟空间(具体设备请看 <a class="reference internal" href="#prp-table-v1"><span class="std std-ref">PRP设备列表V1</span></a>)</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#mpu-err-case"><span class="std std-ref">prp wr limit err msg : CPU/USB/…</span></a></p></td>
+<td><p>CPU/USB/其他设备设备访问了超出权限范围的地址(具体设备请看 <a class="reference internal" href="#prp-table-v1"><span class="std std-ref">PRP设备列表V1</span></a>)</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#mmu-err-case"><span class="std std-ref">lsb wr mmu err msg : UART0_RD/…</span></a></p></td>
+<td><p>LSB设备访问了没有被映射的mmu虚拟空间(具体设备请看 <a class="reference internal" href="#prp-table-v1"><span class="std std-ref">PRP设备列表V1</span></a>)</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#mpu-err-case"><span class="std std-ref">lsb wr limit err msg : UART0_RD/…</span></a></p></td>
+<td><p>LSB设备设备访问了超出权限范围的地址(具体设备请看 <a class="reference internal" href="#prp-table-v1"><span class="std std-ref">PRP设备列表V1</span></a>)</p></td>
+</tr>
+</tbody>
+</table>
+<span id="prp-table-v1"></span><table class="docutils align-center" id="id30">
+<caption><span class="caption-text">异常信息列表V1(适用AC635N, AC636N)</span><a class="headerlink" href="#id30" title="Permalink to this table"></a></caption>
+<tbody>
+<tr class="row-odd"><td><p><strong>设备名称</strong></p></td>
+<td><p><strong>设备描述</strong></p></td>
+</tr>
+<tr class="row-even"><td><p>USB</p></td>
+<td><p>USB设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>DCP_WR</p></td>
+<td><p>dma_copy写设备</p></td>
+</tr>
+<tr class="row-even"><td><p>DCP_RD</p></td>
+<td><p>dma_copy读设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>LSB_LG0</p></td>
+<td><p>/</p></td>
+</tr>
+<tr class="row-even"><td><p>LSB_LG1</p></td>
+<td><p>/</p></td>
+</tr>
+<tr class="row-odd"><td><p>FM</p></td>
+<td><p>FM设备</p></td>
+</tr>
+<tr class="row-even"><td><p>BT</p></td>
+<td><p>BT设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>FFT</p></td>
+<td><p>FFT设备</p></td>
+</tr>
+<tr class="row-even"><td><p>EQ</p></td>
+<td><p>EQ设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>FIR</p></td>
+<td><p>FIR(SRC)设备</p></td>
+</tr>
+<tr class="row-even"><td><p>CPU_WR</p></td>
+<td><p>CPU写设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>CPU_RD</p></td>
+<td><p>CPU读设备</p></td>
+</tr>
+<tr class="row-even"><td><p>CPU_IF</p></td>
+<td><p>CPU取指令设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>ALNKn</p></td>
+<td><p>Audio Link设备</p></td>
+</tr>
+<tr class="row-even"><td><p>AUDIO</p></td>
+<td><p>Audio设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>SPDIF_I</p></td>
+<td><p>SPDIF_I设备</p></td>
+</tr>
+<tr class="row-even"><td><p>SPDIF_D</p></td>
+<td><p>SPDIF_D设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>SBC</p></td>
+<td><p>SBC设备</p></td>
+</tr>
+<tr class="row-even"><td><p>SD0_C</p></td>
+<td><p>SD设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>SD0_D</p></td>
+<td><p>SD设备</p></td>
+</tr>
+<tr class="row-even"><td><p>SPI0/1/2</p></td>
+<td><p>SPI0/1/2设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART0/1/2_WR</p></td>
+<td><p>UART 0/1/2写设备</p></td>
+</tr>
+<tr class="row-even"><td><p>UART0/1/2_RD</p></td>
+<td><p>UART 0/1/2读设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>CTMU</p></td>
+<td><p>CTMU触摸设备</p></td>
+</tr>
+<tr class="row-even"><td><p>PLNK</p></td>
+<td><p>PDM LINK设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>PAP</p></td>
+<td><p>PAP设备</p></td>
+</tr>
+</tbody>
+</table>
+<span id="exception-table-v2"></span><table class="docutils align-center" id="id31">
+<caption><span class="caption-text">异常信息列表V2(适用AC630N, AC631N, AC632N, AC637N, AC638N, AW33N)</span><a class="headerlink" href="#id31" title="Permalink to this table"></a></caption>
+<tbody>
+<tr class="row-odd"><td><p><strong>异常信息</strong></p></td>
+<td><p><strong>异常描述</strong></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#misalign-err-case"><span class="std std-ref">misalign_err</span></a></p></td>
+<td><p>内存非对齐异常访问</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#illegal-err-case"><span class="std std-ref">illegal_err</span></a></p></td>
+<td><p>非法指令异常</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#div0-err-case"><span class="std std-ref">div0_err</span></a></p></td>
+<td><p>除0异常</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#stack-ov-err-case"><span class="std std-ref">stack overflow err</span></a></p></td>
+<td><p>堆栈溢出异常</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#pc-limit-err-case"><span class="std std-ref">pc_limit</span></a></p></td>
+<td><p>程序跑飞异常</p></td>
+</tr>
+<tr class="row-odd"><td><p>fpu_ine_err</p></td>
+<td><p>浮点不精确异常</p></td>
+</tr>
+<tr class="row-even"><td><p>fpu_huge_err</p></td>
+<td><p>浮点上溢出异常</p></td>
+</tr>
+<tr class="row-odd"><td><p>fpu_tiny</p></td>
+<td><p>浮点下溢出异常</p></td>
+</tr>
+<tr class="row-even"><td><p>fpu_inf_err</p></td>
+<td><p>浮点无穷大异常</p></td>
+</tr>
+<tr class="row-odd"><td><p>fpu_inv_err</p></td>
+<td><p>浮点NaN异常</p></td>
+</tr>
+<tr class="row-even"><td><p>icache excption</p></td>
+<td><p>icache异常</p></td>
+</tr>
+<tr class="row-odd"><td><p>dcache excption</p></td>
+<td><p>dcache异常</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#hmem-err-case"><span class="std std-ref">xxx access hmem excption</span></a> &lt;at dev: xxx&gt;</p></td>
+<td><p>xxx设备访问了 <a class="reference internal" href="#term-0"><span class="xref std std-term">空白地址</span></a> 或者mmu tlb保护空间(具体设备请看 <a class="reference internal" href="#prp-table-v2"><span class="std std-ref">PRP设备列表V2</span></a>)</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#mmu-err-case"><span class="std std-ref">xxx mmu excption</span></a> &lt;at dev: xxx&gt;</p></td>
+<td><p>xxx设备访问了没有被映射的mmu虚拟空间(具体设备请看 <a class="reference internal" href="#prp-table-v2"><span class="std std-ref">PRP设备列表V2</span></a>)</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#hmem-err-case"><span class="std std-ref">csfr_write invalid</span></a> &lt;at dev: xxx&gt;</p></td>
+<td><p>xxx设备写到csfr <a class="reference internal" href="#term-0"><span class="xref std std-term">空白地址</span></a> (具体设备请看 <a class="reference internal" href="#prp-table-v2"><span class="std std-ref">PRP设备列表V2</span></a>)</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#hmem-err-case"><span class="std std-ref">csfr_read invalid</span></a> &lt;at dev: xxx&gt;</p></td>
+<td><p>xxx某个设备读到csfr <a class="reference internal" href="#term-0"><span class="xref std std-term">空白地址</span></a> (具体设备请看 <a class="reference internal" href="#prp-table-v2"><span class="std std-ref">PRP设备列表V2</span></a>)</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#mpu-err-case"><span class="std std-ref">mpu_err</span></a> &lt;at dev: xxx&gt;</p></td>
+<td><p>某个设备访问到mpu保护区</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#hmem-err-case"><span class="std std-ref">cpu write hsb sfr reserved memory</span></a></p></td>
+<td><p>CPU写到高速设备sfr <a class="reference internal" href="#term-0"><span class="xref std std-term">空白地址</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#hmem-err-case"><span class="std std-ref">cpu read hsb sfr reserved memory</span></a></p></td>
+<td><p>CPU读到高速设备sfr <a class="reference internal" href="#term-0"><span class="xref std std-term">空白地址</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#hmem-err-case"><span class="std std-ref">cpu write axi reserved memory</span></a></p></td>
+<td><p>CPU写到axi <a class="reference internal" href="#term-0"><span class="xref std std-term">空白地址</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#hmem-err-case"><span class="std std-ref">cpu read axi reserved memory</span></a></p></td>
+<td><p>CPU读到axi <a class="reference internal" href="#term-0"><span class="xref std std-term">空白地址</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#watchdog-err-case"><span class="std std-ref">watchdog time out</span></a></p></td>
+<td><p>看门狗超时异常</p></td>
+</tr>
+<tr class="row-even"><td><p>sbc ram access error &lt;at dev: xxx&gt;</p></td>
+<td><p>sbc设备内部ram被其他设备访问异常 (具体设备请看 <a class="reference internal" href="#prp-table-v2"><span class="std std-ref">PRP设备列表V2</span></a>)</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="#hmem-err-case"><span class="std std-ref">cpu write lsb sfr reserved memory</span></a></p></td>
+<td><p>CPU写到低速设备sfr <a class="reference internal" href="#term-0"><span class="xref std std-term">空白地址</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="#hmem-err-case"><span class="std std-ref">cpu read lsb sfr reserved memory</span></a></p></td>
+<td><p>CPU读到低速设备sfr <a class="reference internal" href="#term-0"><span class="xref std std-term">空白地址</span></a></p></td>
+</tr>
+</tbody>
+</table>
+<span id="prp-table-v2"></span><table class="docutils align-center" id="id32">
+<caption><span class="caption-text">异常信息列表V2(适用AC630N, AC631N, AC632N, AC637N, AC638N, AW33N)</span><a class="headerlink" href="#id32" title="Permalink to this table"></a></caption>
+<tbody>
+<tr class="row-odd"><td><p><strong>设备名称</strong></p></td>
+<td><p><strong>设备描述</strong></p></td>
+</tr>
+<tr class="row-even"><td><p>sdtap access/DBG_SDTAP</p></td>
+<td><p>SDTAP设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>lg0 access</p></td>
+<td><p>/</p></td>
+</tr>
+<tr class="row-even"><td><p>axi read</p></td>
+<td><p>AXI总线读设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>axi write</p></td>
+<td><p>AXI总线写设备</p></td>
+</tr>
+<tr class="row-even"><td><p>bt access/DBG_BT</p></td>
+<td><p>蓝牙设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>fft access/DBG_FFT</p></td>
+<td><p>FFT设备</p></td>
+</tr>
+<tr class="row-even"><td><p>eq access/DBG_EQ</p></td>
+<td><p>EQ设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>fir access/DBG_FIR</p></td>
+<td><p>FIR(SRC)设备</p></td>
+</tr>
+<tr class="row-even"><td><p>cpu0 write/DBG_CPU0_WR</p></td>
+<td><p>CPU0写设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>cpu0 read/DBG_CPU0_RD</p></td>
+<td><p>CPU0读设备</p></td>
+</tr>
+<tr class="row-even"><td><p>cpu0 instruction fetch/DBG_CPU0_IF</p></td>
+<td><p>CPU0取指令设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>DBG_USB</p></td>
+<td><p>USB设备</p></td>
+</tr>
+<tr class="row-even"><td><p>DBG_FM</p></td>
+<td><p>FM设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>DBG_CTM</p></td>
+<td><p>CTM设备</p></td>
+</tr>
+<tr class="row-even"><td><p>DBG_UART0/1/2R</p></td>
+<td><p>UART0/1/2读设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>DBG_UART0/1/2W</p></td>
+<td><p>UART0/1/2写设备</p></td>
+</tr>
+<tr class="row-even"><td><p>DBG_SPI0/1/2</p></td>
+<td><p>SPI0/1/2设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>DBG_SD0/1</p></td>
+<td><p>SD0/1设备</p></td>
+</tr>
+<tr class="row-even"><td><p>DBG_AES</p></td>
+<td><p>AES设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>DBG_AAC</p></td>
+<td><p>AAC设备</p></td>
+</tr>
+<tr class="row-even"><td><p>DBG_SBC</p></td>
+<td><p>SBC设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>DBG_PLNK</p></td>
+<td><p>PDM LNK设备</p></td>
+</tr>
+<tr class="row-even"><td><p>DBG_PAP</p></td>
+<td><p>PAP设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>DBG_ISP</p></td>
+<td><p>ISP设备</p></td>
+</tr>
+<tr class="row-even"><td><p>DBG_SPIIF_D</p></td>
+<td><p>SPIIF_D设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>DBG_SPIIF_I</p></td>
+<td><p>SPIIF_I设备</p></td>
+</tr>
+<tr class="row-even"><td><p>DBG_AUDIO</p></td>
+<td><p>AUDIO设备</p></td>
+</tr>
+<tr class="row-odd"><td><p>DBG_ALIN0/1</p></td>
+<td><p>Audio LINK0/1设备</p></td>
+</tr>
+<tr class="row-even"><td><p>DBG_AXI_M0-MF</p></td>
+<td><p>AXI总线设备0~F</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="id11">
+<h3><span class="section-number">5.1.2.3. </span>异常位置定位方法<a class="headerlink" href="#id11" title="Permalink to this heading"></a></h3>
+<p>在 <a class="reference internal" href="#exception-demo-log"><span class="std std-ref">异常消息示例</span></a> 中，利用 <a class="reference internal" href="#chip-exception-table"><span class="std std-ref">异常信息列表</span></a> 查询到异常原因后，可以使用异常信息中使用 <code class="docutils literal notranslate"><span class="pre">PC</span> <span class="pre">Trace</span></code> 和 <code class="docutils literal notranslate"><span class="pre">reti</span></code> 的信息，分析异常位置，分析示例如下：</p>
+<p>分析需要的用到相关文件有：</p>
+<ul class="simple">
+<li><p>ELF文件(<strong>sdk.elf</strong>)：编译器自动生成，该文件是一个 <strong>二进制</strong> 文件。</p></li>
+<li><p>反汇编文件(<strong>sdk.lst</strong>)：由sdk.elf文件经过工具转换生成，检查后处理脚本：<code class="file docutils literal notranslate"><span class="pre">sdk/cpu/xxx/tools/download.bat</span></code> / <code class="file docutils literal notranslate"><span class="pre">sdk/cpu/xxx/tools/download.c</span></code> ，是否使用如下命令行命令</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="o">%</span><span class="n">OBJDUMP</span><span class="o">%</span><span class="w"> </span><span class="o">-</span><span class="n">D</span><span class="w"> </span><span class="o">-</span><span class="n">address</span><span class="o">-</span><span class="n">mask</span><span class="o">=</span><span class="mh">0x1ffffff</span><span class="w"> </span><span class="o">-</span><span class="n">print</span><span class="o">-</span><span class="n">dbg</span><span class="w"> </span><span class="o">%</span><span class="n">ELFFILE</span><span class="o">%</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">sdk</span><span class="p">.</span><span class="n">lst</span>
+</pre></div>
+</div>
+<p>该文件记录芯片运行指令信息，部分内容截取如下：</p>
+<div class="literal-block-wrapper docutils container" id="sdk-lst">
+<div class="code-block-caption"><span class="caption-text">sdk.lst文件内容</span><a class="headerlink" href="#sdk-lst" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span>main:
+ 1e0e6c4:    77 04                  [--sp] = {rets, r7-r4}                    ## init.c:204:0
+ 1e0e6c6:    80 ea eb 4a            call 38358 &lt;wdt_close : 1e17ca0 &gt;                         ## init.c:205:5
+ 1e0e6ca:    98 ea 4b 4b            call 3184278 &lt;os_init : 117d64 &gt;                          ## init.c:207:5
+ 1e0e6ce:    c6 ff 50 30 01 00      r6 = 77904 &lt;gatt_client_conn_handle : 13050 &gt;                     ## init.c:207:5
+ 1e0e6d4:    50 ee 6c 0d            r0 = b[r6+220] (u)                        ## init.c:207:5
+ 1e0e6d8:    c4 ff 30 ac e1 01      r4 = 31566896 &lt;hid_information+0x10 : 1e1ac30 &gt;                   ## init.c:207:5
+</pre></div>
+</div>
+</div>
+<p>内容主要有4列：</p>
+<table class="docutils align-center" id="id33">
+<caption><span class="caption-text">sdk.lst文件格式</span><a class="headerlink" href="#id33" title="Permalink to this table"></a></caption>
+<tbody>
+<tr class="row-odd"><td><p>描述</p></td>
+<td><p><strong>示例内容</strong></p></td>
+<td><p><strong>说明</strong></p></td>
+</tr>
+<tr class="row-even"><td><p>第1列</p></td>
+<td><p>1e0e6c6:</p></td>
+<td><p>指令运行地址</p></td>
+</tr>
+<tr class="row-odd"><td><p>第2列</p></td>
+<td><p>80 ea eb 4a</p></td>
+<td><p>指令机器码</p></td>
+</tr>
+<tr class="row-even"><td><p>第3列</p></td>
+<td><p>call 38358 &lt;wdt_close : 1e17ca0 &gt;</p></td>
+<td><p>机器码反汇编的汇编代码</p></td>
+</tr>
+<tr class="row-odd"><td><p>第4列</p></td>
+<td><p>## init.c:205:5</p></td>
+<td><p>该指令来自的源文件:行数:列数</p></td>
+</tr>
+</tbody>
+</table>
+<p>在目录 <code class="file docutils literal notranslate"><span class="pre">sdk/cpu/xxx/tools</span></code> 准备好上述文件后，就可以对照 <a class="reference internal" href="#exception-demo-log"><span class="std std-ref">异常信息示例</span></a> 的信息，分析一般的步骤如下：</p>
+<ol class="arabic simple">
+<li><p>先浏览异常信息的debug err msg获取有用信息，初步定位异常原因，如 <a class="reference internal" href="#exception-demo-log"><span class="std std-ref">异常信息示例</span></a> 示例中描述了 <code class="docutils literal notranslate"><span class="pre">peripheral_access_reserved_address</span></code> 和 <code class="docutils literal notranslate"><span class="pre">cpu_write_reserved_address</span></code> ，可知初步定位到是外设或者CPU访问了非法地址。</p></li>
+<li><p>根据 <a class="reference internal" href="#exception-demo-log"><span class="std std-ref">异常信息示例</span></a> 中的 <code class="docutils literal notranslate"><span class="pre">CPU</span> <span class="pre">trace</span></code> 以及 <code class="docutils literal notranslate"><span class="pre">reti</span></code> ，该值表示在意义为：</p></li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<ul class="simple">
+<li><p>CPU trace：系统进系统前CPU PC的跳转轨迹，跳转指遇到goto，call，rets，reti等非顺序执行的指令。</p></li>
+<li><p>reti：指系统进异常中断函数前执行最后一个指令的位置，注：reti所在位置的指令未被执行。</p></li>
+</ul>
+</div>
+<p>举例分析 <a class="reference internal" href="#exception-demo-log"><span class="std std-ref">异常信息示例</span></a> 中的CPU轨迹：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="hll"><span class="n">CPU</span><span class="w"> </span><span class="n">trace</span><span class="o">:</span><span class="w"> </span><span class="mh">0x00014220</span><span class="w"> </span><span class="o">--&gt;</span><span class="mh">0x01E0C2F8</span><span class="w"> </span><span class="o">--&gt;</span><span class="mh">0x01E0F252</span><span class="w"> </span><span class="o">--&gt;</span><span class="mh">0x01E125BE</span>
+</span><span class="hll"><span class="nl">reti</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="mh">0x01E125BE</span>
+</span></pre></div>
+</div>
+<p>CPU最后执行的位置是0x01E125BE，在sdk.lst文件找到该地址的地方，内容如下：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span>wdt_clear:
+ 1e125ba:    50 20                  r0 = 64                   ## wdt.c:56:0
+ 1e125bc:    f7 9a                  goto -12 &lt;wdt_or_con : 1e125b2 &gt;                          ## wdt.c:57:5
+
+
+clr_wdt:
+<span class="hll"> 1e125be:    f7 9d                  goto -6 &lt;wdt_clear : 1e125ba &gt;                    ## wdt.c:61:0
+</span></pre></div>
+</div>
+<p>可知0x01E125BE地址为clr_wdt函数的入口地址，该指令未执行，说明该指令为CPU进异常前被打断的位置，可以看到CPU Trace的最后一次跳转也是该位置，说明软件流程在调用clr_wdt这个函数前就发生了异常，再查看地址0x01E125BE的上一级为0x01E0F252，在sdk.lst文件找到该地址的地方:</p>
+<div class="literal-block-wrapper docutils container" id="id12">
+<div class="code-block-caption"><span class="caption-text">sdk.lst</span><a class="headerlink" href="#id12" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="linenos">24271</span> 1e0f248:    c0 ff 10 1d e2 01      r0 = 31595792 &lt;hogp_profile_data+0x40B : 1e21d10 &gt;                        ## E:\001_SVN_DIR\004_BD29\sdk_release\AC630N_bt_data_transfer_sdk_release_v2.2.1\sdk\apps\hid\app_main.c:143:5
+<span class="linenos">24272</span> 1e0f24e:    bf ea 28 e8            call -12208 &lt;puts : 1e0c2a2 &gt;                     ## E:\001_SVN_DIR\004_BD29\sdk_release\AC630N_bt_data_transfer_sdk_release_v2.2.1\sdk\apps\hid\app_main.c:143:5
+<span class="hll"><span class="linenos">24273</span> 1e0f252:    40 28                  r0 = 8                    ## E:\001_SVN_DIR\004_BD29\sdk_release\AC630N_bt_data_transfer_sdk_release_v2.2.1\sdk\apps\hid\app_main.c:131:12
+</span><span class="linenos">24274</span> 1e0f254:    40 ea 5a 00            [r0+0] = 0x5A                     ## E:\001_SVN_DIR\004_BD29\sdk_release\AC630N_bt_data_transfer_sdk_release_v2.2.1\sdk\apps\hid\app_main.c:131:12
+<span class="linenos">24275</span> 1e0f258:    40 e0 04 02            r0 = 516 &lt;BTCTLER_CL_BSS_SIZE+0x8 : 204 &gt;                         ## E:\001_SVN_DIR\004_BD29\sdk_release\AC630N_bt_data_transfer_sdk_release_v2.2.1\sdk\cpu\br25\charge.c:159:20
+<span class="linenos">24276</span> 1e0f25c:    d8 ee c0 00            r0 = b[r12+r0] (u)                        ## E:\001_SVN_DIR\004_BD29\sdk_release\AC630N_bt_data_transfer_sdk_release_v2.2.1\sdk\cpu\br25\charge.c:159:20
+<span class="linenos">24277</span> 1e0f260:    80 5e                  if (r0 != 0) goto 60 &lt;app_task_init+0x7EC : 1e0f29e &gt;                     ## E:\001_SVN_DIR\004_BD29\sdk_release\AC630N_bt_data_transfer_sdk_release_v2.2.1\sdk\cpu\br25\charge.c:159:20
+<span class="linenos">24278</span> 1e0f262:    86 14                  r7_r6 = 0
+<span class="linenos">24279</span> 1e0f264:    45 e0 7c 01            r5 = 380 &lt;BTCTLER_LE_CONTROLLER_DATA_SIZE+0xAA : 17c &gt;
+<span class="linenos">24280</span> 1e0f268:    80 ea a9 19            call 13138 &lt;clr_wdt : 1e125be &gt;                   ## E:\001_SVN_DIR\004_BD29\sdk_release\AC630N_bt_data_transfer_sdk_release_v2.2.1\sdk\apps\hid\modules\power\app_power_manage.c:337:9
+<span class="linenos">24281</span> 1e0f26c:    80 ea 28 2e            call 23632 &lt;get_vbat_level : 1e14ec0 &gt;                    ## E:\001_SVN_DIR\004_BD29\sdk_release\AC630N_bt_data_transfer_sdk_release_v2.2.1\sdk\apps\hid\modules\power\app_power_manage.c:338:15
+<span class="linenos">24282</span>
+<span class="linenos">24283</span> ......
+<span class="linenos">24284</span>
+<span class="linenos">24285</span>1e0f29a:    80 fc e5 15             if (r0 &lt;= 10) goto -54 &lt;app_task_init+0x7B6 : 1e0f268 &gt;
+<span class="linenos">24286</span>1e0f29e:    80 ea ad 47             call 36698 &lt;vbat_check_init : 1e181fc &gt;
+<span class="linenos">24287</span>1e0f2a2:    40 20                   r0 = 0                    ## E:\001_SVN_DIR\004_BD29\sdk_release\AC630N_bt_data_transfer_sdk_release_v2.2.1\sdk\apps\hid\app_main.c:172:5
+</pre></div>
+</div>
+</div>
+<p>这个0x01E0F252地址是调用了puts函数返回后得到的地址，从这个地址0x01E0F252开始顺序执行到0x1e0f268地址然后调用了clr_wdt(位于0x1e125be)函数，因此PC Trace会存在0x01E125BE这个跳转地址，根据文件路径信息查看源文件代码：</p>
+<div class="literal-block-wrapper docutils container" id="app-main-c">
+<div class="code-block-caption"><span class="caption-text">app_main.c</span><a class="headerlink" href="#app-main-c" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="linenos">127</span><span class="kt">void</span><span class="w"> </span><span class="nf">exception_trigger</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="linenos">128</span><span class="p">{</span>
+<span class="linenos">129</span><span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="o">*</span><span class="n">ptr</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nb">NULL</span><span class="p">;</span>
+<span class="linenos">130</span>
+<span class="linenos">131</span><span class="w">    </span><span class="n">ptr</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x5A</span><span class="p">;</span>
+<span class="linenos">132</span><span class="p">}</span>
+<span class="linenos">133</span>
+<span class="linenos">134</span><span class="kt">void</span><span class="w"> </span><span class="nf">app_main</span><span class="p">()</span>
+<span class="linenos">135</span><span class="p">{</span>
+<span class="linenos">136</span><span class="w">    </span><span class="k">struct</span><span class="w"> </span><span class="nc">intent</span><span class="w"> </span><span class="n">it</span><span class="p">;</span>
+<span class="linenos">137</span>
+<span class="linenos">138</span><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">UPDATE_SUPPORT_DEV_IS_NULL</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
+<span class="linenos">139</span><span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">update</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="linenos">140</span><span class="w">        </span><span class="n">update</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">update_result_deal</span><span class="p">();</span>
+<span class="linenos">141</span><span class="w">    </span><span class="p">}</span>
+<span class="linenos">142</span>
+<span class="linenos">143</span><span class="w">    </span><span class="n">printf</span><span class="p">(</span><span class="s">&quot;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;app_main...</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">);</span>
+<span class="linenos">144</span>
+<span class="hll"><span class="linenos">145</span><span class="w">    </span><span class="n">exception_trigger</span><span class="p">();</span>
+</span><span class="linenos">146</span>
+<span class="linenos">147</span><span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">get_charge_online_flag</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
+<span class="linenos">148</span><span class="cp">#if(TCFG_SYS_LVD_EN == 1)</span>
+<span class="linenos">149</span><span class="w">        </span><span class="n">vbat_check_init</span><span class="p">();</span>
+<span class="linenos">150</span><span class="cp">#endif</span>
+<span class="linenos">151</span><span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="linenos">152</span><span class="w">        </span><span class="n">check_power_on_voltage</span><span class="p">();</span>
+<span class="linenos">153</span><span class="w">    </span><span class="p">}</span>
+<span class="linenos">154</span>
+<span class="linenos">155</span><span class="w">    </span><span class="p">.....</span>
+<span class="linenos">156</span>
+<span class="linenos">157</span><span class="p">}</span>
+</pre></div>
+</div>
+</div>
+<div class="literal-block-wrapper docutils container" id="app-power-manage-c">
+<div class="code-block-caption"><span class="caption-text">app_power_manage.c</span><a class="headerlink" href="#app-power-manage-c" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="linenos">328</span><span class="kt">void</span><span class="w"> </span><span class="nf">check_power_on_voltage</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="linenos">329</span><span class="p">{</span>
+<span class="linenos">330</span><span class="cp">#if(TCFG_SYS_LVD_EN == 1)</span>
+<span class="linenos">331</span>
+<span class="linenos">332</span><span class="w">    </span><span class="n">u16</span><span class="w"> </span><span class="n">val</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="linenos">333</span><span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">normal_power_cnt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="linenos">334</span><span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">low_power_cnt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="linenos">335</span>
+<span class="linenos">336</span><span class="w">    </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="mi">1</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="linenos">337</span><span class="w">        </span><span class="n">clr_wdt</span><span class="p">();</span>
+<span class="linenos">338</span><span class="w">        </span><span class="n">val</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">get_vbat_level</span><span class="p">();</span>
+<span class="linenos">339</span><span class="w">        </span><span class="p">......</span>
+<span class="linenos">340</span><span class="w">        </span><span class="p">}</span>
+<span class="linenos">341</span><span class="p">}</span>
+</pre></div>
+</div>
+</div>
+<div class="literal-block-wrapper docutils container" id="charge-c">
+<div class="code-block-caption"><span class="caption-text">charge.c</span><a class="headerlink" href="#charge-c" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="linenos">157</span><span class="n">u8</span><span class="w"> </span><span class="nf">get_charge_online_flag</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="linenos">158</span><span class="p">{</span>
+<span class="linenos">159</span><span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">__this</span><span class="o">-&gt;</span><span class="n">charge_online_flag</span><span class="p">;</span>
+<span class="linenos">160</span><span class="p">}</span>
+</pre></div>
+</div>
+</div>
+<p>由汇编指令与原代码之间分析对应关系：</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#app-main-c"><span class="std std-ref">app_main.c</span></a> 的143行的 <code class="docutils literal notranslate"><span class="pre">printf</span></code> 函数调用对应 <a class="reference internal" href="#id12"><span class="std std-ref">sdk.lst</span></a> 的24272行 <code class="docutils literal notranslate"><span class="pre">puts</span></code> ，由于printf调用只打印了字符串，因此编译器将其优化为puts函数。</p></li>
+<li><p><a class="reference internal" href="#app-main-c"><span class="std std-ref">app_main.c</span></a> 的145行的 <code class="docutils literal notranslate"><span class="pre">exception_trigger</span></code> 函数调用对应 <a class="reference internal" href="#id12"><span class="std std-ref">sdk.lst</span></a> 的24273-24274行的指令 ，说明 <code class="docutils literal notranslate"><span class="pre">exception_trigger</span></code> 函数调用被 <strong>内联(inline)</strong> 了。</p></li>
+<li><p><a class="reference internal" href="#app-main-c"><span class="std std-ref">app_main.c</span></a> 的147行的 <code class="docutils literal notranslate"><span class="pre">get_charge_online_flag</span></code> 函数调用对应 <a class="reference internal" href="#id12"><span class="std std-ref">sdk.lst</span></a> 的24275-24276行的指令 ，说明 <code class="docutils literal notranslate"><span class="pre">get_charge_online_flag</span></code> 函数调用被 <strong>内联(inline)</strong> 了，<code class="docutils literal notranslate"><span class="pre">get_charge_online_flag</span></code> 函数原型对应 <a class="reference internal" href="#charge-c"><span class="std std-ref">charge.c</span></a> 文件的159行。</p></li>
+<li><p><a class="reference internal" href="#app-main-c"><span class="std std-ref">app_main.c</span></a> 的149行的 <code class="docutils literal notranslate"><span class="pre">vbat_check_init</span></code> 函数调用对应 <a class="reference internal" href="#id12"><span class="std std-ref">sdk.lst</span></a> 的24286行的指令。</p></li>
+<li><p><a class="reference internal" href="#app-main-c"><span class="std std-ref">app_main.c</span></a> 的152行的 <code class="docutils literal notranslate"><span class="pre">check_power_on_voltage</span></code> 函数调用对应 <a class="reference internal" href="#id12"><span class="std std-ref">sdk.lst</span></a> 的24278-24281行的指令 ，说明 <code class="docutils literal notranslate"><span class="pre">check_power_on_voltage</span></code> 函数调用被 <strong>内联(inline)</strong> 了，<code class="docutils literal notranslate"><span class="pre">check_power_on_voltage</span></code> 函数原型对应 <a class="reference internal" href="#app-power-manage-c"><span class="std std-ref">app_power_manage.c</span></a> 文件的332-338行。</p></li>
+</ul>
+<p>由CPU Trace的 <code class="docutils literal notranslate"><span class="pre">0x01E0F252</span> <span class="pre">--&gt;0x01E125BE</span></code> ，CPU从 <a class="reference internal" href="#id12"><span class="std std-ref">sdk.lst</span></a> 的24273行开始顺序执行，经过了24273-24279行指令，然后在24280行指令调用了call指令，发生了函数跳转，但还没跳转到0x1e125be的位置异常就相应了异常中断，可以对 <a class="reference internal" href="#id12"><span class="std std-ref">sdk.lst</span></a> 的24273-24279行的指令详细分析，由 <a class="reference internal" href="#exception-demo-log"><span class="std std-ref">异常信息示例</span></a> 中描述的 <code class="docutils literal notranslate"><span class="pre">cpu_write_reserved_address</span></code> ，说明该异常原因是由CPU写了一个非法地址的内存引起的，可以特别留意 <a class="reference internal" href="#id12"><span class="std std-ref">sdk.lst</span></a> 的24273-24279行的哪些指令是会写内存，可以看出24274行指令是写内存操作，内存地址是 <code class="docutils literal notranslate"><span class="pre">r0</span></code> 所指向的地址，而 <code class="docutils literal notranslate"><span class="pre">r0</span></code> 是来自24273行的 <code class="docutils literal notranslate"><span class="pre">r0</span></code> 赋值语句，经过24273行指令后r0的值变成8，因此24274行写的内存地址是0x8这个位置，由异常信息可知，0x8的地址属于 <strong>空白区</strong> ，读写区域地址会触发写内存系统异常，由 <a class="reference internal" href="#id12"><span class="std std-ref">sdk.lst</span></a> 的24273-24274行的源文件信息，找到对应的源文件位置 <a class="reference internal" href="#app-main-c"><span class="std std-ref">app_main.c</span></a> 的131行，该源代码使用了一个NULL作为指针写了内存，属于野指针的 <strong>非法操作</strong> ，是引起异常的根本原因。</p>
+<div class="admonition attention">
+<p class="admonition-title">Attention</p>
+<p>上述定位方法适用于CPU引起的异常，对于外设DMA引起的异步异常，CPU的现场信息只起到参考作用，可能并不是问题触发的现场，这时应该跟踪配置给外设DMA的内存流程。</p>
+</div>
+</section>
+<section id="id13">
+<h3><span class="section-number">5.1.2.4. </span>常见异常信息案例分析<a class="headerlink" href="#id13" title="Permalink to this heading"></a></h3>
+<ol class="arabic" id="pc-limit-err-case">
+<li><p><strong>程序跑飞案例分析</strong></p>
+<p>当程序跑飞，指CPU的PC跑到一个错误的地址，问题原因通常表现为代码中函数存在隐式调用，且函数指针 <strong>没有被初始化</strong> 或者初始化为 <strong>非法值</strong> ，错误的示例代码如下：</p>
+<blockquote>
+<div><div class="literal-block-wrapper docutils container" id="id14">
+<div class="code-block-caption"><span class="caption-text">程序跑飞异常代码示例</span><a class="headerlink" href="#id14" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="k">typedef</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="n">FUN</span><span class="p">)(</span><span class="kt">void</span><span class="p">);</span>
+<span class="linenos"> 2</span><span class="kt">int</span><span class="w"> </span><span class="n">msg</span><span class="p">[</span><span class="mi">4</span><span class="p">];</span>
+<span class="linenos"> 3</span>
+<span class="linenos"> 4</span><span class="kt">void</span><span class="w"> </span><span class="nf">pc_limit_foo</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="linenos"> 5</span><span class="p">{</span>
+<span class="linenos"> 6</span>
+<span class="linenos"> 7</span><span class="w">   </span><span class="n">FUN</span><span class="w"> </span><span class="n">err_fun</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">FUN</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">msg</span><span class="p">;</span><span class="w"> </span><span class="c1">//错误赋值</span>
+<span class="linenos"> 8</span><span class="w">   </span><span class="n">err_fun</span><span class="p">();</span><span class="w"> </span><span class="c1">//隐式调用错误函数，将触发异常</span>
+<span class="linenos"> 9</span>
+<span class="linenos">10</span><span class="w">   </span><span class="k">return</span><span class="p">;</span>
+<span class="linenos">11</span><span class="p">}</span>
+</pre></div>
+</div>
+</div>
+<p>执行上述代码会出现异常信息：</p>
+<div class="literal-block-wrapper docutils container" id="id15">
+<div class="code-block-caption"><span class="caption-text">程序跑飞异常打印信息</span><a class="headerlink" href="#id15" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">debug</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">cpu_execute_over_limit</span>
+<span class="n">或者</span>
+<span class="n">cpu_instruction_fetch_from_reserved_address</span>
+<span class="n">或者</span>
+<span class="p">[</span><span class="mi">0</span><span class="o">-</span><span class="n">CPU</span><span class="p">]</span><span class="w"> </span><span class="n">emu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">pc_limit</span>
+</pre></div>
+</div>
+</div>
+</div></blockquote>
+</li>
+<li id="div0-err-case"><p><strong>除0异常案例分析</strong></p>
+<blockquote>
+<div><p>在除法运算中当除数为0时，就会触发除0异常，错误的示例代码如下：</p>
+<div class="literal-block-wrapper docutils container" id="id16">
+<div class="code-block-caption"><span class="caption-text">除0异常代码示例</span><a class="headerlink" href="#id16" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="kt">void</span><span class="w"> </span><span class="nf">div0_foo</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="linenos"> 2</span><span class="p">{</span>
+<span class="linenos"> 3</span><span class="w">   </span><span class="kt">int</span><span class="w"> </span><span class="o">*</span><span class="n">ptr</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">zalloc</span><span class="p">(</span><span class="mi">20</span><span class="p">);</span><span class="w"> </span><span class="c1">//申请之后ptr buf数据为0</span>
+<span class="linenos"> 4</span>
+<span class="linenos"> 5</span><span class="w">   </span><span class="kt">int</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1234</span><span class="p">;</span>
+<span class="linenos"> 6</span><span class="w">   </span><span class="kt">int</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ptr</span><span class="p">[</span><span class="mi">0</span><span class="p">];</span><span class="w"> </span><span class="c1">//该数据为0</span>
+<span class="linenos"> 7</span><span class="w">   </span><span class="kt">int</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">b</span><span class="p">;</span>
+<span class="linenos"> 8</span>
+<span class="linenos"> 9</span><span class="w">   </span><span class="n">printf</span><span class="p">(</span><span class="s">&quot;c = 0x%x&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">c</span><span class="p">);</span><span class="w"> </span><span class="c1">//该行不会打印，因为执行上一行已经触发了异常</span>
+<span class="linenos">10</span>
+<span class="linenos">11</span><span class="w">   </span><span class="k">return</span><span class="p">;</span>
+<span class="linenos">12</span><span class="p">}</span>
+</pre></div>
+</div>
+</div>
+<p>执行上述代码会出现异常信息：</p>
+<div class="literal-block-wrapper docutils container" id="id17">
+<div class="code-block-caption"><span class="caption-text">程序跑飞异常打印信息</span><a class="headerlink" href="#id17" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">emu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">div0_err</span>
+<span class="n">或者</span>
+<span class="p">[</span><span class="mi">0</span><span class="o">-</span><span class="n">CPU</span><span class="p">]</span><span class="w"> </span><span class="n">emu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">div0_err</span>
+</pre></div>
+</div>
+</div>
+</div></blockquote>
+</li>
+<li id="illegal-err-case"><p><strong>非法指令异常案例分析</strong></p>
+<blockquote>
+<div><p>当CPU遇到不在指令编码范围的指令时就会触发非法指令异常，该异常通常与程序跑飞有关，错误的示例代码如下：</p>
+<div class="literal-block-wrapper docutils container" id="id18">
+<div class="code-block-caption"><span class="caption-text">非法指令异常代码示例</span><a class="headerlink" href="#id18" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="k">const</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">err_code</span><span class="p">[]</span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mh">0x01e101e1</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01e101e1</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01e101e1</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01e101e1</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01e101e1</span><span class="p">};</span><span class="w"> </span><span class="c1">//错误的指令</span>
+<span class="linenos"> 2</span>
+<span class="linenos"> 3</span><span class="k">typedef</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="n">FUN</span><span class="p">)(</span><span class="kt">void</span><span class="p">);</span>
+<span class="linenos"> 4</span>
+<span class="linenos"> 5</span><span class="kt">void</span><span class="w"> </span><span class="nf">illegal_err_foo</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="linenos"> 6</span><span class="p">{</span>
+<span class="linenos"> 7</span><span class="w">    </span><span class="n">FUN</span><span class="w"> </span><span class="o">*</span><span class="n">fun</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">FUN</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">err_code</span><span class="p">;</span><span class="w"> </span><span class="c1">//错误的赋值</span>
+<span class="linenos"> 8</span>
+<span class="linenos"> 9</span><span class="w">    </span><span class="n">fun</span><span class="p">();</span><span class="w"> </span><span class="c1">//触发异常</span>
+<span class="linenos">10</span><span class="p">}</span>
+</pre></div>
+</div>
+</div>
+<div class="literal-block-wrapper docutils container" id="id19">
+<div class="code-block-caption"><span class="caption-text">非法指令异常打印信息</span><a class="headerlink" href="#id19" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">emu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">illeg_err</span>
+<span class="n">或者</span>
+<span class="p">[</span><span class="mi">0</span><span class="o">-</span><span class="n">CPU</span><span class="p">]</span><span class="w"> </span><span class="n">emu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">illegal_err</span>
+</pre></div>
+</div>
+</div>
+<p>实际上，执行上述代码时，可能会触发程序跑飞异常 <a class="reference internal" href="#pc-limit-err-case"><span class="std std-ref">程序跑飞异常</span></a> 。</p>
+</div></blockquote>
+</li>
+<li id="stack-ov-err-case"><p><strong>堆栈溢出案例分析</strong></p>
+<p>当用户在任务中调用函数时，所用到的堆栈最大值大于该任务配置的堆栈深度时，就会触发堆栈溢出问题，该问题通常是用户在函数用到的临时变量较大或者嵌套的函数深度较深有关，错误的示例代码如下：</p>
+<blockquote>
+<div><div class="literal-block-wrapper docutils container" id="id20">
+<div class="code-block-caption"><span class="caption-text">堆栈溢出异常代码示例</span><a class="headerlink" href="#id20" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">stack_ov_err_foo</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">cnt</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">buf</span><span class="p">[</span><span class="mi">100</span><span class="p">];</span><span class="w"> </span><span class="c1">//临时变量占用堆栈</span>
+<span class="w">    </span><span class="n">printf</span><span class="p">(</span><span class="s">&quot;cnt: %d, buf @ %x&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">cnt</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">u32</span><span class="p">)</span><span class="o">&amp;</span><span class="n">buf</span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">cnt</span><span class="o">--</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">stack_ov_err_foo</span><span class="p">(</span><span class="n">cnt</span><span class="p">);</span><span class="w"> </span><span class="c1">//嵌套调用</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+
+<span class="kt">void</span><span class="w"> </span><span class="nf">test_foo</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">stack_ov_err_foo</span><span class="p">(</span><span class="mi">1000</span><span class="p">);</span><span class="w"> </span><span class="c1">//嵌套1000层，触发堆栈溢出异常</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</div>
+<div class="literal-block-wrapper docutils container" id="id21">
+<div class="code-block-caption"><span class="caption-text">堆栈溢出异常打印信息</span><a class="headerlink" href="#id21" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">emu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">stack_overflow_err</span>
+<span class="n">或者</span>
+<span class="p">[</span><span class="mi">0</span><span class="o">-</span><span class="n">CPU</span><span class="p">]</span><span class="w"> </span><span class="n">emu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">stack</span><span class="w"> </span><span class="n">overflow</span><span class="w"> </span><span class="n">err</span>
+</pre></div>
+</div>
+</div>
+</div></blockquote>
+</li>
+<li id="misalign-err-case"><p><strong>非对齐访问案例分析</strong></p>
+<p>当CPU读word或者half-word内存数据时，寻址指针需要满足如下约束：</p>
+<ul class="simple">
+<li><p>Word(4byte)访问：地址4对齐</p></li>
+<li><p>Half-Word(2byte)访问：地址2对齐</p></li>
+</ul>
+<p>如果上述条件不满足，将会触发非对齐异常，错误示例代码如下：</p>
+<blockquote>
+<div><div class="literal-block-wrapper docutils container" id="id22">
+<div class="code-block-caption"><span class="caption-text">非对齐访问异常代码示例</span><a class="headerlink" href="#id22" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">misalign_err_foo</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+
+<span class="w">    </span><span class="n">u32</span><span class="w"> </span><span class="o">*</span><span class="n">ptr</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">u32</span><span class="w"> </span><span class="o">*</span><span class="p">)(</span><span class="n">malloc</span><span class="p">(</span><span class="mi">8</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span><span class="w"> </span><span class="c1">//malloc得到的地址是4对齐, +1后ptr的值不是4对齐</span>
+
+<span class="w">    </span><span class="n">ptr</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1234</span><span class="p">;</span><span class="w"> </span><span class="c1">//ptr非4对齐地址，使用32bit访问会触发非对齐异常</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</div>
+<div class="literal-block-wrapper docutils container" id="id23">
+<div class="code-block-caption"><span class="caption-text">非对齐访问异常打印信息</span><a class="headerlink" href="#id23" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">emu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">misalign_err</span>
+<span class="n">或者</span>
+<span class="p">[</span><span class="mi">0</span><span class="o">-</span><span class="n">CPU</span><span class="p">]</span><span class="w"> </span><span class="n">emu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">misalign_err</span>
+</pre></div>
+</div>
+</div>
+</div></blockquote>
+</li>
+<li id="mmu-err-case"><p><strong>读写MMU非法内存地址</strong></p>
+<p>SDK中是使用malloc函数族接口动态申请的内存，被free后仍在访问，就会触发MMU异常，触发该异常的访问可以是 <strong>CPU</strong> ，也可以是 <strong>外设的DMA</strong> ，错误的示例代码如下：</p>
+<blockquote>
+<div><div class="literal-block-wrapper docutils container" id="mmu">
+<div class="code-block-caption"><span class="caption-text">读写MMU非法内存地址异常代码示例</span><a class="headerlink" href="#mmu" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">mmu_err_foo</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+
+<span class="w">    </span><span class="n">u32</span><span class="w"> </span><span class="o">*</span><span class="n">ptr</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">malloc</span><span class="p">(</span><span class="mi">512</span><span class="p">);</span><span class="w"> </span><span class="c1">//malloc申请内存</span>
+
+<span class="w">    </span><span class="c1">//memset(ptr, 0x5A, 256); //访问没问题</span>
+
+<span class="w">    </span><span class="n">ptr</span><span class="p">[</span><span class="mi">66</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x5A</span><span class="p">;</span>
+
+<span class="w">    </span><span class="n">free</span><span class="p">(</span><span class="n">ptr</span><span class="p">);</span><span class="w"> </span><span class="c1">//释放内存</span>
+
+<span class="w">    </span><span class="n">ptr</span><span class="p">[</span><span class="mi">67</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0xA5</span><span class="p">;</span>
+
+<span class="w">    </span><span class="n">printf</span><span class="p">(</span><span class="s">&quot;ptr = 0x%x&quot;</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">u32</span><span class="p">)</span><span class="n">ptr</span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">return</span><span class="p">;</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</div>
+<div class="literal-block-wrapper docutils container" id="mmu1">
+<div class="code-block-caption"><span class="caption-text">读写MMU非法内存地址异常打印信息1</span><a class="headerlink" href="#mmu1" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">debug</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">cpu_access_mmu_error</span>
+<span class="n">debug</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">peripheral_access_mmu_error</span>
+<span class="n">prp</span><span class="w"> </span><span class="n">wr</span><span class="w"> </span><span class="n">mmu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">CPU_WR</span>
+<span class="n">或者</span>
+<span class="p">[</span><span class="mi">0</span><span class="o">-</span><span class="n">CPU</span><span class="p">]</span><span class="w"> </span><span class="n">emu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">sys</span><span class="w"> </span><span class="n">excption</span>
+<span class="p">[</span><span class="mi">1</span><span class="o">-</span><span class="n">HCORE</span><span class="p">]</span><span class="w"> </span><span class="n">mmu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">cpu0</span><span class="w"> </span><span class="n">write</span><span class="w">   </span><span class="n">mmu</span><span class="w"> </span><span class="n">excption</span>
+</pre></div>
+</div>
+</div>
+<p>上述举的例子是CPU触发的MMU异常，如果将ptr只给赋值给某个外设（比如SPI/UART）的DMA地址寄存器，当ptr被free后，外设仍在读写ptr所在buf时，就会触发异常，异常信息可能就会变成：</p>
+<div class="literal-block-wrapper docutils container" id="mmu2">
+<div class="code-block-caption"><span class="caption-text">读写MMU非法内存地址异常打印信息2</span><a class="headerlink" href="#mmu2" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">debug</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">peripheral_access_mmu_error</span>
+<span class="n">prp</span><span class="w"> </span><span class="n">wr</span><span class="w"> </span><span class="n">mmu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">UART0_WR</span>
+<span class="n">或者</span>
+<span class="p">[</span><span class="mi">0</span><span class="o">-</span><span class="n">CPU</span><span class="p">]</span><span class="w"> </span><span class="n">emu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">sys</span><span class="w"> </span><span class="n">excption</span>
+<span class="p">[</span><span class="mi">1</span><span class="o">-</span><span class="n">HCORE</span><span class="p">]</span><span class="w"> </span><span class="n">mmu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">lg0</span><span class="w"> </span><span class="n">write</span><span class="w">   </span><span class="n">mmu</span><span class="w"> </span><span class="n">excption</span><span class="w"> </span><span class="n">at</span><span class="w"> </span><span class="n">dev</span><span class="o">:</span><span class="w"> </span><span class="n">DBG_SPI1</span>
+</pre></div>
+</div>
+</div>
+</div></blockquote>
+</li>
+<li id="hmem-err-case"><p><strong>读写内存空白地址</strong></p>
+<blockquote>
+<div><p>当指向buf地址的野指针访问时，由于野指针就像随机数一样，有概率会指向 <a class="reference internal" href="#term-0"><span class="xref std std-term">空白地址</span></a> ，访问该buf时就会触发读写内存空白地址异常，错误的示例代码如下：</p>
+<div class="literal-block-wrapper docutils container" id="id24">
+<div class="code-block-caption"><span class="caption-text">读写内存空白地址异常代码示例</span><a class="headerlink" href="#id24" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">reserved_err_foo</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+
+<span class="w">    </span><span class="n">u32</span><span class="w"> </span><span class="o">*</span><span class="n">ptr</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">u32</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">rand32</span><span class="p">();</span><span class="w"> </span><span class="c1">//模拟野指针产生</span>
+
+<span class="w">    </span><span class="n">memset</span><span class="p">(</span><span class="n">ptr</span><span class="p">,</span><span class="w"> </span><span class="mh">0x5A</span><span class="p">,</span><span class="w"> </span><span class="mi">256</span><span class="p">);</span><span class="w"> </span><span class="c1">//野指针访问，有概率会写到空白地址</span>
+
+<span class="w">    </span><span class="k">return</span><span class="p">;</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</div>
+<div class="literal-block-wrapper docutils container" id="id25">
+<div class="code-block-caption"><span class="caption-text">读写内存空白地址异常打印信息</span><a class="headerlink" href="#id25" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">debug</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">cpu_write_reserved_address</span>
+<span class="n">或者</span>
+<span class="p">[</span><span class="mi">0</span><span class="o">-</span><span class="n">CPU</span><span class="p">]</span><span class="w"> </span><span class="n">emu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">sys</span><span class="w"> </span><span class="n">excption</span>
+<span class="p">[</span><span class="mi">1</span><span class="o">-</span><span class="n">HCORE</span><span class="p">]</span><span class="w"> </span><span class="n">hmem</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">cpu0</span><span class="w"> </span><span class="n">write</span><span class="w">   </span><span class="n">hmem</span><span class="w"> </span><span class="n">excption</span>
+</pre></div>
+</div>
+</div>
+</div></blockquote>
+</li>
+<li id="mpu-err-case"><p><strong>内存保护异常(内存/变量被未知程序修改)</strong></p>
+<p>当某些存在bug的代码产生野指针在合法范围之内，就不会触发 <a class="reference internal" href="#hmem-err-case"><span class="std std-ref">空白地址</span></a> 或者 <a class="reference internal" href="#mmu-err-case"><span class="std std-ref">MMU非法地址</span></a> 异常，但是会改掉其他模块的全局变量，就会给令开发者感到疑惑，某些全局变量被不明原因的修改了，当发生这种情况时，可以使用SDK提供的MPU内存保护接口将意外被修改的变量保护起来，保护后被意外修改时将会触发异常，SDK默认会使用相关MPU接口保护系统内部一些内存范围，如果用户流程写到该保护范围，将会触发异常。</p>
+<blockquote>
+<div><ol class="arabic">
+<li><p>AC632N, AC637N, AC638N, AW31N MPU使用示例接口</p>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="cm">/* ---------------------------------------------------------------------------- */</span>
+<span class="linenos"> 2</span><span class="cm">/**</span>
+<span class="linenos"> 3</span><span class="cm"> * @brief Memory权限保护设置</span>
+<span class="linenos"> 4</span><span class="cm"> *</span>
+<span class="linenos"> 5</span><span class="cm"> * @param idx: 保护框索引, 范围: 0 ~ 3, 目前系统默认使用0和3, 用户可用1和2</span>
+<span class="linenos"> 6</span><span class="cm"> * @param begin: Memory开始地址</span>
+<span class="linenos"> 7</span><span class="cm"> * @param end: Memory结束地址</span>
+<span class="linenos"> 8</span><span class="cm"> * @param inv: 0: 保护框内, 1: 保护框外</span>
+<span class="linenos"> 9</span><span class="cm"> * @param format: &quot;Cxwr0rw1rw2rw3rw&quot;, CPU:外设0:外设1:外设2:外设3,</span>
+<span class="linenos">10</span><span class="cm"> * @param ...: 外设ID号索引, 如: DBG_EQ, 见debug.h</span>
+<span class="linenos">11</span><span class="cm"> */</span>
+<span class="linenos">12</span><span class="cm">/* ---------------------------------------------------------------------------- */</span>
+<span class="linenos">13</span><span class="kt">void</span><span class="w"> </span><span class="nf">mpu_set</span><span class="p">(</span><span class="kt">int</span><span class="w"> </span><span class="n">idx</span><span class="p">,</span><span class="w"> </span><span class="n">u32</span><span class="w"> </span><span class="n">begin</span><span class="p">,</span><span class="w"> </span><span class="n">u32</span><span class="w"> </span><span class="n">end</span><span class="p">,</span><span class="w"> </span><span class="n">u32</span><span class="w"> </span><span class="n">inv</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="o">*</span><span class="n">format</span><span class="p">,</span><span class="w"> </span><span class="p">...);</span>
+<span class="linenos">14</span>
+<span class="linenos">15</span>
+<span class="linenos">16</span><span class="kt">int</span><span class="w"> </span><span class="n">test_buf</span><span class="p">[</span><span class="mi">2</span><span class="p">];</span>
+<span class="linenos">17</span><span class="kt">void</span><span class="w"> </span><span class="nf">mpu_protect</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="linenos">18</span><span class="p">{</span>
+<span class="linenos">19</span><span class="w">    </span><span class="n">u32</span><span class="w"> </span><span class="n">begin</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">u32</span><span class="p">)</span><span class="n">test_buf</span><span class="p">;</span>
+<span class="linenos">20</span><span class="w">    </span><span class="n">u32</span><span class="w"> </span><span class="n">end</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">begin</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">test_buf</span><span class="p">)</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="linenos">21</span><span class="w">    </span><span class="n">mpu_set</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="n">begin</span><span class="p">,</span><span class="w"> </span><span class="n">end</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Cr&quot;</span><span class="p">);</span><span class="w"> </span><span class="c1">//只给CPU读，写会触发异常</span>
+<span class="linenos">22</span><span class="w">    </span><span class="c1">//mpu_set(2, begin, end, 0, &quot;0r&quot;, get_dev_id(&quot;DBG_USB&quot;)); //CPU不能读写，USB设备可读</span>
+<span class="linenos">23</span><span class="w">    </span><span class="c1">//mpu_set(2, begin, end, 0, &quot;Crw0rw&quot;, get_dev_id(&quot;DBG_USB&quot;)); //CPU能读写，USB设备可读写</span>
+<span class="linenos">24</span><span class="w">    </span><span class="c1">//CPU能读写, USB设备可读写, BT设备可读, EQ设备可写, FFT设备可读，最多支持配置4个设备</span>
+<span class="linenos">25</span><span class="w">    </span><span class="c1">//mpu_set(2, begin, end, 0, &quot;Crw0rw1r2w3r&quot;, get_dev_id(&quot;DBG_USB&quot;), get_dev_id(&quot;DBG_BT&quot;), get_dev_id(&quot;DBG_EQ&quot;), get_dev_id(&quot;DBG_FFT&quot;));</span>
+<span class="linenos">26</span>
+<span class="linenos">27</span><span class="w">    </span><span class="n">test_buf</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x5A</span><span class="p">;</span><span class="w"> </span><span class="c1">//写buf触发异常</span>
+<span class="linenos">28</span>
+<span class="linenos">29</span><span class="w">    </span><span class="n">printf</span><span class="p">(</span><span class="s">&quot;test_buf @ 0x%x, 0x%x&quot;</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">u32</span><span class="p">)</span><span class="n">test_buf</span><span class="p">,</span><span class="w"> </span><span class="n">test_buf</span><span class="p">[</span><span class="mi">0</span><span class="p">]);</span>
+<span class="linenos">30</span>
+<span class="linenos">31</span><span class="w">    </span><span class="k">return</span><span class="p">;</span>
+<span class="linenos">32</span><span class="p">}</span>
+</pre></div>
+</div>
+<p>上述代码运行后会在写bug位置触发异常，开发者可以利用CPU Trace和reti位置在sdk.lst用找到对应被修改的位置。</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">CPU</span><span class="w"> </span><span class="n">trace</span><span class="o">:</span><span class="w"> </span><span class="mh">0x01E02158</span><span class="w"> </span><span class="o">--&gt;</span><span class="mh">0x01E05C82</span><span class="w"> </span><span class="o">--&gt;</span><span class="mh">0x01E165F6</span><span class="w"> </span><span class="o">--&gt;</span><span class="mh">0x01E133F0</span>
+
+<span class="nl">reti</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="mh">0x01E133F0</span>
+
+<span class="p">[</span><span class="mi">0</span><span class="o">-</span><span class="n">CPU</span><span class="p">]</span><span class="w"> </span><span class="n">emu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">sys</span><span class="w"> </span><span class="n">excption</span>
+<span class="p">[</span><span class="mi">1</span><span class="o">-</span><span class="n">HCORE</span><span class="p">]</span><span class="w"> </span><span class="n">emu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">mpu_err</span>
+<span class="w"> </span><span class="n">mpu</span><span class="w"> </span><span class="n">limit</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">at</span><span class="w"> </span><span class="n">frame</span><span class="w"> </span><span class="mh">0x00000002</span>
+<span class="n">at</span><span class="w"> </span><span class="n">dev</span><span class="w"> </span><span class="n">id</span><span class="o">:</span><span class="w"> </span><span class="mh">0x000000F0</span><span class="w"> </span><span class="n">DBG_CPU0_WR</span>
+</pre></div>
+</div>
+</div></blockquote>
+</li>
+<li><p>AC635N, AC636N MPU使用示例接口</p>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="c1">//CPU写(store)超出设定范围; mode = 1:框内; mode = 0:框外</span>
+<span class="linenos"> 2</span><span class="kt">void</span><span class="w"> </span><span class="nf">dsp_store_rang_limit_set</span><span class="p">(</span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">low_addr</span><span class="p">,</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">high_addr</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">mode</span><span class="p">);</span>
+<span class="linenos"> 3</span>
+<span class="linenos"> 4</span><span class="c1">//外设写(store)超出设定范围; mode = 1:框内; mode = 0:框外</span>
+<span class="linenos"> 5</span><span class="kt">void</span><span class="w"> </span><span class="nf">prp_store_rang_limit_set</span><span class="p">(</span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">low_addr</span><span class="p">,</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">high_addr</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">mode</span><span class="p">);</span>
+<span class="linenos"> 6</span>
+<span class="linenos"> 7</span>
+<span class="linenos"> 8</span><span class="kt">int</span><span class="w"> </span><span class="n">test_buf</span><span class="p">[</span><span class="mi">2</span><span class="p">];</span>
+<span class="linenos"> 9</span><span class="kt">void</span><span class="w"> </span><span class="nf">mpu_protect</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="linenos">10</span><span class="p">{</span>
+<span class="linenos">11</span><span class="w">    </span><span class="n">u32</span><span class="w"> </span><span class="n">begin</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="n">u32</span><span class="p">)</span><span class="n">test_buf</span><span class="p">;</span>
+<span class="linenos">12</span><span class="w">    </span><span class="n">u32</span><span class="w"> </span><span class="n">end</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">begin</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">test_buf</span><span class="p">)</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="linenos">13</span>
+<span class="linenos">14</span><span class="w">    </span><span class="n">dsp_store_rang_limit_set</span><span class="p">((</span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">begin</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">end</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span><span class="w"> </span><span class="c1">//cpu不能写</span>
+<span class="linenos">15</span><span class="w">    </span><span class="n">prp_store_rang_limit_set</span><span class="p">((</span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">begin</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">end</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span><span class="w"> </span><span class="c1">//所有外设不能写</span>
+<span class="linenos">16</span>
+<span class="linenos">17</span><span class="w">    </span><span class="n">test_buf</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x5A</span><span class="p">;</span><span class="w"> </span><span class="c1">//写buf触发异常</span>
+<span class="linenos">18</span>
+<span class="linenos">19</span><span class="w">    </span><span class="n">printf</span><span class="p">(</span><span class="s">&quot;test_buf @ 0x%x, 0x%x&quot;</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="n">u32</span><span class="p">)</span><span class="n">test_buf</span><span class="p">,</span><span class="w"> </span><span class="n">test_buf</span><span class="p">[</span><span class="mi">0</span><span class="p">]);</span>
+<span class="linenos">20</span>
+<span class="linenos">21</span><span class="w">    </span><span class="k">return</span><span class="p">;</span>
+<span class="linenos">22</span><span class="p">}</span>
+</pre></div>
+</div>
+<p>上述代码运行后会在写bug位置触发异常，开发者可以利用CPU Trace和reti位置在sdk.lst用找到对应被修改的位置。</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="nl">reti</span><span class="w"> </span><span class="p">:</span><span class="w"> </span><span class="mh">0x01E0C05C</span>
+
+<span class="n">CPU</span><span class="w"> </span><span class="n">trace</span><span class="o">:</span><span class="w"> </span><span class="mh">0x01E1301E</span><span class="w"> </span><span class="o">--&gt;</span><span class="mh">0x01E1301A</span><span class="w"> </span><span class="o">--&gt;</span><span class="mh">0x01E0F242</span><span class="w"> </span><span class="o">--&gt;</span><span class="mh">0x01E0C05C</span>
+<span class="n">debug</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">cpu_write_data_over_limit</span>
+</pre></div>
+</div>
+<div class="admonition caution">
+<p class="admonition-title">Caution</p>
+<p>AC630N，AC631N不具备MPU功能</p>
+</div>
+</div></blockquote>
+</li>
+</ol>
+</div></blockquote>
+</li>
+<li id="watchdog-err-case"><dl>
+<dt><strong>看门狗超时异常</strong></dt><dd><p>系统由于长时间没有清看门狗导致的系统异常，该问题常见原因是CPU负载过高，长时间没有进idle任务（清看门狗），或者在某个软件流程死循环，导致系统没有清看门狗，错误的示例代码如下：</p>
+<div class="literal-block-wrapper docutils container" id="id26">
+<div class="code-block-caption"><span class="caption-text">看门狗超时异常代码示例</span><a class="headerlink" href="#id26" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">watchdog_err_foo</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">while</span><span class="p">(</span><span class="mi">1</span><span class="p">){</span>
+<span class="w">        </span><span class="c1">//TODO: NO block Code，非阻塞死循环，看门狗超时会触发异常</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">return</span><span class="p">;</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</div>
+<div class="literal-block-wrapper docutils container" id="id27">
+<div class="code-block-caption"><span class="caption-text">看门狗超时异常异常打印信息</span><a class="headerlink" href="#id27" title="Permalink to this code"></a></div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">debug</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">debug</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">watchdog</span>
+<span class="n">或者</span>
+<span class="p">[</span><span class="mi">0</span><span class="o">-</span><span class="n">CPU</span><span class="p">]</span><span class="w"> </span><span class="n">emu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">sys</span><span class="w"> </span><span class="n">excption</span>
+<span class="p">[</span><span class="mi">1</span><span class="o">-</span><span class="n">HCORE</span><span class="p">]</span><span class="w"> </span><span class="n">emu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">hsb</span><span class="w"> </span><span class="n">emu</span><span class="w"> </span><span class="n">err</span>
+<span class="p">[</span><span class="mi">2</span><span class="o">-</span><span class="n">HSB</span><span class="p">]</span><span class="w"> </span><span class="n">emu</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="n">msg</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">watchdog</span><span class="w"> </span><span class="n">time</span><span class="w"> </span><span class="n">out</span>
+</pre></div>
+</div>
+</div>
+</dd>
+</dl>
+</li>
+</ol>
+</section>
+<section id="id28">
+<h3><span class="section-number">5.1.2.5. </span>异常信息相关术语与缩写词<a class="headerlink" href="#id28" title="Permalink to this heading"></a></h3>
+<dl class="simple glossary">
+<dt id="term-reserved">reserved<a class="headerlink" href="#term-reserved" title="Permalink to this term"></a></dt><dd><p>空白区，也叫保留区，指CPU寻址范围内保留的区域，不可访问(invalid)，访问会触发异常。</p>
+</dd>
+<dt id="term-0">空白地址<a class="headerlink" href="#term-0" title="Permalink to this term"></a></dt><dd><p>同 <a class="reference internal" href="#term-reserved"><span class="xref std std-term">reserved</span></a></p>
+</dd>
+<dt id="term-MMU">MMU<a class="headerlink" href="#term-MMU" title="Permalink to this term"></a></dt><dd><p>Memory Management Unit，虚拟内存管理单元。</p>
+</dd>
+</dl>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="index.html" class="btn btn-neutral float-left" title="5. 调试方式" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="../../module_demo/index.html" class="btn btn-neutral float-right" title="1. 概述" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

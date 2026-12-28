@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3.4.7. APP - Findmy &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="3.4.8. APP - Fast Boot Soff" href="fast_boot_soff.html" />
+    <link rel="prev" title="3.4.6. APP - Custom double update" href="custom_db_update.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../hid/index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">3. TRANSFER DEMO说明</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="index.html#id1">3.1. 工程介绍</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#id2">3.2. 配置使用</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#transfer">3.3. TRANSFER应用运行流程介绍</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html#case">3.4. 选择case应用</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="spp_le.html">3.4.1. APP - TRANSFER</a></li>
+<li class="toctree-l3"><a class="reference internal" href="multi.html">3.4.2. APP - Bluetooth Multi connections</a></li>
+<li class="toctree-l3"><a class="reference internal" href="noconn_24g.html">3.4.3. APP - Nonconn_trans</a></li>
+<li class="toctree-l3"><a class="reference internal" href="dual_mode_dongle.html">3.4.4. APP - Bluetooth Dual-Mode Dongle</a></li>
+<li class="toctree-l3"><a class="reference internal" href="at_moudle.html">3.4.5. APP - Bluetooth AT Moudle (char)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="custom_db_update.html">3.4.6. APP - Custom double update</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">3.4.7. APP - Findmy</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#findmy">3.4.7.1. findmy原理简介和概述</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id1">3.4.7.2. 快速上手</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id7">3.4.7.3. 代码架构介绍</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id9">3.4.7.4. findmy状态介绍</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#apple-license">3.4.7.5. apple license和产品信息配置</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#play-sound">3.4.7.6. play sound功能</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#motion-detection">3.4.7.7. Motion Detection功能</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#uarp">3.4.7.8. UARP功能</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id22">3.4.7.9. 按键调试</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id23">3.4.7.10. findmy电池相关功能</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#api">3.4.7.11. 常用api介绍</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id24">3.4.7.12. 常见问题汇总</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="fast_boot_soff.html">3.4.8. APP - Fast Boot Soff</a></li>
+<li class="toctree-l3"><a class="reference internal" href="google_fhn.html">3.4.9. APP - Google Fhn</a></li>
+<li class="toctree-l3"><a class="reference internal" href="apple_google_findmy.html">3.4.10. APP - Apple fmy &amp; Google fhn</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../driver/peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="index.html"><span class="section-number">3. </span>TRANSFER DEMO说明</a></li>
+      <li class="breadcrumb-item active"><span class="section-number">3.4.7. </span>APP - Findmy</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="app-findmy">
+<h1><span class="section-number">3.4.7. </span>APP - Findmy<a class="headerlink" href="#app-findmy" title="Permalink to this heading"></a></h1>
+<section id="findmy">
+<h2><span class="section-number">3.4.7.1. </span>findmy原理简介和概述<a class="headerlink" href="#findmy" title="Permalink to this heading"></a></h2>
+<p><img alt="image1" src="../../_images/findmy_principle.png" /></p>
+<blockquote>
+<div><ul class="simple">
+<li><p>支持的板级： bd57</p></li>
+<li><p>支持的芯片： AW33N</p></li>
+</ul>
+</div></blockquote>
+<ol class="arabic simple">
+<li><p>Find My 是苹果公司提供的一种寻找丢失设备的服务和协议。它可以帮助用户定位并追踪丢失的苹果设备，如 AirTag 和 AirPods 等。findmy协议依托庞大的findmy network网络，即使本身没有 GPS 模块，也能利用它周围的苹果设备（iPhone，iPad，Mac）来帮助其定位。</p></li>
+<li><p>如图1，在findmy协议中主要可以分为以下角色：</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">拥有者设备（Owner</span> <span class="pre">device）</span></code>：拥有者设备是用户的苹果设备，如iPhone或iPad，通过使用Find My应用程序与外设进行连接和配对。拥有者设备与用户的Apple ID关联，并成为Find My网络的拥有者设备角色。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Find</span> <span class="pre">My服务器（findmy</span> <span class="pre">apple</span> <span class="pre">server）</span></code>：Find My功能涉及到苹果的服务器，用于处理设备的定位和数据传输。这些服务器经过IOS设备通过网络协议接收来自支持Find My功能的设备发送的定位数据，并将其提供给用户的Find My应用程序进行显示和处理。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">外设（Accessory）</span></code>：外设是实现了Find My网络协议的设备，如AirTag或其他支持Find My功能的设备（使用烧录JL FindMy SDK的芯片的产品）。外设可以通过与拥有者设备进行BLE协议连接和配对数据交互，加入Find My网络。</p></li>
+</ul>
+</li>
+</ol>
+</section>
+<section id="id1">
+<h2><span class="section-number">3.4.7.2. </span>快速上手<a class="headerlink" href="#id1" title="Permalink to this heading"></a></h2>
+<p>本章节主要介绍拿到sdk后如何快速运行findmy应用功能</p>
+<section id="id2">
+<h3><span class="section-number">3.4.7.2.1. </span>开发环境搭建<a class="headerlink" href="#id2" title="Permalink to this heading"></a></h3>
+<ul class="simple">
+<li><p>首先请确保正确的搭建了 Windows 下的第三方集成开发环境 CodeBlocks和杰理的编译工具链 jl_toolchain。</p></li>
+</ul>
+<p>开发环境安装说明: <a class="reference external" href="https://doc.zh-jieli.com/Tools/zh-cn/dev_tools/dev_env/index.html#">https://doc.zh-jieli.com/Tools/zh-cn/dev_tools/dev_env/index.html#</a></p>
+</section>
+<section id="app">
+<h3><span class="section-number">3.4.7.2.2. </span>板级配置和app应用选择<a class="headerlink" href="#app" title="Permalink to this heading"></a></h3>
+<p>先配置板级<code class="docutils literal notranslate"><span class="pre">apps\demo\transfer\board\bd57\board_config.h</span></code></p>
+<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="cm">/*</span>
+<span class="cm"> *  板级配置选择</span>
+<span class="cm"> */</span>
+<span class="c1">//#define CONFIG_BOARD_AW33N_DEMO</span>
+<span class="c1">// #define CONFIG_BOARD_AW33N_DONGLE</span>
+<span class="w"> </span><span class="cp">#define CONFIG_BOARD_AW33N_FMY</span>
+</pre></div>
+</div>
+<p>配置app选择：<code class="docutils literal notranslate"><span class="pre">apps\demo\transfer\include\app_config.h</span></code></p>
+<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="c1">//apps example 选择,只能选1个,要配置对应的board_config.h</span>
+<span class="cp">#define CONFIG_APP_LE_TRANS               0 </span><span class="c1">// LE&#39;s slave</span>
+<span class="cp">#define CONFIG_APP_MULTI                  0 </span><span class="c1">//AW33N暂仅支持主机, 待迭代. BLE多机应用，支持2.4g code,支持4主，3主1从，2主2从...</span>
+<span class="cp">#define CONFIG_APP_NONCONN_24G            0 </span><span class="c1">//2.4G 非连接收发</span>
+<span class="cp">#define CONFIG_APP_DONGLE                 0 </span><span class="c1">//AW33N暂不支持, 待迭代. usb + 蓝牙(ble 主机),PC hid设备, 使用需要配置板级CONFIG_BOARD_AW33N_DONGLE</span>
+<span class="cp">#define CONFIG_APP_AT_CHAR_COM            0 </span><span class="c1">//AT com 字符串格式命令</span>
+<span class="cp">#define CONFIG_APP_CUSTOM_DB_UPDATE       0 </span><span class="c1">//自定义双备份升级(串口传输方式), 可用于第三方升级协议接入</span>
+<span class="cp">#define CONFIG_APP_FINDMY                 1 </span><span class="c1">//FINDMY, 使用需要配置板级CONFIG_BOARD_AW33N_FMY</span>
+<span class="cp">#define CONFIG_APP_IDLE                   0 </span><span class="c1">// 空闲任务</span>
+</pre></div>
+</div>
+</section>
+<section id="id3">
+<h3><span class="section-number">3.4.7.2.3. </span>添加苹果授权信息<a class="headerlink" href="#id3" title="Permalink to this heading"></a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>由于findmy配件还需要依赖苹果服务器去做功能的运转，因此还需要向苹果申请对应的授权信息才能成功绑定入网,注意第一次烧写一定要修改以下信息，这个只是JL的示例数据无法正常使用，否则无法配对入网。</p>
+</div>
+<p>授权信息的修改文件位于：<code class="docutils literal notranslate"><span class="pre">ble_fmy_fmna.c</span></code></p>
+<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="c1">//==================================================================================</span>
+<span class="c1">// !!!!!重要说明事项!!!!!!</span>
+<span class="c1">// 下列是测试findmy功能需要填入自己的token信息格式示例</span>
+<span class="c1">// 只能被搜索，不能配对绑定连接; 如要正常使用功能需要向苹果申请自己的token信息替换写入测试</span>
+
+<span class="c1">//用户申请的UID,需要修改填入</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">fmy_serial_number</span><span class="p">[</span><span class="mi">16</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">USER_FMY_SERIAL_NUMBER</span><span class="p">;</span><span class="c1">//JL</span>
+<span class="c1">//用户申请的product_data,需要修改填入</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">fmy_product_data</span><span class="p">[</span><span class="mi">8</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">USER_FMY_PRODUCT_DATA</span><span class="p">;</span><span class="c1">//JL</span>
+
+<span class="c1">//默认使用的base64的公钥key,一般不需要修改</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">fmy_Server_Encryption_Key</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;&quot;</span><span class="p">;</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">fmy_Signature_Verification_Key</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;&quot;</span><span class="p">;</span>
+
+<span class="c1">//用户申请的token,base64格式或者hex格式,需要修改填入</span>
+
+<span class="cp">#if UUID_TOKEN_IS_BASE64_MODE</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">fmy_token_uuid_char</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;&quot;</span><span class="p">;</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">fmy_token_auth_char</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;&quot;</span><span class="p">;</span>
+
+<span class="cp">#else</span>
+
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">fmy_token_uuid_hex</span><span class="p">[</span><span class="mi">16</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+
+<span class="p">};</span>
+
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">fmy_token_auth_hex</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">   </span><span class="p">....</span>
+<span class="p">};</span>
+
+<span class="cp">#endif</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">fmy_serial_number</span></code>：从apple申请的序列序列号</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">fmy_product_data</span></code>：从apple申请的产品信息</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">fmy_Server_Encryption_Key</span></code>：从apple申请的Encryption_Key</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">fmy_Signature_Verification_Key</span></code>：从apple申请的Verification_Key</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">fmy_token_uuid_char</span></code>：从mfi申请的每个产品授权的uuid</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">fmy_token_auth_char</span></code>：从mfi申请的每个产品授权的token</p></li>
+</ul>
+</section>
+<section id="id4">
+<h3><span class="section-number">3.4.7.2.4. </span>添加杰理授权使用<a class="headerlink" href="#id4" title="Permalink to this heading"></a></h3>
+<p>目前JL FindMy SDK对fmna.a库进行授权的方式进行生产样机个数进行收费，有关授权算法的使用介绍如下:</p>
+<p>链接： <a class="reference external" href="https://doc.zh-jieli.com/Tools/zh-cn/mass_prod_tools/multi_auth/index.html">https://doc.zh-jieli.com/Tools/zh-cn/mass_prod_tools/multi_auth/index.html</a></p>
+<p>并且参考以下步骤完成对授权数据的烧录：</p>
+<p>链接：<a class="reference external" href="https://doc.zh-jieli.com/Tools/zh-cn/mass_prod_tools/multi_auth/prod-user.html#authroization-id">https://doc.zh-jieli.com/Tools/zh-cn/mass_prod_tools/multi_auth/prod-user.html#authroization-id</a></p>
+<p>操作步骤提示如下：</p>
+<ul class="simple">
+<li><p>获取授权Lic： 请在下单采购AW33N具体芯片型号时，备注“findmy多算法授权”，并联系珠海杰理客服。</p></li>
+<li><p>修改授权文件名称，并放在cpu的下载目录（apps\app\post_build\bd57\）才能编译生成带算法授权功能的fw文件。其中tkn文件的名字应与<code class="docutils literal notranslate"><span class="pre">isd_config.ini</span></code>的配置信息一致 <code class="docutils literal notranslate"><span class="pre">file_authrunFindmyAW33N.tkn</span></code>，生成完fw文件后使用烧写器进行算法授权信息的烧录</p></li>
+<li><p>运行的芯片第一次需要经过1拖2或者1拖8烧写器（lastest version）烧写授权码；如果你未完成这一步直接烧写固件，如果fw程序运行出现异常复位或者添加调试信息后出现<code class="docutils literal notranslate"><span class="pre">ASSERT-FAILD:</span> <span class="pre">0</span> <span class="pre">fmna</span> <span class="pre">forbidden</span> <span class="pre">cfg!!!</span></code>，说明芯片还没被授权，需要通过烧写器写入授权数据。</p></li>
+</ul>
+<div class="highlight-ini notranslate"><div class="highlight"><pre><span></span><span class="na">// ini文件的最后一段配置</span>
+<span class="k">[FW_ADDITIONAL]</span>
+<span class="na">FILE_LIST</span><span class="o">=</span><span class="s">(file=file_authrunFindmyAW33N.tkn:type=0xec)</span>
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>正确烧写杰理授权数据后，此时之后的固件烧写不会影响杰理的授权数据（除非你擦除了所有的flash数据，非必要不要擦除所有flash数据）。</p>
+</div>
+</section>
+<section id="id5">
+<h3><span class="section-number">3.4.7.2.5. </span>烧录固件<a class="headerlink" href="#id5" title="Permalink to this heading"></a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>如果杰理授权数据已经烧录到芯片里面，并且你也正确的修改了sdk的苹果授权信息,那么现在把findmy固件写入，打开codeblocks工程，<code class="docutils literal notranslate"><span class="pre">apps\demo\transfer\board\bd57\AW33N_transfer.cbp</span></code>,点击编译烧录，编译烧录教程参考：</p>
+</div>
+<p>链接：<a class="reference external" href="https://doc.zh-jieli.com/Tools/zh-cn/dev_tools/build_download/build_with_codeblocks.html">https://doc.zh-jieli.com/Tools/zh-cn/dev_tools/build_download/build_with_codeblocks.html</a></p>
+</section>
+<section id="id6">
+<h3><span class="section-number">3.4.7.2.6. </span>测试使用<a class="headerlink" href="#id6" title="Permalink to this heading"></a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>烧录完上电后，findmy配件会进入软关机状态，用户需要长按ADkey K1开机，开机后默认打开配对广播，此时用户可打开IOS终端查找应用-&gt;物品-&gt;添加其他应用-&gt;搜索到设备-&gt;命名绑定连接</p>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>如果成功连接绑定连接并且可以控制播声，那么恭喜你！已经完成了JL Findmy SDK的上手使用，可以依靠后续章节去开发属于你的findmy应用</p>
+</div>
+</section>
+</section>
+<section id="id7">
+<h2><span class="section-number">3.4.7.3. </span>代码架构介绍<a class="headerlink" href="#id7" title="Permalink to this heading"></a></h2>
+<section id="findmy-sdk">
+<h3><span class="section-number">3.4.7.3.1. </span>FindMy SDK框图介绍<a class="headerlink" href="#findmy-sdk" title="Permalink to this heading"></a></h3>
+<p><img alt="image2" src="../../_images/findmy_sdk_block_diagram.png" /></p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>上图为JL FINDMY SDK的框图架构，依托杰理的平台和fmna协议库，用户工程师不需要关注fmna中findmy状态机的转换运作原理，也不需要关注findmy协议是如何和IOS进行加密交握手完成配对，只需要简单的在我们上层留出的接口和杰理SDK原有的功能去适配自己产品上层的交互逻辑和外设即可。</p>
+</div>
+</section>
+<section id="id8">
+<h3><span class="section-number">3.4.7.3.2. </span>应用层代码文件介绍<a class="headerlink" href="#id8" title="Permalink to this heading"></a></h3>
+<p><img alt="image3" src="../../_images/findmy_code_file_introduction.png" /></p>
+<p>fmy功能接口应用层文件架构介绍见上图</p>
+</section>
+</section>
+<section id="id9">
+<h2><span class="section-number">3.4.7.4. </span>findmy状态介绍<a class="headerlink" href="#id9" title="Permalink to this heading"></a></h2>
+<section id="id10">
+<h3><span class="section-number">3.4.7.4.1. </span>状态介绍<a class="headerlink" href="#id10" title="Permalink to this heading"></a></h3>
+<p>findmy通过状态机的控制会在不同行为场景中转化为不同的状态,常见的状态如下：</p>
+<ol class="arabic simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">等待配对状态（pair</span> <span class="pre">mode）</span></code>：产品还未与苹果设备（例如iPhone或者iPad）配对时，或者产品从Find My应用中移除配对时，此状态会发送等待配对的蓝牙广播。为了尽可能快的被苹果设备发现，此状态会高速广播，功耗比较大。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">配对连接状态(pairing)</span></code>：产品与苹果设备连接完成配对过程，此状态产品与苹果设备交换大量的数据，功耗也比较大，因为此状态出现非常低频， 所以此状态对产品续航影响小。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">高速连接并寻找状态（产品响铃）(high</span> <span class="pre">connected)</span></code>：完成配对的产品，可以在Find My应用中点击 “播放声音”按钮，可以使产品响铃，来找到产品，因为此状态出现低频， 所以此状态对产品续航影响小。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">低速连接状态(low</span> <span class="pre">connected)</span></code>：如果已配对产品与苹果设备重连时，会处于高速连接过程（高速可以理解为产品与苹果设备的数据交互高速很高），如果没有“播放声音”操作，30秒后就会进入低速连接状态。此状态下功耗比较低。如果产品与苹果设备不断开，此状态会一直保持着。</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">慢速广播状态（待机状态）(separated)</span></code>：如果已配对产品与苹果设备远离，产品与苹果设备蓝牙断开了，此时产品就会发送慢速蓝牙广播，等待下一次重连被寻找，如果用户不尝试“播放声音”功能，产品会一直处于此状态。</p></li>
+</ol>
+</section>
+<section id="id11">
+<h3><span class="section-number">3.4.7.4.2. </span>findmy状态回调函数<a class="headerlink" href="#id11" title="Permalink to this heading"></a></h3>
+<ul class="simple">
+<li><p>JL FindMy SDK中在外部设置定义了回调函数供用户捕捉对应的状态以便用户自定义外设行为（例如配对完成后或者解绑有特殊的铃声）。</p></li>
+</ul>
+<p><code class="docutils literal notranslate"><span class="pre">ble_fmy_fmna.c</span></code></p>
+<div class="highlight-C notranslate"><div class="highlight"><pre><span></span><span class="cm">/*</span>
+<span class="cm"> * @brief findmy state callback，状态类别参考FMNA_SM_State_t枚举体</span>
+<span class="cm"> */</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">uint16_t</span><span class="w"> </span><span class="nf">fmy_state_callback</span><span class="p">(</span><span class="n">FMNA_SM_State_t</span><span class="w"> </span><span class="n">fmy_state</span><span class="p">,</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="o">*</span><span class="n">state_string</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;fmy state change-&gt;fmy_state:%s&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">state_string</span><span class="p">);</span>
+<span class="w">    </span><span class="k">switch</span><span class="w"> </span><span class="p">(</span><span class="n">fmy_state</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="no">FMNA_SM_FMNA_PAIR_COMPLETE</span><span class="p">:</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;&gt;&gt;&gt;findmy pair success!!&quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span>
+<span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="no">FMNA_SM_UNPAIR</span><span class="p">:</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;&gt;&gt;&gt;findmy unpair success!!&quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span>
+<span class="w">    </span><span class="k">default</span><span class="o">:</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">fmna_api.h</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">FMNA_SM_BOOT</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">    </span><span class="n">FMNA_SM_PAIR</span><span class="p">,</span>
+<span class="w">    </span><span class="n">FMNA_SM_SEPARATED</span><span class="p">,</span>
+<span class="w">    </span><span class="n">FMNA_SM_NEARBY</span><span class="p">,</span>
+<span class="w">    </span><span class="n">FMNA_SM_CONNECTING</span><span class="p">,</span>
+<span class="w">    </span><span class="n">FMNA_SM_FMNA_PAIR</span><span class="p">,</span>
+<span class="w">    </span><span class="n">FMNA_SM_FMNA_PAIR_COMPLETE</span><span class="p">,</span>
+<span class="w">    </span><span class="n">FMNA_SM_CONNECTED</span><span class="p">,</span>
+<span class="w">    </span><span class="n">FMNA_SM_DISCONNECTING</span><span class="p">,</span>
+<span class="w">    </span><span class="n">FMNA_SM_NOCHANGE</span><span class="p">,</span>
+<span class="w">    </span><span class="n">FMNA_SM_UNPAIR</span>
+<span class="p">}</span><span class="w"> </span><span class="n">FMNA_SM_State_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</section>
+</section>
+<section id="apple-license">
+<h2><span class="section-number">3.4.7.5. </span>apple license和产品信息配置<a class="headerlink" href="#apple-license" title="Permalink to this heading"></a></h2>
+<section id="id12">
+<h3><span class="section-number">3.4.7.5.1. </span>产品信息配置<a class="headerlink" href="#id12" title="Permalink to this heading"></a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">ble_fmy.c</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">FMY_ManufacturerName</span><span class="p">[</span><span class="mi">64</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;Zhuhai Jieli Technology Co.,Ltd.&quot;</span><span class="p">;</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">FMY_ModelName</span><span class="p">[</span><span class="mi">64</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;JLtag&quot;</span><span class="p">;</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">FMY_AccessoryCategory</span><span class="p">[</span><span class="mi">8</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="n">FMY_CATEGORY_Finder</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">};</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">FMY_ManufacturerName</span></code>：公司名称</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">FMY_ModelName</span></code>：配件名字</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">FMY_AccessoryCategory</span></code>：产品类型</p></li>
+</ul>
+<p><code class="docutils literal notranslate"><span class="pre">ble_fmy_cfg.h</span></code></p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">TOKEN_ID_PRODUCTION_MODE</span></code>:选择debug模式还是production</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">FMY_FW_VERSION_MAJOR_NUMBER</span></code>:固件主要版本</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">FMY_FW_VERSION_MINOR_NUMBER</span></code>:固件次要版本</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">FMY_FW_VERSION_REVISION_NUMBER</span></code>:固件修订版本号</p></li>
+</ul>
+<p>固件版本需遵循以下规则</p>
+<div class="highlight-tex notranslate"><div class="highlight"><pre><span></span>The firmware revision string shall use the x[.y[.z]] format where :
+• &lt;x&gt; is the major version number, required.
+• &lt;y&gt; is the minor version number, required if it is non zero or if &lt;z&gt; is present.
+• &lt;z&gt; is the revision version number, required if non zero.
+</pre></div>
+</div>
+</section>
+<section id="id13">
+<h3><span class="section-number">3.4.7.5.2. </span>apple license信息配置和说明<a class="headerlink" href="#id13" title="Permalink to this heading"></a></h3>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">ble_fmy_cfg</span><span class="p">.</span><span class="n">h</span>
+<span class="cp">#define  UUID_TOKEN_IS_BASE64_MODE                    1 </span><span class="c1">//0--hex,   1--base64</span>
+
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">fmy_serial_number</span><span class="p">[</span><span class="mi">16</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;&quot;</span><span class="p">;</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">fmy_product_data</span><span class="p">[</span><span class="mi">8</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{};</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">fmy_Server_Encryption_Key</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;&quot;</span><span class="p">;</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">fmy_Signature_Verification_Key</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;&quot;</span><span class="p">;</span>
+
+
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">fmy_token_uuid_char</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;&quot;</span><span class="p">;</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">fmy_token_auth_char</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;&quot;</span><span class="p">;</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">TOKEN_ID_PRODUCTION_MODE</span></code>:产品模式选择（debug和production）</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">UUID_TOKEN_IS_BASE64_MODE</span></code>:UUID和TOKEN数据格式（hex：以十六进制填入，base64：以base64数据格式填入）</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">fmy_serial_number</span></code>：从apple申请的序列序列号</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">fmy_product_data</span></code>：从apple申请的产品信息</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">fmy_Server_Encryption_Key</span></code>：从apple申请的Encryption_Key</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">fmy_Signature_Verification_Key</span></code>：从apple申请的Verification_Key</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">fmy_token_uuid_char</span></code>：从mfi申请的每个产品授权的uuid</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">fmy_token_auth_char</span></code>：从mfi申请的每个产品授权的token</p></li>
+</ul>
+<p>有关apple findmy开发资格申请可参考以下链接：</p>
+<p><a class="reference external" href="https://www.apple.com/newsroom/2021/04/apples-find-my-network-now-offers-new-third-party-finding-experiences/">https://www.apple.com/newsroom/2021/04/apples-find-my-network-now-offers-new-third-party-finding-experiences/</a></p>
+<p>授权信息写入函数如下：</p>
+<p><code class="docutils literal notranslate"><span class="pre">ble_fmy_fmna.c</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cm">/*************************************************************************************************/</span>
+<span class="w"> </span><span class="cm">/*!</span>
+<span class="cm"> *  \brief      配置用户认证信息</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \param      [in]</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \return</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \note  token信息写入，慎重修改！！！！！！</span>
+<span class="cm"> */</span>
+<span class="w"> </span><span class="cm">/*************************************************************************************************/</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">fmy_set_user_infomation</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">ret_code_t</span><span class="w"> </span><span class="n">ret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">FMY_SUCCESS</span><span class="p">;</span>
+<span class="w">    </span><span class="n">fmna_input_cfg_t</span><span class="w"> </span><span class="n">input_cfg</span><span class="p">;</span>
+
+<span class="w">    </span><span class="n">fmna_user_cfg_set_patch</span><span class="p">(</span><span class="n">fmy_user_config_path</span><span class="p">);</span>
+<span class="w">    </span><span class="n">fmna_set_product_data</span><span class="p">(</span><span class="n">fmy_product_data</span><span class="p">);</span>
+<span class="w">    </span><span class="n">fmna_set_crypto_enc_key_config</span><span class="p">(</span><span class="n">fmy_Server_Encryption_Key</span><span class="p">,</span><span class="w"> </span><span class="n">fmy_Signature_Verification_Key</span><span class="p">);</span>
+
+<span class="w">    </span><span class="c1">//!!!配置区写入有效的token,为空时默认写入一次，使用后token会被手机更新</span>
+<span class="w">    </span><span class="c1">//注意不要重复写入,以免token被手机更新后,丢失失效</span>
+<span class="w">    </span><span class="kt">uint8_t</span><span class="w"> </span><span class="o">*</span><span class="n">data_ram</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">zalloc</span><span class="p">(</span><span class="mi">16</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1024</span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">data_ram</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">fmna_user_cfg_set_patch</span><span class="p">(</span><span class="n">fmy_user_config_path</span><span class="p">);</span>
+<span class="w">        </span><span class="n">ret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">fmna_user_cfg_open</span><span class="p">();</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ret</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">FMY_SUCCESS</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;open user_cfg fail,%d&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">ret</span><span class="p">);</span>
+<span class="w">            </span><span class="k">goto</span><span class="w"> </span><span class="n">w_end_free</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">fmna_user_cfg_is_exist</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="c1">//用户可确定保存的token是否有效，如果无效可修改流程，写入新的token替换</span>
+<span class="w">            </span><span class="c1">//注意不要重复写入,以免token被手机更新后,丢失失效</span>
+<span class="w">            </span><span class="n">fmy_read_last_user_config</span><span class="p">();</span>
+<span class="w">            </span><span class="n">fmna_user_cfg_close</span><span class="p">();</span>
+<span class="w">            </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;exist user_cfg info&quot;</span><span class="p">);</span>
+<span class="w">            </span><span class="k">goto</span><span class="w"> </span><span class="n">w_end_free</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+
+<span class="w">        </span><span class="c1">//配置区有效，并且为空才写入</span>
+<span class="w">        </span><span class="n">input_cfg</span><span class="p">.</span><span class="n">serial_number</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">fmy_serial_number</span><span class="p">;</span>
+<span class="w">        </span><span class="n">input_cfg</span><span class="p">.</span><span class="n">uuid</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">data_ram</span><span class="p">;</span>
+<span class="w">        </span><span class="n">input_cfg</span><span class="p">.</span><span class="n">token</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&amp;</span><span class="n">data_ram</span><span class="p">[</span><span class="mi">16</span><span class="p">];</span>
+
+<span class="cp">#if UUID_TOKEN_IS_BASE64_MODE</span>
+<span class="w">        </span><span class="kt">int</span><span class="w"> </span><span class="n">len</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">uuid_str_to_hex</span><span class="p">(</span><span class="n">fmy_token_uuid_char</span><span class="p">,</span><span class="w"> </span><span class="n">input_cfg</span><span class="p">.</span><span class="n">uuid</span><span class="p">);</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">len</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="mi">16</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;err uuid char&quot;</span><span class="p">);</span>
+<span class="w">            </span><span class="n">ret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">FMY_ERROR_INVALID_DATA</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">len</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">fmna_Base64Decode</span><span class="p">(</span><span class="n">fmy_token_auth_char</span><span class="p">,</span><span class="w"> </span><span class="n">input_cfg</span><span class="p">.</span><span class="n">token</span><span class="p">,</span><span class="w"> </span><span class="mi">1024</span><span class="p">);</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">len</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;err token char&quot;</span><span class="p">);</span>
+<span class="w">                </span><span class="n">ret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">FMY_ERROR_INVALID_DATA</span><span class="p">;</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="cp">#else</span>
+<span class="w">        </span><span class="n">memcpy</span><span class="p">(</span><span class="n">input_cfg</span><span class="p">.</span><span class="n">uuid</span><span class="p">,</span><span class="w"> </span><span class="n">fmy_token_uuid_hex</span><span class="p">,</span><span class="w"> </span><span class="mi">16</span><span class="p">);</span>
+<span class="w">        </span><span class="n">memcpy</span><span class="p">(</span><span class="n">input_cfg</span><span class="p">.</span><span class="n">token</span><span class="p">,</span><span class="w"> </span><span class="n">fmy_token_auth_hex</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">fmy_token_auth_hex</span><span class="p">));</span>
+
+<span class="cp">#endif</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ret</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">FMY_SUCCESS</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">ret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">fmna_user_cfg_write</span><span class="p">(</span><span class="o">&amp;</span><span class="n">input_cfg</span><span class="p">);</span>
+<span class="w">            </span><span class="n">fmna_user_cfg_close</span><span class="p">();</span>
+<span class="w">        </span><span class="p">}</span>
+
+<span class="nl">w_end_free</span><span class="p">:</span>
+<span class="w">        </span><span class="n">free</span><span class="p">(</span><span class="n">data_ram</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">ret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">FMY_ERROR_NO_MEM</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ret</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">FMY_SUCCESS</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;set user_cfg succ&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;set user_cfg fail,%d&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">ret</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">ret</span><span class="p">;</span>
+<span class="p">}</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">fmna_user_cfg_is_exist</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="c1">//用户可确定保存的token是否有效，如果无效可修改流程，写入新的token替换</span>
+<span class="w">            </span><span class="c1">//注意不要重复写入,以免token被手机更新后,丢失失效</span>
+<span class="w">            </span><span class="n">fmy_read_last_user_config</span><span class="p">();</span>
+<span class="w">            </span><span class="n">fmna_user_cfg_close</span><span class="p">();</span>
+<span class="w">            </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;exist user_cfg info&quot;</span><span class="p">);</span>
+<span class="w">            </span><span class="k">goto</span><span class="w"> </span><span class="n">w_end_free</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>参考上述流程，如果当前授权数据不正确，可以注释掉这部分逻辑重新烧录新的apple授权数据，但上电更新后，需要重新打开这段代码再烧一次回来避免每次上电后又覆盖之前的apple授权数据信息。 其中fmy_token_uuid_char和fmy_token_auth_char都将写入在flash自定义区域，并且在每次配对绑定时会进行轮转，不可随意擦除此区域数据，否则之后将无法成功绑定，起始地址和大小如下,可在isd_config.ini见。</p>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">isd_config.ini</span></code></p>
+<div class="highlight-ini notranslate"><div class="highlight"><pre><span></span><span class="k">[RESERVED_EXPAND_CONFIG]</span>
+<span class="c1">#ifdef CONFIG_FINDMY_INFO_ENABLE</span>
+<span class="c1">#if CONFIG_FINDMY_INFO_ENABLE &amp;&amp; CONFIG_ONLY_GRENERATE_ALIGN_4K_CODE</span>
+<span class="na">FINDMY_ADR</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">CONFIG_FINDMY_INFO_ADDR</span><span class="c1">;</span>
+<span class="na">FINDMY_LEN</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">CONFIG_FINDMY_INFO_LEN</span><span class="c1">;</span>
+<span class="na">FINDMY_OPT</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">CONFIG_FINDMY_INFO_OPT</span><span class="c1">;</span>
+</pre></div>
+</div>
+</section>
+<section id="fmy">
+<h3><span class="section-number">3.4.7.5.3. </span>fmy功能特性设置<a class="headerlink" href="#fmy" title="Permalink to this heading"></a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">fmna_api.h</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//Accessory capability</span>
+<span class="cp">#define FMY_CAPABILITY_SUPPORTS_PLAY_SOUND            BIT(0) </span><span class="c1">//Supports play sound</span>
+<span class="cp">#define FMY_CAPABILITY_SUPPORTS_MOTION_DETECTOR_UT    BIT(1) </span><span class="c1">//Supports motion detector UT</span>
+<span class="cp">#define FMY_CAPABILITY_SUPPORTS_SN_LOOKUP_BY_NFC      BIT(2) </span><span class="c1">//Supports serial number lookup by NFC</span>
+<span class="cp">#define FMY_CAPABILITY_SUPPORTS_SN_LOOKUP_BY_BLE      BIT(3) </span><span class="c1">//Supports serial number lookup by BLE</span>
+<span class="cp">#define FMY_CAPABILITY_SUPPORTS_FW_UPDATE_SERVICE     BIT(4) </span><span class="c1">//Supports ﬁrmware update service</span>
+<span class="n">ble_fmy</span><span class="p">.</span><span class="n">c</span>
+<span class="c1">//set capability</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">FMY_AccessoryCapabilities</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="p">(</span><span class="n">FMY_CAPABILITY_SUPPORTS_PLAY_SOUND</span>
+
+<span class="cp">#if FMY_OTA_SUPPORT_CONFIG</span>
+<span class="w">    </span><span class="o">|</span><span class="w"> </span><span class="n">FMY_CAPABILITY_SUPPORTS_FW_UPDATE_SERVICE</span>
+<span class="cp">#endif</span>
+
+<span class="cp">#if TCFG_GSENSOR_ENABLE</span>
+<span class="w">    </span><span class="o">|</span><span class="w"> </span><span class="n">FMY_CAPABILITY_SUPPORTS_MOTION_DETECTOR_UT</span>
+<span class="cp">#endif</span>
+
+<span class="w">    </span><span class="o">|</span><span class="w"> </span><span class="n">FMY_CAPABILITY_SUPPORTS_SN_LOOKUP_BY_BLE</span><span class="p">),</span>
+<span class="w">    </span><span class="mh">0x00</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span>
+<span class="p">};</span>
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>AccessoryCapabilities描述了findmy配件支持的各种功能，默认打开play sound和serial_number_look_up功能，motion_detection和uarp用户可根据产品特性选择打开对应的宏控制，如何控制可见下表:</p>
+</div>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Characteristic name</p></th>
+<th class="head"><p>Data type</p></th>
+<th class="head"><p>Size(octets)</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Accessory capability</p></td>
+<td><p>Uint32</p></td>
+<td><p>4</p></td>
+<td><p>Bit 0 : Supports play sound Bit 1 :Supports motion detector UT Bit 2 : Supports serial number lookup by NFC Bit 3 : Supports serial number lookup by BLE Bit 4: Supports firmware update service</p></td>
+</tr>
+</tbody>
+</table>
+<ul class="simple">
+<li><p>例如我要打开playSound, Supports serial number lookup by BLE, motion detector，firmware update service 功能，则可以将这个数组的第一个字节的前五个bit设置对应的二进制值即可：10101，由于findmy产品定位是防丢器，其中motion detection和play sound是否需要取决于产品的体积，当符合以下所有标准则需要这两项功能：</p></li>
+</ul>
+<blockquote>
+<div><ul class="simple">
+<li><p>The accessory is ≤ 30 cm in at least one dimension.</p></li>
+<li><p>The accessory is ≤ 18 cm X 13 cm in two of its dimensions.</p></li>
+<li><p>The accessory is ≤ 250 cm3 in three dimensional space.</p></li>
+</ul>
+</div></blockquote>
+</section>
+</section>
+<section id="play-sound">
+<h2><span class="section-number">3.4.7.6. </span>play sound功能<a class="headerlink" href="#play-sound" title="Permalink to this heading"></a></h2>
+<section id="id14">
+<h3><span class="section-number">3.4.7.6.1. </span>play sound功能介绍<a class="headerlink" href="#id14" title="Permalink to this heading"></a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>play sound功能是fmna官方定义的近距离查找功能，<code class="docutils literal notranslate"><span class="pre">SDK中默认打开</span></code>，当IOS终端靠近findmy设备并且点击findmy app 的播放声音的按键则可以通过ble连接gatt控制触发这种行为，SDK中默认的方案使用GPIO驱动蜂鸣器(有源或无源)来实现响声。</p>
+</div>
+</section>
+<section id="id15">
+<h3><span class="section-number">3.4.7.6.2. </span>play sound配置<a class="headerlink" href="#id15" title="Permalink to this heading"></a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">board_aw33n_fmy_cfg.h</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//*********************************************************************************//</span>
+<span class="c1">//                                 fmy                                        //</span>
+<span class="c1">//*********************************************************************************//</span>
+<span class="cp">#define  SOUND_GPIO_PORT                    IO_PORTA_00</span>
+<span class="cp">#define  SOUND_PASSIVE_BUZZER               ENABLE_THIS_MOUDLE                      </span><span class="c1">// 是否采用无源蜂鸣器-PWM推声</span>
+
+<span class="cp">#if SOUND_PASSIVE_BUZZER</span>
+<span class="cp">#define DEV_SOUND_PWM_CH                    pwm_ch0                                 </span><span class="c1">//选择PWM输出通道</span>
+<span class="cp">#endif</span>
+</pre></div>
+</div>
+<p>其中：</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">SOUND_GPIO_PORT</span></code>为蜂鸣器驱动GPIO口</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">SOUND_PASSIVE_BUZZER</span></code>为是否采用无源蜂鸣器发声（用pwm波推声），DISABLE则采用有源蜂鸣器驱动，只是简单的GPIO翻转来驱动发声</p></li>
+</ul>
+</section>
+<section id="id16">
+<h3><span class="section-number">3.4.7.6.3. </span>play sound 驱动函数<a class="headerlink" href="#id16" title="Permalink to this heading"></a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">ble_fmy_fmna.c</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#if SOUND_PASSIVE_BUZZER</span>
+<span class="c1">// 无源蜂鸣器需要交流信号去驱动，用gptimer-pwm来推信号</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;gptimer.h&quot;</span>
+<span class="k">static</span><span class="w"> </span><span class="n">u32</span><span class="w"> </span><span class="n">gptimer_pwm_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">fmy_sound_passive_buzzer_init</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">gptimer_pwm_id</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">const</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">gptimer_config</span><span class="w"> </span><span class="n">pwm_config</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="p">.</span><span class="n">pwm</span><span class="p">.</span><span class="n">freq</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">DEV_SOUND_PWM_FREQ</span><span class="p">,</span><span class="w"> </span><span class="c1">//设置输出频率</span>
+<span class="w">            </span><span class="p">.</span><span class="n">pwm</span><span class="p">.</span><span class="n">duty</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">DEV_SOUND_PWM_DUTY</span><span class="p">,</span><span class="w"> </span><span class="c1">//设置占空比</span>
+<span class="w">            </span><span class="p">.</span><span class="n">pwm</span><span class="p">.</span><span class="n">port</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">((</span><span class="n">u32</span><span class="p">)(</span><span class="n">SOUND_GPIO_PORT</span><span class="p">))</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mi">16</span><span class="p">,</span><span class="w"> </span><span class="c1">//设置pwm输出IO_ PORTA_02</span>
+<span class="w">            </span><span class="p">.</span><span class="n">pwm</span><span class="p">.</span><span class="n">pin</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">BIT</span><span class="p">(((</span><span class="n">u32</span><span class="p">)(</span><span class="n">SOUND_GPIO_PORT</span><span class="p">))</span><span class="w"> </span><span class="o">%</span><span class="w"> </span><span class="mi">16</span><span class="p">),</span><span class="w"> </span><span class="c1">//设置pwm输出IO_PORTA_02</span>
+<span class="w">            </span><span class="p">.</span><span class="n">mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">GPTIMER_MODE_PWM</span><span class="p">,</span><span class="w"> </span><span class="c1">//设置工作模式</span>
+<span class="w">        </span><span class="p">};</span>
+<span class="w">        </span><span class="n">gptimer_pwm_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">gptimer_init</span><span class="p">(</span><span class="n">TIMER1</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">pwm_config</span><span class="p">);</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;gptimer pwm init id: 0x%x&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">gptimer_pwm_id</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">fmy_sound_passive_onoff</span><span class="p">(</span><span class="kt">bool</span><span class="w"> </span><span class="n">on_off</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="c1">// 开关低功耗，pwm模块会在低功耗时被关闭</span>
+<span class="w">    </span><span class="n">fmy_state_idle_set_active</span><span class="p">(</span><span class="n">on_off</span><span class="p">);</span>
+<span class="w">    </span><span class="c1">// 开、关pwm输出</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">on_off</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">gpio_set_mode</span><span class="p">(</span><span class="n">IO_PORT_SPILT</span><span class="p">(</span><span class="n">SOUND_GPIO_PORT</span><span class="p">),</span><span class="w"> </span><span class="n">PORT_OUTPUT_LOW</span><span class="p">);</span><span class="w"> </span><span class="c1">//IO口设为输出</span>
+<span class="w">        </span><span class="n">gptimer_set_pwm_freq</span><span class="p">(</span><span class="n">gptimer_pwm_id</span><span class="p">,</span><span class="w"> </span><span class="n">DEV_SOUND_PWM_FREQ</span><span class="p">);</span>
+<span class="w">        </span><span class="n">gptimer_set_pwm_duty</span><span class="p">(</span><span class="n">gptimer_pwm_id</span><span class="p">,</span><span class="w"> </span><span class="n">DEV_SOUND_PWM_DUTY</span><span class="p">);</span><span class="w"> </span><span class="c1">//设置pwm占空比</span>
+<span class="w">        </span><span class="n">gptimer_start</span><span class="p">(</span><span class="n">gptimer_pwm_id</span><span class="p">);</span><span class="w"> </span><span class="c1">//启动timer</span>
+<span class="w">        </span><span class="n">gptimer_pwm_flip</span><span class="p">(</span><span class="n">gptimer_pwm_id</span><span class="p">);</span><span class="w"> </span><span class="c1">//pwm翻转</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;gptimer pwm on&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">gpio_set_mode</span><span class="p">(</span><span class="n">IO_PORT_SPILT</span><span class="p">(</span><span class="n">SOUND_GPIO_PORT</span><span class="p">),</span><span class="w"> </span><span class="n">PORT_HIGHZ</span><span class="p">);</span><span class="w"> </span><span class="c1">//IO口设为高阻</span>
+<span class="w">        </span><span class="n">gptimer_pause</span><span class="p">(</span><span class="n">gptimer_pwm_id</span><span class="p">);</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;gptimer pwm off&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+<span class="cp">#endif</span>
+
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">fmy_sound_timer_control</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">DEV_SOUND_STATE</span><span class="p">(</span><span class="n">__fydata</span><span class="o">-&gt;</span><span class="n">sound_onoff</span><span class="p">);</span>
+<span class="w">    </span><span class="n">__fydata</span><span class="o">-&gt;</span><span class="n">sound_onoff</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">!</span><span class="n">__fydata</span><span class="o">-&gt;</span><span class="n">sound_onoff</span><span class="p">;</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>用户可以自行修改这部分声音外设逻辑来达到自己的发声效果</p>
+</div>
+</section>
+</section>
+<section id="motion-detection">
+<h2><span class="section-number">3.4.7.7. </span>Motion Detection功能<a class="headerlink" href="#motion-detection" title="Permalink to this heading"></a></h2>
+<section id="id17">
+<h3><span class="section-number">3.4.7.7.1. </span>Motion Detection功能介绍<a class="headerlink" href="#id17" title="Permalink to this heading"></a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>由于findmy产品定位为防丢器协议，因此为了如何防止findmy设备被用于恶意跟踪，findmy协议设计了Motion Detection功能，当别人的设备混入您的随身物品时，并跟踪超过一段时间（设备远离拥有者设备时将会处于待机分离状态），此时设备将会开启加速度传感器gsensor检测设备是否移动，当移动时，将会发出响声提醒此时你正在被findmy设备跟踪。JL FINDMY SDK中默认集成了三种加速度传感器来采集加速度数据来完成这个功能。</p>
+</div>
+</section>
+<section id="gsensor">
+<h3><span class="section-number">3.4.7.7.2. </span>gsensor外设配置<a class="headerlink" href="#gsensor" title="Permalink to this heading"></a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>默认采用软件IIC的方式驱动加速度传感器来获取加速度数据，可以根据产品外围设计选择io口和gsensor驱动类型，也可以参照原有代码架构自行添加加速度传感器型号并调试功能。</p>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">board_aw33n_fmy_cfg.h</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//*********************************************************************************//</span>
+<span class="c1">//                                  g-sensor配置                                   //</span>
+<span class="c1">//*********************************************************************************//</span>
+<span class="cp">#define TCFG_GSENSOR_ENABLE                       1     </span><span class="c1">//gSensor使能</span>
+<span class="c1">// 选择findmy产品使用的加速度传感器，需有且只选一款</span>
+<span class="cp">#define TCFG_SC7A20_EN                            1</span>
+<span class="cp">#define TCFG_SC7A20_E_EN                          0</span>
+<span class="cp">#define TCFG_MSA310_EN                            0</span>
+
+<span class="cp">#define GSENSOR_POWER_IO                          1 </span><span class="c1">// gsensor是否采用IO口供电，如不采用IO口供电，需置零</span>
+<span class="cp">#if GSENSOR_POWER_IO</span>
+<span class="cp">#define GSENSOR_POWER_IO_PORT                     PORTA</span>
+<span class="cp">#define GSENSOR_POWER_IO_PIN                      PORT_PIN_4</span>
+<span class="cp">#define GSENSOR_POWER_IO_MODE                     PORT_OUTPUT_HIGH</span>
+<span class="cp">#define GSENSOR_POWER_IO_DRIVE                    PORT_DRIVE_STRENGT_2p4mA</span>
+<span class="cp">#endif</span>
+
+<span class="cp">#define _IIC_USE_HW                            </span><span class="c1">//硬件IIC, 缩短通信时间</span>
+
+<span class="c1">//*********************************************************************************//</span>
+<span class="c1">//                                 IIC配置                                        //</span>
+<span class="c1">//*********************************************************************************//</span>
+<span class="cp">#define TCFG_IIC_ROLE                          IIC_MASTER</span>
+<span class="cp">#define TCFG_IIC_SCL_IO                        IO_PORTA_07             </span><span class="c1">//IIC  CLK脚选择</span>
+<span class="cp">#define TCFG_IIC_SDA_IO                        IO_PORTA_06             </span><span class="c1">//IIC  DAT脚选择</span>
+<span class="cp">#define TCFG_IIC_IO_MODE                       PORT_INPUT_PULLUP_10K   </span><span class="c1">//IIC配置IO模式, 上拉或浮空</span>
+<span class="cp">#define TCFG_IIC_MASTER_FREQ                   100000                  </span><span class="c1">//iic频率(hz)</span>
+</pre></div>
+</div>
+</section>
+<section id="id18">
+<h3><span class="section-number">3.4.7.7.3. </span>gsensor调试功能<a class="headerlink" href="#id18" title="Permalink to this heading"></a></h3>
+<p>以下步骤为为测试gsensor初始化和工作是否正常</p>
+<p>打开gsensor相关文件打印</p>
+<p><code class="docutils literal notranslate"><span class="pre">Motion_api.h</span></code></p>
+<div class="highlight-diff notranslate"><div class="highlight"><pre><span></span><span class="gd">- #define GSENSOR_PRINTF_ENABLE             0//contrl debug printf</span>
+<span class="gi">+ #define GSENSOR_PRINTF_ENABLE             1//contrl debug printf</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">app_config.h</span></code></p>
+<div class="highlight-diff notranslate"><div class="highlight"><pre><span></span><span class="w">//debug for test sensor is moving</span>
+<span class="gd">- #define FMY_DEBUG_TEST_MOTION_DETETION     0</span>
+<span class="gi">+ #define FMY_DEBUG_TEST_MOTION_DETETION     1</span>
+</pre></div>
+</div>
+<p>按键测试（短按两下adkey1每10s采集一次gsensor数据进行运动检测，而后再短按两下adkey1关闭gsensor数据采集）。</p>
+<p><code class="docutils literal notranslate"><span class="pre">ble_fmy_fmna.c</span></code></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>    if (event_type == KEY_EVENT_DOUBLE_CLICK) {
+        switch (key_value) {
+        case TCFG_ADKEY_VALUE0:
+#if FMY_DEBUG_TEST_MOTION_DETETION
+            if (motion_test_flag) {
+                sensor_init();
+                motion_test_id = sys_timer_add(NULL, fmy_test_get_send_sensor_data, 10000);
+            } else {
+                sys_timer_del(motion_test_id);
+                motion_test_id = 0;
+                sensor_deinit();
+            }
+            motion_test_flag = !motion_test_flag;
+#endif
+
+            break;
+        }
+    }
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>如果传感器初始化和采集数据正常，可以尝试移动旋转传感器观察打印信息看是否检测到移动，如未观测到，则需要检测传感器是否工作正常。</p>
+</div>
+</section>
+</section>
+<section id="uarp">
+<h2><span class="section-number">3.4.7.8. </span>UARP功能<a class="headerlink" href="#uarp" title="Permalink to this heading"></a></h2>
+<section id="id19">
+<h3><span class="section-number">3.4.7.8.1. </span>UARP简介<a class="headerlink" href="#id19" title="Permalink to this heading"></a></h3>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>UARP协议是apple 私有的固件升级协议，JL FINDMY SDK已经接入了UARP固件升级功能，用户只需要打开配置即可。</p>
+</div>
+</section>
+<section id="id20">
+<h3><span class="section-number">3.4.7.8.2. </span>使用介绍<a class="headerlink" href="#id20" title="Permalink to this heading"></a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">board_aw33n_fmy_global_build_cfg.h</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define CONFIG_DOUBLE_BANK_ENABLE               1       </span><span class="c1">//单双备份选择(若打开了改宏,FLASH结构变为双备份结构，适用于接入第三方协议的OTA， PS: JL-OTA同样支持双备份升级, 需要根据实际FLASH大小同时配置CONFIG_FLASH_SIZE)</span>
+<span class="cp">#define CONFIG_DB_UPDATE_DATA_GENERATE_EN       1       </span><span class="c1">// generate db_update_data.bin</span>
+<span class="cp">#define UPDATE_V2_EN                            1           </span><span class="c1">// 升级功能使能</span>
+</pre></div>
+</div>
+<p>这三个宏也对应打开<code class="docutils literal notranslate"><span class="pre">FMY_AccessoryCapabilities</span></code>的<code class="docutils literal notranslate"><span class="pre">FMY_CAPABILITY_SUPPORTS_FW_UPDATE_SERVICE</span></code>的特性</p>
+<p><code class="docutils literal notranslate"><span class="pre">ble_fmy_ota.h</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//配置支持UARP功能需要开3个SDK配置: 双备份,OTA ENABLE, OTA_BIN file</span>
+<span class="cp">#if (CONFIG_DOUBLE_BANK_ENABLE &amp;&amp; UPDATE_V2_EN &amp;&amp; CONFIG_DB_UPDATE_DATA_GENERATE_EN)</span>
+<span class="cp">#define FMY_OTA_SUPPORT_CONFIG             1</span>
+<span class="cp">#else</span>
+<span class="cp">#define FMY_OTA_SUPPORT_CONFIG             0 </span><span class="c1">//fixed 0</span>
+<span class="cp">#endif</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">ble_fmy.c</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//set capability</span>
+<span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">FMY_AccessoryCapabilities</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="p">.....</span>
+<span class="cp">#if FMY_OTA_SUPPORT_CONFIG</span>
+<span class="w">    </span><span class="o">|</span><span class="w"> </span><span class="n">FMY_CAPABILITY_SUPPORTS_FW_UPDATE_SERVICE</span>
+<span class="cp">#endif</span>
+<span class="p">.....</span>
+<span class="p">};</span>
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>值得注意的是，打开UARP功能后，编译烧录时可能会提示flash不足的问题，可以尝试关闭一些打印开关后重新调试。(选择512k的flash)</p>
+</div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//flash size vaule definition</span>
+<span class="cp">#define FLASH_SIZE_256K							0x40000</span>
+<span class="cp">#define FLASH_SIZE_512K							0x80000</span>
+<span class="cp">#define FLASH_SIZE_1M							0x100000</span>
+<span class="cp">#define FLASH_SIZE_2M							0x200000</span>
+<span class="cp">#define FLASH_SIZE_4M							0x400000</span>
+
+<span class="cp">#define CONFIG_FLASH_SIZE                       FLASH_SIZE_512K    </span><span class="c1">//配置FLASH大小</span>
+
+<span class="c1">//存放token信息</span>
+<span class="cp">#define CONFIG_FINDMY_INFO_ENABLE      		    1		</span><span class="c1">//配置是否支持FINDMY存储</span>
+<span class="cp">#if CONFIG_FINDMY_INFO_ENABLE</span>
+<span class="cp">#if(CONFIG_FLASH_SIZE == FLASH_SIZE_1M)</span>
+<span class="c1">//INI里面有个规则是VM一定会放到最前面</span>
+<span class="cp">#define CONFIG_VM_ADDR                          0xFA000 </span><span class="c1">//8K</span>
+<span class="cp">#define CONFIG_BTIF_ADDR	                    0xFC000 </span><span class="c1">//4k</span>
+<span class="cp">#define CONFIG_BTIF_LEN		                    0x1000</span>
+<span class="cp">#define CONFIG_BTIF_OPT		                    1</span>
+<span class="cp">#define CONFIG_FINDMY_INFO_ADDR	                0xFD000 </span><span class="c1">//config user space</span>
+<span class="cp">#define CONFIG_FINDMY_INFO_LEN	                0x2000  </span><span class="c1">//need 8K</span>
+<span class="cp">#define CONFIG_FINDMY_INFO_OPT	                1</span>
+
+<span class="cp">#else</span>
+<span class="cp">#define CONFIG_VM_ADDR                          0x7A000 </span><span class="c1">//8K</span>
+<span class="cp">#define CONFIG_BTIF_ADDR	                    0x7C000 </span><span class="c1">//4k</span>
+<span class="cp">#define CONFIG_BTIF_LEN		                    0x1000</span>
+<span class="cp">#define CONFIG_BTIF_OPT		                    1</span>
+<span class="cp">#define CONFIG_FINDMY_INFO_ADDR	                0x7D000 </span><span class="c1">//config user space</span>
+<span class="cp">#define CONFIG_FINDMY_INFO_LEN	                0x2000  </span><span class="c1">//need 8K</span>
+<span class="cp">#define CONFIG_FINDMY_INFO_OPT	                1</span>
+
+<span class="cp">#endif</span>
+<span class="cp">#endif</span>
+
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">app_config.h</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span>#ifdef CONFIG_RELEASE_ENABLE
+#define LIB_DEBUG    0
+#else
+- #define LIB_DEBUG    1
++ #define LIB_DEBUG    0
+#endif
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">log_config.c</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_v_GATT_COMM</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_i_GATT_COMM</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_d_GATT_COMM</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_w_GATT_COMM</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_e_GATT_COMM</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+
+<span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_v_GATT_SERVER</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_i_GATT_SERVER</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_d_GATT_SERVER</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_w_GATT_SERVER</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_e_GATT_SERVER</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+
+<span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_v_GATT_CLIENT</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_i_GATT_CLIENT</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_d_GATT_CLIENT</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_w_GATT_CLIENT</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">log_tag_const_e_GATT_CLIENT</span><span class="w"> </span><span class="nf">AT</span><span class="p">(.</span><span class="n">LOG_TAG_CONST</span><span class="p">)</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+</pre></div>
+</div>
+</section>
+<section id="id21">
+<h3><span class="section-number">3.4.7.8.3. </span>UARP功能使用测试<a class="headerlink" href="#id21" title="Permalink to this heading"></a></h3>
+<ul class="simple">
+<li><p>首先按照快速上手的章节成功完成了findmy的绑定配置并且配置了UARP功能，打印显示UARP功能已开启，完成绑定连接后可以看到固件的版本号</p></li>
+</ul>
+<p><img alt="image-20240425141254784" src="../../_images/image-20240425141254784.png" /></p>
+<p><img alt="IMG_0046(20240425-135542)" src="../../_images/IMG_0046%2820240425-135542%29.png" /></p>
+<ul class="simple">
+<li><p>在sdk工程修改<code class="docutils literal notranslate"><span class="pre">ble_fmy_cfg.h</span></code>文件将默认版本号修改（需要领先于当前版本号）</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//===============================================================</span>
+<span class="c1">//firmware version config</span>
+<span class="cp">#define  FMY_FW_VERSION_MAJOR_NUMBER                  1</span>
+<span class="cp">#define  FMY_FW_VERSION_MINOR_NUMBER                  0</span>
+<span class="cp">#define  FMY_FW_VERSION_REVISION_NUMBER               10</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>重新编译工程，可以在<code class="docutils literal notranslate"><span class="pre">apps\app\post_build\bd57\</span></code>看到新生成的<code class="docutils literal notranslate"><span class="pre">db_update_data.bin</span></code>文件，可以使用改文件进行UARP文件的打包</p></li>
+</ul>
+<p><img alt="image-20240425142011267" src="../../_images/db_bin_file.png" /></p>
+<ul>
+<li><p>使用U盘将该文件传输到MAC电脑,使用mac电脑上的<code class="docutils literal notranslate"><span class="pre">mfigr2</span></code>工具生成uarp文件</p></li>
+<li><p>依次输入下面两条命令,生成完UARPMFiMetaDataTable2文件后修改UARPMFiMetaDataTable2的信息</p></li>
+<li><div class="highlight-she notranslate"><div class="highlight"><pre><span></span>./mfigr2 superbinary generate mfiMetaData=UARPMFiMetaDataTable2.plist
+./mfigr2 superbinary generate mfiPlist=MyUARPSuperBinary.plist    
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>SuperBinary Firmware Version(对应SDK中的固件版本1.0.10)</p></li>
+<li><p>Payload Filepath（从u盘拷贝过来的杰理bin文件）</p></li>
+<li><p>Payload Version  （(对应SDK中的固件版本1.0.10)）</p></li>
+</ul>
+</li>
+</ul>
+<p><img alt="verson_change" src="../../_images/verson_change.png" /></p>
+<ul class="simple">
+<li><p>输入下面命令生成.uarp升级文件，文件名字要对应<code class="docutils literal notranslate"><span class="pre">db_update_bin_v1010.bin</span></code></p></li>
+</ul>
+<div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>./mfigr2<span class="w"> </span>superbinary<span class="w"> </span>compose<span class="w"> </span><span class="nv">metaDataFilepath</span><span class="o">=</span>UARPMFiMetaDataTable2.plist<span class="w"> </span><span class="nv">payloadsFilepath</span><span class="o">=</span>db_update_bin_v1010.bin<span class="w"> </span><span class="nv">plistFilepath</span><span class="o">=</span>MyUARPSuperBinary.plist<span class="w"> </span><span class="nv">superBinaryFilepath</span><span class="o">=</span>test-23-v144.uarp<span class="w">   </span>
+</pre></div>
+</div>
+<p><img alt="uarp_file" src="../../_images/uarp_file.png" /></p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>在mac电脑生成完UARP文件后将其使用隔空投送发送到iphone上，就使用FMCA软件进行firmware update的测试操作，点击升级即可（偶尔会未有升级可用按键，可以尝试重启手机，重新选择uarp文件，再回到查找app），此时可以看到打印在不断的刷屏打印ota数据说明正在升级中，升级完成后会自动重启！</p>
+</div>
+<p><img alt="image-20240425155343409" src="../../_images/image-20240425155343409.png" /></p>
+<p><img alt="image-20240425155358456" src="../../_images/image-20240425155358456.png" /></p>
+<p><img alt="image-20240425152708384" src="../../_images/image-20240425152708384.png" /></p>
+</section>
+</section>
+<section id="id22">
+<h2><span class="section-number">3.4.7.9. </span>按键调试<a class="headerlink" href="#id22" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>用户可以添加button行为来调试产品的一些按键特性</p></li>
+</ul>
+<p>配置io_key或者ad_key：<code class="docutils literal notranslate"><span class="pre">board_aw33n_fmy_cfg.h</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//*********************************************************************************//</span>
+<span class="c1">//                                 iokey 配置                                      //</span>
+<span class="c1">//*********************************************************************************//</span>
+<span class="cp">#define TCFG_IOKEY_ENABLE                                    DISABLE_THIS_MOUDLE </span><span class="c1">//是否使能IO按键</span>
+
+<span class="cp">#define TCFG_IOKEY_POWER_CONNECT_WAY         ONE_PORT_TO_LOW    </span><span class="c1">//按键一端接低电平一端接IO</span>
+
+<span class="cp">#define TCFG_IOKEY_POWER_ONE_PORT                    IO_PORTB_01        </span><span class="c1">//IO按键端口</span>
+
+<span class="cp">#define TCFG_IOKEY_PREV_CONNECT_WAY                  ONE_PORT_TO_LOW  </span><span class="c1">//按键一端接低电平一端接IO</span>
+<span class="cp">#define TCFG_IOKEY_PREV_ONE_PORT                     IO_PORTB_00</span>
+
+<span class="cp">#define TCFG_IOKEY_NEXT_CONNECT_WAY          ONE_PORT_TO_LOW  </span><span class="c1">//按键一端接低电平一端接IO</span>
+<span class="cp">#define TCFG_IOKEY_NEXT_ONE_PORT                     IO_PORTB_02</span>
+
+<span class="c1">//*********************************************************************************//</span>
+<span class="c1">//                                 adkey 配置                                      //</span>
+<span class="c1">//*********************************************************************************//</span>
+<span class="cp">#define TCFG_ADKEY_ENABLE                   ENABLE_THIS_MOUDLE </span><span class="c1">//是否使能AD按键</span>
+<span class="cp">#define TCFG_ADKEY_PORT                     IO_PORTA_09 </span><span class="c1">//AD按键端口(需要注意选择的IO口是否支持AD功能)</span>
+<span class="cm">/*AD通道选择，需要和AD按键的端口相对应:</span>
+<span class="cm">    AD_CH_PA1    AD_CH_PA3    AD_CH_PA4    AD_CH_PA5</span>
+<span class="cm">    AD_CH_PA9    AD_CH_PA1    AD_CH_PB1    AD_CH_PB4</span>
+<span class="cm">    AD_CH_PB6    AD_CH_PB7    AD_CH_DP     AD_CH_DM</span>
+<span class="cm">    AD_CH_PB2</span>
+<span class="cm">*/</span>
+</pre></div>
+</div>
+<p>按键行为控制：<code class="docutils literal notranslate"><span class="pre">ble_fmy_fmna.c</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">fmy_ble_key_event_handler</span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">event_type</span><span class="p">,</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">key_value</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;%s: event= %d,key= %d&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">__FUNCTION__</span><span class="p">,</span><span class="w"> </span><span class="n">event_type</span><span class="p">,</span><span class="w"> </span><span class="n">key_value</span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_DOUBLE_CLICK</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="c1">//双击按键</span>
+<span class="w">        </span><span class="k">switch</span><span class="w"> </span><span class="p">(</span><span class="n">key_value</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">TCFG_ADKEY_VALUE0</span><span class="p">:</span>
+<span class="cp">#if FMY_DEBUG_TEST_MOTION_DETETION</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">motion_test_flag</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">sensor_init</span><span class="p">();</span>
+<span class="w">                </span><span class="n">motion_test_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">sys_timer_add</span><span class="p">(</span><span class="nb">NULL</span><span class="p">,</span><span class="w"> </span><span class="n">fmy_test_get_send_sensor_data</span><span class="p">,</span><span class="w"> </span><span class="mi">10000</span><span class="p">);</span>
+<span class="w">            </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">sys_timer_del</span><span class="p">(</span><span class="n">motion_test_id</span><span class="p">);</span>
+<span class="w">                </span><span class="n">motion_test_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">                </span><span class="n">sensor_deinit</span><span class="p">();</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">            </span><span class="n">motion_test_flag</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">!</span><span class="n">motion_test_flag</span><span class="p">;</span>
+<span class="cp">#endif</span>
+
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">TCFG_ADKEY_VALUE1</span><span class="p">:</span>
+<span class="cp">#if FMY_SUPPORT_TEST_BOX_MODE</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">__fydata</span><span class="o">-&gt;</span><span class="n">adv_fmna_state</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">FMNA_SM_PAIR</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">fmy_enter_testbox_mode</span><span class="p">(</span><span class="mi">1</span><span class="p">);</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="cp">#endif</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">TCFG_ADKEY_VALUE2</span><span class="p">:</span>
+<span class="cp">#if FMY_SUPPORT_TEST_BOX_MODE</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">__fydata</span><span class="o">-&gt;</span><span class="n">testbox_mode_enable</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">fmy_enter_testbox_mode</span><span class="p">(</span><span class="mi">0</span><span class="p">);</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="cp">#endif</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_CLICK</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="c1">//单击按键</span>
+<span class="w">        </span><span class="k">switch</span><span class="w"> </span><span class="p">(</span><span class="n">key_value</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">TCFG_ADKEY_VALUE0</span><span class="p">:</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">fmna_connection_is_fmna_paired</span><span class="p">()</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="nb">false</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;&gt;&gt;&gt;test to enable start pairing adv&quot;</span><span class="p">);</span>
+<span class="cp">#if FMY_MAC_CHANGE_LOCK</span>
+<span class="w">                </span><span class="n">fmy_pairing_reset_address</span><span class="p">();</span>
+<span class="cp">#endif</span>
+<span class="w">                </span><span class="n">fmy_sound_set_effect</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">10</span><span class="p">);</span>
+<span class="w">                </span><span class="n">fmy_pairing_restart_adv</span><span class="p">();</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">TCFG_ADKEY_VALUE1</span><span class="p">:</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">TCFG_ADKEY_VALUE7</span><span class="p">:</span>
+<span class="cp">#if FMY_FMCA_TEST_MODE</span>
+<span class="w">            </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;&gt;&gt;&gt;test to low battery&quot;</span><span class="p">);</span>
+<span class="w">            </span><span class="n">fmy_test_switch_battery_level</span><span class="p">(</span><span class="n">BAT_STATE_CRITICALLY_LOW</span><span class="p">);</span>
+<span class="cp">#endif</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">TCFG_ADKEY_VALUE3</span><span class="p">:</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">TCFG_ADKEY_VALUE8</span><span class="p">:</span>
+<span class="cp">#if FMY_FMCA_TEST_MODE</span>
+<span class="w">            </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;&gt;&gt;&gt;test to enable serialnumber_lookup read&quot;</span><span class="p">);</span>
+<span class="w">            </span><span class="n">fmna_paired_serialnumber_lookup_enable</span><span class="p">(</span><span class="mi">1</span><span class="p">);</span>
+<span class="cp">#endif</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+
+<span class="w">        </span><span class="k">default</span><span class="o">:</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_TRIPLE_CLICK</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="c1">//三击按键</span>
+<span class="w">        </span><span class="k">switch</span><span class="w"> </span><span class="p">(</span><span class="n">key_value</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">TCFG_ADKEY_VALUE0</span><span class="p">:</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">TCFG_ADKEY_VALUE1</span><span class="p">:</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">TCFG_ADKEY_VALUE7</span><span class="p">:</span>
+<span class="w">            </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;&gt;&gt;&gt;test to full battery&quot;</span><span class="p">);</span>
+<span class="w">            </span><span class="n">fmy_test_switch_battery_level</span><span class="p">(</span><span class="n">BAT_STATE_FULL</span><span class="p">);</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">TCFG_ADKEY_VALUE3</span><span class="p">:</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">TCFG_ADKEY_VALUE8</span><span class="p">:</span>
+<span class="w">            </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;&gt;&gt;&gt;test to disable serialnumber_lookup read&quot;</span><span class="p">);</span>
+<span class="w">            </span><span class="n">fmna_paired_serialnumber_lookup_enable</span><span class="p">(</span><span class="mi">0</span><span class="p">);</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+
+<span class="w">        </span><span class="k">default</span><span class="o">:</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_FOURTH_CLICK</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="c1">//四击按键</span>
+<span class="w">        </span><span class="k">switch</span><span class="w"> </span><span class="p">(</span><span class="n">key_value</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">TCFG_ADKEY_VALUE0</span><span class="p">:</span>
+<span class="w">            </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;&gt;&gt;&gt;test to reset accessory&quot;</span><span class="p">);</span>
+<span class="w">            </span><span class="n">__fy_vm</span><span class="o">-&gt;</span><span class="n">reset_config</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="w">            </span><span class="n">set_key_driver_scan_enable</span><span class="p">(</span><span class="mi">0</span><span class="p">);</span>
+<span class="w">            </span><span class="n">fmy_vm_deal</span><span class="p">(</span><span class="n">__fy_vm</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span>
+<span class="w">            </span><span class="n">fmna_plaform_reset_config</span><span class="p">();</span>
+<span class="w">            </span><span class="n">fmy_sound_set_effect</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="mi">150</span><span class="p">);</span>
+<span class="w">            </span><span class="n">fmy_fmna_set_softoff</span><span class="p">(</span><span class="mi">1</span><span class="p">);</span>
+<span class="w">            </span><span class="c1">//fmy_systerm_reset(30);</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">TCFG_ADKEY_VALUE1</span><span class="p">:</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">TCFG_ADKEY_VALUE7</span><span class="p">:</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">TCFG_ADKEY_VALUE3</span><span class="p">:</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">TCFG_ADKEY_VALUE8</span><span class="p">:</span>
+<span class="w">        </span><span class="k">default</span><span class="o">:</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_LONG</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">switch</span><span class="w"> </span><span class="p">(</span><span class="n">key_value</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">case</span><span class="w"> </span><span class="no">TCFG_ADKEY_VALUE0</span><span class="p">:</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">fmna_connection_is_fmna_paired</span><span class="p">()</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="nb">false</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;user set accessory softoff&quot;</span><span class="p">);</span>
+<span class="w">                </span><span class="n">fmy_fmna_set_softoff</span><span class="p">(</span><span class="mi">0</span><span class="p">);</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+
+<span class="w">        </span><span class="k">default</span><span class="o">:</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_CLICK</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">event_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_LONG</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="cp">#ifdef LED_KEY_GAPIO_PORT</span>
+<span class="w">        </span><span class="n">gpio_write</span><span class="p">(</span><span class="n">LED_KEY_GAPIO_PORT</span><span class="p">,</span><span class="w"> </span><span class="n">PORT_VALUE_HIGH</span><span class="p">);</span>
+<span class="w">        </span><span class="n">sys_timeout_add</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">fmy_led_timeout_handle</span><span class="p">,</span><span class="w"> </span><span class="mi">500</span><span class="p">);</span>
+<span class="cp">#endif</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="p">}</span>
+</pre></div>
+</div>
+</section>
+<section id="id23">
+<h2><span class="section-number">3.4.7.10. </span>findmy电池相关功能<a class="headerlink" href="#id23" title="Permalink to this heading"></a></h2>
+<p><strong>在配对时，IOS主机将会读取配件的产品信息，其中包括此时产品的电量，用户根据产品电池特性来设置电池类型。</strong></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">fmna_api</span><span class="p">.</span><span class="n">h</span>
+<span class="cm">/*</span>
+<span class="cm">0 = Powered</span>
+<span class="cm">1 = Non-rechargeable battery</span>
+<span class="cm">2 = Rechargeable battery</span>
+<span class="cm">*/</span>
+<span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">FMNA_BAT_POWERED</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">    </span><span class="n">FMNA_BAT_NON_RECHARGEABLE</span><span class="p">,</span>
+<span class="w">    </span><span class="n">FMNA_BAT_RECHARGEABLE</span><span class="p">,</span>
+<span class="p">}</span><span class="w"> </span><span class="n">FMNA_battery_level_t</span><span class="p">;</span>
+</pre></div>
+</div>
+<p><strong>使用杰理平台的电量检测来获取产品的电量数据</strong></p>
+<p><code class="docutils literal notranslate"><span class="pre">fmna_api.h</span></code></p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">typedef</span> <span class="n">enum</span> <span class="p">{</span>
+    <span class="n">BAT_STATE_FULL</span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
+    <span class="n">BAT_STATE_MEDIUM</span><span class="p">,</span>
+    <span class="n">BAT_STATE_LOW</span><span class="p">,</span>
+    <span class="n">BAT_STATE_CRITICALLY_LOW</span><span class="p">,</span><span class="o">//</span><span class="mf">5.1.4</span><span class="p">,</span><span class="n">stop</span> <span class="n">advertising</span>
+<span class="p">}</span> <span class="n">fmna_bat_state_level_t</span><span class="p">;</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">ble_fmy.c</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">fmy_update_battery_level</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+
+<span class="cp">#if TCFG_SYS_LVD_EN</span>
+<span class="w">    </span><span class="kt">uint8_t</span><span class="w">  </span><span class="n">bat_level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">get_cur_battery_level</span><span class="p">();</span><span class="c1">//0~9</span>
+<span class="w">    </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;read vbat:%d</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">bat_level</span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">bat_level</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">8</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">__fydata</span><span class="o">-&gt;</span><span class="n">battery_level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">BAT_STATE_FULL</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">bat_level</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">2</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">__fydata</span><span class="o">-&gt;</span><span class="n">battery_level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">BAT_STATE_CRITICALLY_LOW</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">bat_level</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="mi">4</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">__fydata</span><span class="o">-&gt;</span><span class="n">battery_level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">BAT_STATE_LOW</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">__fydata</span><span class="o">-&gt;</span><span class="n">battery_level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">BAT_STATE_MEDIUM</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="cp">#else</span>
+<span class="w">    </span><span class="n">__fydata</span><span class="o">-&gt;</span><span class="n">battery_level</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">BAT_STATE_FULL</span><span class="p">;</span>
+<span class="cp">#endif</span>
+
+<span class="w">    </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;%s,bat_lev= %d&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">__FUNCTION__</span><span class="p">,</span><span class="w"> </span><span class="n">__fydata</span><span class="o">-&gt;</span><span class="n">battery_level</span><span class="p">);</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</section>
+<section id="api">
+<h2><span class="section-number">3.4.7.11. </span>常用api介绍<a class="headerlink" href="#api" title="Permalink to this heading"></a></h2>
+<p><strong>已封装以下控制行为函数,可根据产品特性功能使用</strong></p>
+<ul class="simple">
+<li><p>模拟设置配件电量</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">fmy_test_switch_battery_level</span><span class="p">(</span><span class="n">u8</span><span class="w"> </span><span class="n">bat_val</span><span class="p">);</span>
+</pre></div>
+</div>
+<p><strong>bat_val</strong> – 电池状态值可参考以下结构体</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">BAT_STATE_FULL</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">    </span><span class="n">BAT_STATE_MEDIUM</span><span class="p">,</span>
+<span class="w">    </span><span class="n">BAT_STATE_LOW</span><span class="p">,</span>
+<span class="w">    </span><span class="n">BAT_STATE_CRITICALLY_LOW</span><span class="p">,</span><span class="c1">//5.1.4,stop advertising</span>
+<span class="p">}</span><span class="w"> </span><span class="n">fmna_bat_state_level_t</span><span class="p">;</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>获得电池电量状态</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">fmy_get_battery_level</span><span class="p">(</span><span class="kt">void</span><span class="p">);</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>打开/关闭serial number_lookup read</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="n">fmna_paired_serialnumber_lookup_enable</span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">enable</span><span class="p">)</span>
+</pre></div>
+</div>
+<p><strong>enable</strong>:true/false打开或关闭</p>
+<ul class="simple">
+<li><p>恢复出厂设置并重启</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">fmna_plaform_reset_config</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="n">fmy_systerm_reset</span><span class="p">(</span><span class="n">u32</span><span class="w"> </span><span class="n">delay_ticks</span><span class="p">);</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>进入软关机</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">fmy_power_event_to_user</span><span class="p">(</span><span class="n">u8</span><span class="w"> </span><span class="n">event</span><span class="p">);</span>
+</pre></div>
+</div>
+<p>想要进入软关机可调用：<code class="docutils literal notranslate"><span class="pre">app_power_event_to_user(POWER_EVENT_POWER_SOFTOFF);</span></code></p>
+<ul class="simple">
+<li><p>更换mac地址重新打开广播</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">fmy_pairing_reset_address</span><span class="p">(</span><span class="kt">void</span><span class="p">);</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="n">fmy_pairing_restart_adv</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+</pre></div>
+</div>
+</section>
+<section id="id24">
+<h2><span class="section-number">3.4.7.12. </span>常见问题汇总<a class="headerlink" href="#id24" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>codeblocks提示tkn文件不存在</p></li>
+</ul>
+<p><img alt="image4" src="../../_images/findmy_tkn_not_exist.png" /></p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>没有把tkn文件放到指定路径，需要向杰理申请tkn授权文件</p>
+</div>
+<ul class="simple">
+<li><p>绑定时显示无法继续</p></li>
+</ul>
+<p><img alt="image5" src="../../_images/findmy_not_right_applelic.jpg" /></p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>没有使用正确的apple授权信息，或者存储信息错误，需要重新擦写授权信息</p>
+</div>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="custom_db_update.html" class="btn btn-neutral float-left" title="3.4.6. APP - Custom double update" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="fast_boot_soff.html" class="btn btn-neutral float-right" title="3.4.8. APP - Fast Boot Soff" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

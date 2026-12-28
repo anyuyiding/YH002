@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1.5. LPUART &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="1.6. IIC" href="iic.html" />
+    <link rel="prev" title="1.4. UART" href="uart.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/hid/index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/spple/index.html">3. TRANSFER DEMO说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">1. 外设驱动</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="gpio.html">1.1. GPIO</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gptimer.html">1.2. gptimer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gpadc.html">1.3. gpadc</a></li>
+<li class="toctree-l2"><a class="reference internal" href="uart.html">1.4. UART</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">1.5. LPUART</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#id1">1.5.1. 串口基本接口</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#lpuart-init">1.5.1.1. lpuart_init</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#lpuart-deinit">1.5.1.2. lpuart_deinit</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#lpuart-set-baudrate">1.5.1.3. lpuart_set_baudrate</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#lpuart-get-recv-len">1.5.1.4. lpuart_get_recv_len</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#lpuart-recv-bytes">1.5.1.5. lpuart_recv_bytes</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="#id2">1.5.2. 示例</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="iic.html">1.6. IIC</a></li>
+<li class="toctree-l2"><a class="reference internal" href="spi.html">1.7. SPI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="irflt_decoder.html">1.8. irflt_decoder</a></li>
+<li class="toctree-l2"><a class="reference internal" href="key.html">1.9. key</a></li>
+<li class="toctree-l2"><a class="reference internal" href="rtc.html">1.10. RTC</a></li>
+<li class="toctree-l2"><a class="reference internal" href="unmask_irq.html">1.11. unmask_irq</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="index.html"><span class="section-number">1. </span>外设驱动</a></li>
+      <li class="breadcrumb-item active"><span class="section-number">1.5. </span>LPUART</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="lpuart">
+<h1><span class="section-number">1.5. </span>LPUART<a class="headerlink" href="#lpuart" title="Permalink to this heading"></a></h1>
+<blockquote>
+<div><p>低功耗串口只有接收。
+详细的示例代码请参考SDK “lpuart_demo.c”</p>
+</div></blockquote>
+<section id="id1">
+<h2><span class="section-number">1.5.1. </span>串口基本接口<a class="headerlink" href="#id1" title="Permalink to this heading"></a></h2>
+<section id="lpuart-init">
+<h3><span class="section-number">1.5.1.1. </span>lpuart_init<a class="headerlink" href="#lpuart-init" title="Permalink to this heading"></a></h3>
+<p>初始化串口。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">int</span><span class="w"> </span><span class="n">lpuart_init</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">lpuart_config</span><span class="w"> </span><span class="o">*</span><span class="n">cfg</span><span class="p">)</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>cfg</p></td>
+<td><p>串口配置信息</p></td>
+</tr>
+<tr class="row-even"><td><p>返回值</p></td>
+<td><p>&lt;0：串口初始化失败，=0：成功</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+<p>示例：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">struct</span><span class="w"> </span><span class="nc">lpuart_config</span><span class="w"> </span><span class="n">lpuart_cfg_test</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="p">.</span><span class="n">rx_pin</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">IO_PORTB_00</span><span class="p">,</span><span class="w"> </span><span class="c1">//不使用时配0xffff,当rx_pin == tx_pin 的时候为单线半双工通讯模式</span>
+<span class="w">    </span><span class="p">.</span><span class="n">baud_rate</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">115200</span><span class="p">,</span><span class="c1">//不高于115200</span>
+<span class="w">    </span><span class="p">.</span><span class="n">idle_bit_num</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">9</span><span class="p">,</span><span class="w"> </span><span class="c1">//空闲帧bit数</span>
+<span class="w">    </span><span class="p">.</span><span class="n">parity</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">LPUART_PARITY_DISABLE</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">rx_inv</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="c1">//接收电平取反</span>
+<span class="w">    </span><span class="p">.</span><span class="n">rx_bypass</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="c1">//0:滤波输入, 1:直接输入</span>
+<span class="w">    </span><span class="p">.</span><span class="n">big_endian</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="c1">//0:LSB-&gt;MSB, 1:MSB-&gt;LSB</span>
+<span class="w">    </span><span class="p">.</span><span class="n">wken_type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">LPUART_WKEN_ADDR</span><span class="p">,</span><span class="c1">//enum lpuart_wken_type</span>
+<span class="w">    </span><span class="p">.</span><span class="n">irq_priority</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">7</span><span class="p">,</span><span class="c1">//7</span>
+<span class="w">    </span><span class="p">.</span><span class="n">mute_mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">LPUART_MUTE_IDLE_ADDR</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">addr</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x5b</span><span class="p">,</span><span class="c1">//匹配地址</span>
+
+<span class="w">    </span><span class="p">.</span><span class="n">rx_cbuffer_size</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">rx_pack_buf_test</span><span class="p">),</span>
+<span class="w">    </span><span class="p">.</span><span class="n">rx_cbuffer</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">rx_pack_buf_test</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">irq_callback</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">irq_callback_test</span><span class="p">,</span><span class="w">      </span><span class="c1">//推送到调用者的线程执行</span>
+<span class="w">    </span><span class="p">.</span><span class="n">event_mask</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">LPUART_EVENT_RX_TIMEOUT</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">LPUART_EVENT_RX_FIFO_OVF</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">LPUART_EVENT_RX_CBUF_OVF</span><span class="p">,</span>
+<span class="p">};</span>
+
+<span class="n">lpuart_init</span><span class="p">(</span><span class="o">&amp;</span><span class="n">lpuart_cfg_test</span><span class="p">);</span>
+</pre></div>
+</div>
+</section>
+<section id="lpuart-deinit">
+<h3><span class="section-number">1.5.1.2. </span>lpuart_deinit<a class="headerlink" href="#lpuart-deinit" title="Permalink to this heading"></a></h3>
+<p>关闭低功耗串口。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="n">lpuart_deinit</span><span class="p">()</span>
+</pre></div>
+</div>
+</section>
+<section id="lpuart-set-baudrate">
+<h3><span class="section-number">1.5.1.3. </span>lpuart_set_baudrate<a class="headerlink" href="#lpuart-set-baudrate" title="Permalink to this heading"></a></h3>
+<p>设置串口波特率。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">s32</span><span class="w"> </span><span class="n">lpuart_set_baudrate</span><span class="p">(</span><span class="n">u32</span><span class="w"> </span><span class="n">baud_rate</span><span class="p">,</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">idle_bit_num</span><span class="p">)</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>baud_rate</p></td>
+<td><p>波特率</p></td>
+</tr>
+<tr class="row-even"><td><p>idle_bit_num</p></td>
+<td></td>
+</tr>
+<tr class="row-odd"><td><p>返回值</p></td>
+<td><p>实际波特率，&gt;0：成功，&lt;0：失败</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="lpuart-get-recv-len">
+<h3><span class="section-number">1.5.1.4. </span>lpuart_get_recv_len<a class="headerlink" href="#lpuart-get-recv-len" title="Permalink to this heading"></a></h3>
+<p>获取接收长度，支持中断调用。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//return，返回接收的长度 &lt;0:error;</span>
+<span class="n">s32</span><span class="w"> </span><span class="n">lpuart_get_recv_len</span><span class="p">()</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>返回值</p></td>
+<td><p>接收的长度&lt;0:error; 0=&lt; &lt;len:ok</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+<section id="lpuart-recv-bytes">
+<h3><span class="section-number">1.5.1.5. </span>lpuart_recv_bytes<a class="headerlink" href="#lpuart-recv-bytes" title="Permalink to this heading"></a></h3>
+<p>获取接收数据，支持中断调用。</p>
+<p>原型：</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">s32</span><span class="w"> </span><span class="n">lpuart_recv_bytes</span><span class="p">(</span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">buf</span><span class="p">,</span><span class="w"> </span><span class="n">u32</span><span class="w"> </span><span class="n">len</span><span class="p">)</span>
+</pre></div>
+</div>
+<dl>
+<dt>参数：</dt><dd><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>buf</p></td>
+<td><p>读取数据存放的buffer</p></td>
+</tr>
+<tr class="row-even"><td><p>len</p></td>
+<td><p>需要读取数据长度</p></td>
+</tr>
+<tr class="row-odd"><td><p>返回值</p></td>
+<td><p>接收的长度&lt;0:error; 0=&lt; &lt;len:ok</p></td>
+</tr>
+</tbody>
+</table>
+</dd>
+</dl>
+</section>
+</section>
+<section id="id2">
+<h2><span class="section-number">1.5.2. </span>示例<a class="headerlink" href="#id2" title="Permalink to this heading"></a></h2>
+<dl class="simple">
+<dt>示例：</dt><dd><p>详细的示例代码请参考SDK “lpuart_demo.c”</p>
+</dd>
+</dl>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//数据包格式:地址+数据+长度(除地址加crc)+crc(u8)(除地址)</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">irq_callback_test</span><span class="p">(</span><span class="k">enum</span><span class="w"> </span><span class="n">lpuart_event</span><span class="w"> </span><span class="n">event</span><span class="p">)</span><span class="w">      </span><span class="c1">//推送到调用者的线程执行</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">LPUART_EVENT_RX_TIMEOUT</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;lpuart[] rx timerout data&quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="n">s32</span><span class="w"> </span><span class="n">rx_len</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">lpuart_get_recv_len</span><span class="p">();</span>
+<span class="w">        </span><span class="n">lpuart_recv_bytes</span><span class="p">(</span><span class="n">rx_buf_get_test</span><span class="p">,</span><span class="w"> </span><span class="n">rx_len</span><span class="p">);</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;rx_len:%d ?= %d&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">rx_len</span><span class="p">,</span><span class="w"> </span><span class="n">rx_buf_get_test</span><span class="p">[</span><span class="n">rx_len</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">2</span><span class="p">]);</span>
+<span class="w">        </span><span class="n">printf_buf</span><span class="p">(</span><span class="n">rx_buf_get_test</span><span class="p">,</span><span class="w"> </span><span class="n">rx_len</span><span class="p">);</span>
+<span class="w">        </span><span class="n">rx_pack_cnt_test</span><span class="w"> </span><span class="o">++</span><span class="p">;</span>
+<span class="w">        </span><span class="c1">//检查数据:</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">((</span><span class="n">rx_len</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="p">(</span><span class="n">rx_len</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">rx_buf_get_test</span><span class="p">[</span><span class="n">rx_len</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">2</span><span class="p">]))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">u8</span><span class="w"> </span><span class="n">crc_cal</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">CRC16</span><span class="p">(</span><span class="n">rx_buf_get_test</span><span class="p">,</span><span class="w"> </span><span class="n">rx_len</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">);</span><span class="w"> </span><span class="c1">//长</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">crc_cal</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">rx_buf_get_test</span><span class="p">[</span><span class="n">rx_len</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">1</span><span class="p">])</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;rx ok(%d,%d,%d)</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">rx_len_err_cnt_test</span><span class="p">,</span><span class="w"> </span><span class="n">rx_crc_err_cnt_test</span><span class="p">,</span><span class="w"> </span><span class="n">rx_pack_cnt_test</span><span class="p">);</span>
+<span class="w">                </span><span class="n">printf</span><span class="p">(</span><span class="s">&quot;</span><span class="se">\n\n</span><span class="s">&quot;</span><span class="p">);</span>
+<span class="w">            </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">rx_crc_err_cnt_test</span><span class="o">++</span><span class="p">;</span>
+<span class="w">                </span><span class="n">printf_buf</span><span class="p">(</span><span class="n">rx_buf_get_test</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">);</span>
+<span class="w">                </span><span class="n">log_error</span><span class="p">(</span><span class="s">&quot;crc error:%d,%d,%d</span><span class="se">\n\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">rx_len_err_cnt_test</span><span class="p">,</span><span class="w"> </span><span class="n">rx_crc_err_cnt_test</span><span class="p">,</span><span class="w"> </span><span class="n">rx_pack_cnt_test</span><span class="p">);</span>
+<span class="w">                </span><span class="cm">/* while(1)wdt_clear(); */</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">rx_len_err_cnt_test</span><span class="o">++</span><span class="p">;</span>
+<span class="w">            </span><span class="n">printf_buf</span><span class="p">(</span><span class="n">rx_buf_get_test</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">);</span>
+<span class="w">            </span><span class="n">log_error</span><span class="p">(</span><span class="s">&quot;len error:%d,%d,%d</span><span class="se">\n\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">rx_len_err_cnt_test</span><span class="p">,</span><span class="w"> </span><span class="n">rx_crc_err_cnt_test</span><span class="p">,</span><span class="w"> </span><span class="n">rx_pack_cnt_test</span><span class="p">);</span>
+<span class="w">            </span><span class="cm">/* while(1)wdt_clear(); */</span>
+<span class="w">        </span><span class="p">}</span>
+
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">LPUART_EVENT_RX_FIFO_OVF</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;lpuart[] rx fifo ovf&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">LPUART_EVENT_RX_CBUF_OVF</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;lpuart[] cbuf ovf&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">lpuart_test</span><span class="p">()</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">struct</span><span class="w"> </span><span class="nc">lpuart_config</span><span class="w"> </span><span class="n">lpuart_cfg_test</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="p">.</span><span class="n">rx_pin</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">IO_PORTB_00</span><span class="p">,</span><span class="w"> </span><span class="c1">//不使用时配0xffff,当rx_pin == tx_pin 的时候为单线半双工通讯模式</span>
+<span class="w">        </span><span class="p">.</span><span class="n">baud_rate</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">115200</span><span class="p">,</span><span class="c1">//不高于115200</span>
+<span class="w">        </span><span class="p">.</span><span class="n">idle_bit_num</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">9</span><span class="p">,</span><span class="w"> </span><span class="c1">//空闲帧bit数</span>
+<span class="w">        </span><span class="p">.</span><span class="n">parity</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">LPUART_PARITY_DISABLE</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">rx_inv</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="c1">//接收电平取反</span>
+<span class="w">        </span><span class="p">.</span><span class="n">rx_bypass</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="c1">//0:滤波输入, 1:直接输入</span>
+<span class="w">        </span><span class="p">.</span><span class="n">big_endian</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="c1">//0:LSB-&gt;MSB, 1:MSB-&gt;LSB</span>
+<span class="w">        </span><span class="p">.</span><span class="n">wken_type</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">LPUART_WKEN_ADDR</span><span class="p">,</span><span class="c1">//enum lpuart_wken_type</span>
+<span class="w">        </span><span class="p">.</span><span class="n">irq_priority</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">7</span><span class="p">,</span><span class="c1">//7</span>
+<span class="w">        </span><span class="p">.</span><span class="n">mute_mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">LPUART_MUTE_IDLE_ADDR</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">addr</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x5b</span><span class="p">,</span><span class="c1">//匹配地址</span>
+
+<span class="w">        </span><span class="p">.</span><span class="n">rx_cbuffer_size</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">rx_pack_buf_test</span><span class="p">),</span>
+<span class="w">        </span><span class="p">.</span><span class="n">rx_cbuffer</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">rx_pack_buf_test</span><span class="p">,</span>
+<span class="w">        </span><span class="p">.</span><span class="n">irq_callback</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">irq_callback_test</span><span class="p">,</span><span class="w">      </span><span class="c1">//推送到调用者的线程执行</span>
+<span class="w">        </span><span class="p">.</span><span class="n">event_mask</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">LPUART_EVENT_RX_TIMEOUT</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">LPUART_EVENT_RX_FIFO_OVF</span><span class="w"> </span><span class="o">|</span><span class="w"> </span><span class="n">LPUART_EVENT_RX_CBUF_OVF</span><span class="p">,</span>
+<span class="w">    </span><span class="p">};</span>
+
+<span class="w">    </span><span class="n">lpuart_init</span><span class="p">(</span><span class="o">&amp;</span><span class="n">lpuart_cfg_test</span><span class="p">);</span>
+
+<span class="w">    </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;init1:&quot;</span><span class="p">);</span>
+<span class="w">    </span><span class="n">printf_buf</span><span class="p">((</span><span class="n">u8</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="o">&amp;</span><span class="n">P3_LPUART_RXCON0</span><span class="p">,</span><span class="w"> </span><span class="mi">4</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">14</span><span class="p">);</span>
+<span class="w">    </span><span class="n">lpuart_dump</span><span class="p">();</span>
+
+<span class="p">}</span>
+</pre></div>
+</div>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="uart.html" class="btn btn-neutral float-left" title="1.4. UART" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="iic.html" class="btn btn-neutral float-right" title="1.6. IIC" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

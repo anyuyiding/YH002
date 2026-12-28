@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RTC &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/hid/index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/spple/index.html">3. TRANSFER DEMO说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">RTC</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="rtc">
+<h1>RTC<a class="headerlink" href="#rtc" title="Permalink to this heading"></a></h1>
+<p>1、RTC时钟，一般分为硬件RTC和虚拟RTC，本芯片只有虚拟RTC。</p>
+<section id="id1">
+<h2>RTC功能介绍<a class="headerlink" href="#id1" title="Permalink to this heading"></a></h2>
+<p>SDK中的RTC采用统一接口，可配置其时钟源、读写时钟、读写闹钟等功能。</p>
+</section>
+<section id="rtc-dev-init">
+<h2>rtc_dev_init<a class="headerlink" href="#rtc-dev-init" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><p>初始化rtc模块，可配置时钟源、RTC类型、闹钟使能以及闹钟回调函数。</p>
+<p>时钟源，可选择为LRC或外挂32K。（LRC时钟源会有千分之一的误差）</p>
+<p>时钟类型，可选择为硬件RTC或虚拟RTC。（注：本芯片没有硬件RTC）</p>
+<p>闹钟使能，可使能闹钟功能，只有使能闹钟功能后，闹钟才可以正常使用。</p>
+<p>闹钟回调函数，闹钟中断起来以后调用的函数，用户可自己编写相关程序。</p>
+</div></blockquote>
+<p>原型:</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">struct</span><span class="w"> </span><span class="nc">rtc_config</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">enum</span><span class="w"> </span><span class="n">RTC_CLK</span><span class="w"> </span><span class="n">rtc_clk</span><span class="p">;</span><span class="w">   </span><span class="c1">//可选择时钟源（LRC/外挂32K）</span>
+<span class="w">    </span><span class="k">enum</span><span class="w"> </span><span class="n">RTC_SEL</span><span class="w"> </span><span class="n">rtc_sel</span><span class="p">;</span><span class="w">   </span><span class="c1">//选择ERC类型（硬件RTC/虚拟RTC）</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">alm_en</span><span class="p">;</span><span class="w">              </span><span class="c1">//闹钟使能，打开以后写入的闹钟才有用</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">timer_wkup_en</span><span class="p">;</span><span class="w">       </span><span class="c1">//定时唤醒/RTC复用使能，打开后可以采用定时唤醒来唤醒系统，也可以通过闹钟唤醒系统。</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="n">cbfun</span><span class="p">)(</span><span class="kt">void</span><span class="p">);</span><span class="w">    </span><span class="c1">//闹钟回调函数</span>
+<span class="p">};</span>
+
+<span class="kt">void</span><span class="w"> </span><span class="nf">rtc_dev_init</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">rtc_config</span><span class="w"> </span><span class="o">*</span><span class="n">rtc</span><span class="p">);</span>
+</pre></div>
+</div>
+<p>参数:</p>
+<blockquote>
+<div><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>rtc</p></td>
+<td><p>rtc相关参数配置</p></td>
+</tr>
+</tbody>
+</table>
+</div></blockquote>
+</section>
+<section id="rtc-write-time-rtc-read-time">
+<h2>rtc_write_time()/rtc_read_time()<a class="headerlink" href="#rtc-write-time-rtc-read-time" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><p>rtc读写时间接口</p>
+</div></blockquote>
+<p>原型:</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">struct</span><span class="w"> </span><span class="nc">sys_time</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">u16</span><span class="w"> </span><span class="n">year</span><span class="p">;</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">month</span><span class="p">;</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">day</span><span class="p">;</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">hour</span><span class="p">;</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">min</span><span class="p">;</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">sec</span><span class="p">;</span>
+<span class="p">};</span>
+
+<span class="kt">void</span><span class="w"> </span><span class="nf">rtc_read_time</span><span class="p">(</span><span class="k">struct</span><span class="w"> </span><span class="nc">sys_time</span><span class="w"> </span><span class="o">*</span><span class="n">time</span><span class="p">);</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">rtc_write_time</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">sys_time</span><span class="w"> </span><span class="o">*</span><span class="n">time</span><span class="p">);</span>
+</pre></div>
+</div>
+<p>参数:</p>
+<blockquote>
+<div><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>time</p></td>
+<td><p>读写时间的结构体</p></td>
+</tr>
+</tbody>
+</table>
+</div></blockquote>
+</section>
+<section id="rtc-alarm-en-rtc-get-alarm-en">
+<h2>rtc_alarm_en()/rtc_get_alarm_en()<a class="headerlink" href="#rtc-alarm-en-rtc-get-alarm-en" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><p>rtc闹钟使能以及获取闹钟使能接口</p>
+</div></blockquote>
+<p>原型:</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">rtc_alarm_en</span><span class="p">(</span><span class="n">u32</span><span class="w"> </span><span class="n">en</span><span class="p">);</span>
+<span class="n">u32</span><span class="w"> </span><span class="nf">rtc_get_alarm_en</span><span class="p">(</span><span class="kt">void</span><span class="p">);</span>
+</pre></div>
+</div>
+<p>参数:</p>
+<blockquote>
+<div><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>rtc_alarm_en()</p></td>
+<td><p>en</p></td>
+<td><p>1为使能闹钟/0为关闭闹钟</p></td>
+</tr>
+<tr class="row-even"><td><p>u32 rtc_get_alarm_en(void);</p></td>
+<td><p>返回值</p></td>
+<td><p>1为闹钟已使能/0为未使能</p></td>
+</tr>
+</tbody>
+</table>
+</div></blockquote>
+</section>
+<section id="rtc-write-alarm-rtc-read-alarm">
+<h2>rtc_write_alarm()/rtc_read_alarm()<a class="headerlink" href="#rtc-write-alarm-rtc-read-alarm" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><p>rtc读写时间接口</p>
+</div></blockquote>
+<p>原型:</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">struct</span><span class="w"> </span><span class="nc">sys_time</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">u16</span><span class="w"> </span><span class="n">year</span><span class="p">;</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">month</span><span class="p">;</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">day</span><span class="p">;</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">hour</span><span class="p">;</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">min</span><span class="p">;</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">sec</span><span class="p">;</span>
+<span class="p">};</span>
+
+<span class="kt">void</span><span class="w"> </span><span class="nf">rtc_read_alarm</span><span class="p">(</span><span class="k">struct</span><span class="w"> </span><span class="nc">sys_time</span><span class="w"> </span><span class="o">*</span><span class="n">time</span><span class="p">);</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">rtc_write_alarm</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">sys_time</span><span class="w"> </span><span class="o">*</span><span class="n">time</span><span class="p">);</span>
+</pre></div>
+</div>
+<p>参数:</p>
+<blockquote>
+<div><table class="docutils align-default">
+<tbody>
+<tr class="row-odd"><td><p>time</p></td>
+<td><p>读写时间的结构体</p></td>
+</tr>
+</tbody>
+</table>
+</div></blockquote>
+</section>
+<section id="void-rtc-debug-dump-void">
+<h2>void rtc_debug_dump(void);<a class="headerlink" href="#void-rtc-debug-dump-void" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><p>rtc调试接口，用于调试打印RTC信息。（RTC时间、闹钟时间以及闹钟是否使能）</p>
+</div></blockquote>
+<p>原型:</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">rtc_debug_dump</span><span class="p">(</span><span class="kt">void</span><span class="p">);</span>
+</pre></div>
+</div>
+</section>
+<section id="id2">
+<h2>时钟常用接口<a class="headerlink" href="#id2" title="Permalink to this heading"></a></h2>
+<blockquote>
+<div><p>系统还提供了时钟相关的应用接口，便于用户开发时使用。</p>
+</div></blockquote>
+<p>原型:</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">bool</span><span class="w"> </span><span class="nf">leapyear</span><span class="p">(</span><span class="n">u32</span><span class="w"> </span><span class="n">year</span><span class="p">);</span><span class="w"> </span><span class="c1">//判断是否为闰年</span>
+<span class="n">u32</span><span class="w"> </span><span class="nf">year_to_day</span><span class="p">(</span><span class="n">u32</span><span class="w"> </span><span class="n">year</span><span class="p">);</span><span class="c1">//年份换算为天数</span>
+<span class="n">u32</span><span class="w"> </span><span class="nf">month_to_day</span><span class="p">(</span><span class="n">u32</span><span class="w"> </span><span class="n">year</span><span class="p">,</span><span class="w"> </span><span class="n">u32</span><span class="w"> </span><span class="n">month</span><span class="p">);</span><span class="c1">//月份换算为天数</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">day_to_ymd</span><span class="p">(</span><span class="n">u32</span><span class="w"> </span><span class="n">day</span><span class="p">,</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">sys_time</span><span class="w"> </span><span class="o">*</span><span class="n">sys_time</span><span class="p">);</span><span class="c1">//总天数转换为年月日</span>
+<span class="n">u32</span><span class="w"> </span><span class="nf">ymd_to_day</span><span class="p">(</span><span class="k">struct</span><span class="w"> </span><span class="nc">sys_time</span><span class="w"> </span><span class="o">*</span><span class="n">time</span><span class="p">);</span><span class="c1">//年月日转换为总天数</span>
+<span class="n">u32</span><span class="w"> </span><span class="nf">caculate_weekday_by_time</span><span class="p">(</span><span class="k">struct</span><span class="w"> </span><span class="nc">sys_time</span><span class="w"> </span><span class="o">*</span><span class="n">r_time</span><span class="p">);</span><span class="w"> </span><span class="c1">//计算当天为星期几</span>
+<span class="n">u32</span><span class="w"> </span><span class="nf">get_day_of_month</span><span class="p">(</span><span class="n">u32</span><span class="w"> </span><span class="n">year</span><span class="p">,</span><span class="w"> </span><span class="n">u32</span><span class="w"> </span><span class="n">month</span><span class="p">);</span><span class="w"> </span><span class="c1">//返回每月的天数</span>
+</pre></div>
+</div>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

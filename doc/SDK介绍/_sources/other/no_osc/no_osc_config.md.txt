@@ -1,0 +1,49 @@
+# 免晶振配置
+
+功能暂不支持。
+
+## 简介
+
+```{note}
+AW33N系列芯片支持免晶振流程，以达到节省开发成本的目的。
+```
+
+## 配置说明
+
+1. 打开免晶振功能
+
+选择对应板载的配置头文件：
+
+`apps/demo/hid/board/bd47/board_aw313n_demo_cfg.h`
+
+```c
+
+//宏定义配置为1，使能免晶振
+#define CONFIG_PLL_SOURCE_USING_LRC             1       			//PLL时钟源选择 1:LRC 0:OSC
+
+```
+
+2. 使用hid或者transfer工程的idle应用，并关闭对应蓝牙功能，可以支持低功耗。
+
+选择对应板载的配置头文件：
+
+`apps/demo/hid/board/bd47/board_aw313n_demo_cfg.h`
+
+```c
+//低功耗功能开启
+#define TCFG_LOWPOWER_LOWPOWER_SEL			DEEP_SLEEP_EN           //SNIFF状态下芯片是否进入powerdown
+
+//BLE功能项关闭
+#define TCFG_USER_BLE_ENABLE                DISABLE_THIS_MOUDLE
+
+```
+
+## 注意事项
+
+```{note}
+
+1、免晶振模式下不支持蓝牙功能，为MCU应用状态。
+
+2、免晶振模式下同时支持低功耗，但是会影响系统时钟波形输出，如果需要使用到系统时钟波形输出可先关闭低功耗功能。
+
+```

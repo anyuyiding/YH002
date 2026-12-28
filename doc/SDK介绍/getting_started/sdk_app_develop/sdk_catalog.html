@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4.4. SDK工程目录结构 &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="4.5. SDK示例选择" href="select_case.html" />
+    <link rel="prev" title="4.3. 裸机系统" href="freertos.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">4. SDK应用开发说明</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="start_process.html">4.1. SDK启动流程</a></li>
+<li class="toctree-l2"><a class="reference internal" href="app_framework.html">4.2. APP 开发流</a></li>
+<li class="toctree-l2"><a class="reference internal" href="freertos.html">4.3. 裸机系统</a></li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">4.4. SDK工程目录结构</a></li>
+<li class="toctree-l2"><a class="reference internal" href="select_case.html">4.5. SDK示例选择</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/hid/index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/spple/index.html">3. TRANSFER DEMO说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../driver/peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="index.html"><span class="section-number">4. </span>SDK应用开发说明</a></li>
+      <li class="breadcrumb-item active"><span class="section-number">4.4. </span>SDK工程目录结构</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="sdk">
+<span id="catalog"></span><h1><span class="section-number">4.4. </span>SDK工程目录结构<a class="headerlink" href="#sdk" title="Permalink to this heading"></a></h1>
+<ul>
+<li><p>AW33_SDK 的目录结构参考如下</p>
+<blockquote>
+<div><p>├──apps                             # 整个AW33N sdk</p>
+<blockquote>
+<div><p>├──app                          # app公共部分</p>
+<blockquote>
+<div><p>├──bsp                      # bsp</p>
+<blockquote>
+<div><p>├──common               # 公共模块</p>
+<blockquote>
+<div><p>├──code_switch      # 鼠标滚轮编码器</p>
+<p>├──common_uart      # 公共串口</p>
+<p>├──config           # 配置文件</p>
+<p>├──fs               # 文件系统</p>
+<p>├──iap_chip         # iap协议</p>
+<p>├──ir               # 红外</p>
+<p>├──key              # 按键</p>
+<p>├──led              # led</p>
+<p>├──memory           # memory读写，未使用</p>
+<p>├──mouse_sensor     # 鼠标sensor传感器</p>
+<p>├──msg              # msg消息机制</p>
+<p>├──norflash         # norflash</p>
+<p>├──power_manage     # 电源管理</p>
+<p>├──rdec_soft        # 旋转编码器，soft表示为软件方式实现</p>
+<p>├──sys_memory       # sys memory读写</p>
+<p>├──temp_trim        # 温度跟随校准</p>
+<p>├──third_party_profile # 三方协议,eg：gatt/rcsp/prio_adv</p>
+<p>├──update           # 升级</p>
+<p>├──usb              # usb</p>
+<p>├──vm                       # vm</p>
+</div></blockquote>
+<p>├──cpu                  # AW33驱动应用代码，eg：adc/iic/pwm/uart/tick_timer/print/power..</p>
+<p>├──device                               # 外设验证代码</p>
+<p>├──start                                # AW33 启动代码</p>
+</div></blockquote>
+<p>├──post_build               # 下载目录文件输出</p>
+</div></blockquote>
+<p>├──demo                         # app应用</p>
+<blockquote>
+<div><p>├──hid                      # 通用Human Interface Devices工程，做蓝牙从机连接手机/电脑/蓝牙主机,使用领域：自拍器, 键盘, 鼠标, 吃鸡王座, 语音遥控器…</p>
+<blockquote>
+<div><p>├── <code class="docutils literal notranslate"><span class="pre">board</span></code>           # 此工程下板级配置：控制各个模块使能失能</p>
+<p>├──config               # 上层可控制底层的const参数：对底层蓝牙协议栈、外设驱动、系统、升级、debug等相关参数配置</p>
+<p>├── <code class="docutils literal notranslate"><span class="pre">example</span></code>         # 包含此工程下所有可用例子</p>
+<blockquote>
+<div><p>├──idle             # IDLE case</p>
+<p>├──keyboard         # hid按键case, <code class="docutils literal notranslate"><span class="pre">代码默认选择这个case编译</span></code></p>
+<p>├──keyfob           # 自拍器case</p>
+<p>├──keypage          # 翻页器case</p>
+<p>├──mouse_dual       # 鼠标三模切换case</p>
+<p>├──remote_control   # 遥控器case, 暂不支持</p>
+<p>├──mouse_low_latcy  # 高回报率鼠标case, 暂不支持</p>
+</div></blockquote>
+<p>├── <code class="docutils literal notranslate"><span class="pre">include</span></code>         # .h文件, 通过app_config.h配置使用的case</p>
+<p>├──modules              # 模块</p>
+<blockquote>
+<div><p>├──bt               # 蓝牙ble公共模块（app_comm_ble.c/ble_hogp.c）</p>
+</div></blockquote>
+</div></blockquote>
+<p>├──transfer                 # transfer工程，做蓝牙主机或蓝牙从机</p>
+<blockquote>
+<div><p>├── <code class="docutils literal notranslate"><span class="pre">board</span></code>           # 此工程下板级配置：控制各个模块使能失能</p>
+<p>├──config               # 上层可控制底层的const参数：对底层蓝牙协议栈、外设驱动、系统、升级、debug等相关参数配置</p>
+<p>├── <code class="docutils literal notranslate"><span class="pre">example</span></code>         # 包含此工程下所有可用例子</p>
+<blockquote>
+<div><p>├──dongle           # usb + 蓝牙(ble 主机),PC hid设备, 暂不支持</p>
+<p>├──idle             # 空闲任务</p>
+<p>├──multi_conn       # 蓝牙LE多连，目前仅支持1主</p>
+<p>├──nonconn_trans    # 2.4G 非连接收发</p>
+<p>├──trans_data       # LE or LE’s client， <code class="docutils literal notranslate"><span class="pre">代码默认选择这个case编译</span></code></p>
+<p>├──findmy           # 苹果防丢器</p>
+<p>├──custom_db_update # 自定义双备份升级(串口传输方式), 可用于第三方升级协议接入</p>
+<p>├──fast_boot_soff   # rtc唤醒快速开关机</p>
+<p>├──at_char_com      # AT com 字符串格式命令</p>
+<p>├──google_fhn       # 谷歌防丢器</p>
+<p>├──fmy_fhn_dual     # 苹果谷歌二合一防丢器</p>
+</div></blockquote>
+<p>├──include              # .h文件</p>
+<p>├──modules              # 模块</p>
+<blockquote>
+<div><p>├──bt               # 蓝牙ble公共模块（app_comm_ble.c）</p>
+</div></blockquote>
+</div></blockquote>
+</div></blockquote>
+<p>├──include_lib                  # 库的include文件以及库生成的.a文件</p>
+<p>├──libs                         # 库源代码</p>
+</div></blockquote>
+<p>├──jenkins</p>
+<p>├──tools</p>
+</div></blockquote>
+</li>
+</ul>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="freertos.html" class="btn btn-neutral float-left" title="4.3. 裸机系统" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="select_case.html" class="btn btn-neutral float-right" title="4.5. SDK示例选择" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

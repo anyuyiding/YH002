@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>吃鸡王座 &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../spple/index.html">3. TRANSFER DEMO说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../driver/peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">吃鸡王座</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="id1">
+<h1>吃鸡王座<a class="headerlink" href="#id1" title="Permalink to this heading"></a></h1>
+<ul>
+<li><p>本案例主要用于吃鸡王座的实现，开手机蓝牙连接设备，将键盘鼠标分别接到usb 0 usb1。 枚举成功后键鼠的灯会亮。 也可使用AOA有线模式连接安卓手机，此时需要两个芯片，使用一个双usb芯片解析键鼠，通过串口发送键鼠数据给另一个芯片,系统框图如下</p>
+<blockquote>
+<div><figure class="align-default">
+<img alt="" src="../../_images/image061.png" />
+</figure>
+<p>如果不需要有线模式，可以省略芯片2，增加一个模拟开关用于激活MTK平台的手机。</p>
+</div></blockquote>
+</li>
+<li><p>吃鸡王座SDK。支持默认布局的和平精英游戏。按键映射如下：</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>F1 连发模式开关</p></li>
+<li><p>F2 压枪开关</p></li>
+<li><p>F3 加快开枪速度</p></li>
+<li><p>F4 降低开枪速度</p></li>
+<li><p>F5 增加压枪力度</p></li>
+<li><p>F6 降低压枪力度</p></li>
+</ul>
+<figure class="align-default">
+<img alt="" src="../../_images/image011.png" />
+</figure>
+</div></blockquote>
+</li>
+<li><p>支持板级：bd19 、br23 支持芯片：AC6328、AC6321A</p></li>
+</ul>
+<section id="case">
+<h2>吃鸡王座case使用<a class="headerlink" href="#case" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>打开/fw-AC63_BT_SDK-ac63_bt_sdk_release_vx.x.x/apps/hid/board/bd19下的AC632N_hid.cbp即可打开工程</p></li>
+<li><p>使用快捷键Alt + g 打开app_config.h，配置CONFIG_APP_GAMEBOX使能</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//app case 选择,只选1,要配置对应的board_config.h</span>
+<span class="cp">#define CONFIG_APP_GAMEBOX                  1</span><span class="c1">//吃鸡王座</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ul class="simple">
+<li><p>使用快捷键Alt + g 打开board_config.h，板级选择CONFIG_BOARD_AC635N_DEMO</p></li>
+</ul>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cm">/*</span>
+<span class="cm"> *  板级配置选择</span>
+<span class="cm"> */</span>
+
+<span class="cp">#define CONFIG_BOARD_AC632N_DEMO</span>
+</pre></div>
+</div>
+</div></blockquote>
+<ul>
+<li><p>按照 :<a class="reference internal" href="index.html#module-demo"><span class="std std-ref">HID DEMO说明</span></a> 编译下载代码、接线(接线参考下列)、复位设备,再使用手机搜索设备进行连接。</p>
+<blockquote>
+<div><p>USB 配置: （board_ac632n_demo_cfg.h）。</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span>//********************************************************************//
+USB 配置12. #define TCFG_PC_ENABLE DISABLE_THIS_MOUDLE //PC 模块使能
+#define TCFG_UDISK_ENABLE DISABLE_THIS_MOUDLE //U 盘模块使能
+#define TCFG_HID_HOST_ENABLE ENABLE_THIS_MOUDLE//游戏盒子模式
+#define TCFG_ADB_ENABLE ENABLE_THIS_MOUDLE
+#define TCFG_AOA_ENABLE ENABLE_THIS_MOUDLE
+</pre></div>
+</div>
+</div></blockquote>
+</li>
+<li><p>开发者在具有吃鸡王座样机（可以是一块bd19开发板）并在烧录代码后通过两个USB分别连接鼠标和键盘之后，再打开手机蓝牙搜索连接吃鸡王座样机即可进行相应操作。</p></li>
+</ul>
+</section>
+<section id="id2">
+<h2>主要代码说明<a class="headerlink" href="#id2" title="Permalink to this heading"></a></h2>
+<p>事件的处理：</p>
+<ul>
+<li><p>本案例中主要的事件处理包括 usb 拔插，MTK 普通 adb 激活模式手机拔插事件。鼠标移动点击， 键盘按键。</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>usb事件处理（gamebox.c）</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">usb_event_handler</span><span class="p">(</span><span class="k">struct</span><span class="w"> </span><span class="nc">sys_event</span><span class="w"> </span><span class="o">*</span><span class="n">event</span><span class="p">,</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">priv</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="o">*</span><span class="n">usb_msg</span><span class="p">;</span>
+<span class="w">    </span><span class="n">usb_dev</span><span class="w"> </span><span class="n">usb_id</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">switch</span><span class="w"> </span><span class="p">((</span><span class="n">u32</span><span class="p">)</span><span class="n">event</span><span class="o">-&gt;</span><span class="n">arg</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="no">DEVICE_EVENT_FROM_OTG</span><span class="p">:</span>
+<span class="w">        </span><span class="n">usb_msg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">dev</span><span class="p">.</span><span class="n">value</span><span class="p">;</span>
+<span class="w">        </span><span class="n">usb_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">usb_msg</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="sc">&#39;0&#39;</span><span class="p">;</span>
+
+<span class="w">        </span><span class="n">log_debug</span><span class="p">(</span><span class="s">&quot;usb event : %d DEVICE_EVENT_FROM_OTG %s&quot;</span><span class="p">,</span>
+<span class="w">                  </span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">dev</span><span class="p">.</span><span class="n">event</span><span class="p">,</span><span class="w"> </span><span class="n">usb_msg</span><span class="p">);</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">usb_msg</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="sc">&#39;h&#39;</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">dev</span><span class="p">.</span><span class="n">event</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">DEVICE_EVENT_IN</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;usb %c online&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">usb_msg</span><span class="p">[</span><span class="mi">2</span><span class="p">]);</span>
+<span class="w">                </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">usb_host_mount</span><span class="p">(</span><span class="n">usb_id</span><span class="p">,</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w"> </span><span class="mi">20</span><span class="p">,</span><span class="w"> </span><span class="mi">250</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                    </span><span class="n">usb_h_force_reset</span><span class="p">(</span><span class="n">usb_id</span><span class="p">);</span>
+<span class="w">                    </span><span class="n">usb_otg_suspend</span><span class="p">(</span><span class="n">usb_id</span><span class="p">,</span><span class="w"> </span><span class="n">OTG_UNINSTALL</span><span class="p">);</span>
+<span class="w">                    </span><span class="n">usb_otg_resume</span><span class="p">(</span><span class="n">usb_id</span><span class="p">);</span>
+<span class="w">                </span><span class="p">}</span>
+<span class="w">            </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">dev</span><span class="p">.</span><span class="n">event</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">DEVICE_EVENT_OUT</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;usb %c offline&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">usb_msg</span><span class="p">[</span><span class="mi">2</span><span class="p">]);</span>
+<span class="w">                </span><span class="n">set_phone_connect_status</span><span class="p">(</span><span class="mi">0</span><span class="p">);</span>
+<span class="w">                </span><span class="n">usb_host_unmount</span><span class="p">(</span><span class="n">usb_id</span><span class="p">);</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">usb_msg</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="sc">&#39;s&#39;</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="cp">#if TCFG_PC_ENABLE</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">dev</span><span class="p">.</span><span class="n">event</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">DEVICE_EVENT_IN</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">usb_start</span><span class="p">(</span><span class="n">usb_id</span><span class="p">);</span>
+<span class="w">            </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">usb_stop</span><span class="p">(</span><span class="n">usb_id</span><span class="p">);</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="cp">#endif</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span>
+<span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="no">DEVICE_EVENT_FROM_USB_HOST</span><span class="p">:</span>
+<span class="w">        </span><span class="n">log_debug</span><span class="p">(</span><span class="s">&quot;host_event %x&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">dev</span><span class="p">.</span><span class="n">event</span><span class="p">);</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">((</span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">dev</span><span class="p">.</span><span class="n">event</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">DEVICE_EVENT_IN</span><span class="p">)</span><span class="w"> </span><span class="o">||</span>
+<span class="w">            </span><span class="p">(</span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">dev</span><span class="p">.</span><span class="n">event</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">DEVICE_EVENT_CHANGE</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="kt">int</span><span class="w"> </span><span class="n">err</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">os_taskq_post_msg</span><span class="p">(</span><span class="n">TASK_NAME</span><span class="p">,</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="n">DEVICE_EVENT_IN</span><span class="p">,</span><span class="w"> </span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">dev</span><span class="p">.</span><span class="n">value</span><span class="p">);</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">err</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">r_printf</span><span class="p">(</span><span class="s">&quot;err %x &quot;</span><span class="p">,</span><span class="w"> </span><span class="n">err</span><span class="p">);</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">dev</span><span class="p">.</span><span class="n">event</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">DEVICE_EVENT_OUT</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">log_error</span><span class="p">(</span><span class="s">&quot;device out %x&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">dev</span><span class="p">.</span><span class="n">value</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>鼠标事件处理：处理中间键消息， 指针模式，触摸模式切换。（gamebox.c）</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">mouse_route</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">mouse_data_t</span><span class="w"> </span><span class="o">*</span><span class="n">p</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">get_run_mode</span><span class="p">()</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">UART_MODE</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mouse_filter</span><span class="p">((</span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">p</span><span class="p">)</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">return</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="cm">/* log_info(&quot;btn: %x x-y %d %d wheel %d ac_pan %d&quot;,  */</span>
+<span class="w">    </span><span class="cm">/*         p-&gt;btn, p-&gt;x, p-&gt;y, p-&gt;wheel, p-&gt;ac_pan); */</span>
+<span class="w">    </span><span class="k">switch</span><span class="w"> </span><span class="p">(</span><span class="n">get_run_mode</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="no">UART_MODE</span><span class="w"> </span><span class="p">:</span><span class="c1">//在USB中断函数调用</span>
+<span class="w">        </span><span class="n">send2uart</span><span class="p">(</span><span class="n">MOUSE_POINT_MODE</span><span class="p">,</span><span class="w"> </span><span class="n">p</span><span class="p">);</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span>
+<span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="no">BT_MODE</span><span class="w"> </span><span class="p">:</span><span class="c1">//在uart中断 或者usb中断函数调用</span>
+<span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="no">USB_MODE</span><span class="p">:</span><span class="c1">//在串口中断调用</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">is_mouse_point_mode</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">send2phone</span><span class="p">(</span><span class="n">MOUSE_POINT_MODE</span><span class="p">,</span><span class="w"> </span><span class="n">p</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">mouse_mapping</span><span class="p">(</span><span class="n">p</span><span class="p">);</span>
+<span class="w">            </span><span class="n">send2phone</span><span class="p">(</span><span class="n">TOUCH_SCREEN_MODE</span><span class="p">,</span><span class="w"> </span><span class="n">p</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span>
+<span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="no">MAPPING_MODE</span><span class="p">:</span>
+<span class="w">        </span><span class="n">send2phone</span><span class="p">(</span><span class="n">MOUSE_POINT_MODE</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="n">p</span><span class="p">);</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span>
+<span class="w">    </span><span class="k">default</span><span class="w"> </span><span class="o">:</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;btn: %x x-y %d %d wheel %d ac_pan %d&quot;</span><span class="p">,</span>
+<span class="w">                 </span><span class="n">p</span><span class="o">-&gt;</span><span class="n">btn</span><span class="p">,</span><span class="w"> </span><span class="n">p</span><span class="o">-&gt;</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">p</span><span class="o">-&gt;</span><span class="n">y</span><span class="p">,</span><span class="w"> </span><span class="n">p</span><span class="o">-&gt;</span><span class="n">wheel</span><span class="p">,</span><span class="w"> </span><span class="n">p</span><span class="o">-&gt;</span><span class="n">ac_pan</span><span class="p">);</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>键盘数据处理。（gamebox.c）</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">keyboard_route</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="o">*</span><span class="n">p</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="cm">/* log_info(&quot;keyboard:&quot;); */</span>
+<span class="w">    </span><span class="cm">/* printf_buf(p, 8); */</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">keyboard_filter</span><span class="p">((</span><span class="k">struct</span><span class="w"> </span><span class="nc">keyboard_data_t</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">p</span><span class="p">)</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">switch</span><span class="w"> </span><span class="p">(</span><span class="n">get_run_mode</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="no">UART_MODE</span><span class="w"> </span><span class="p">:</span><span class="c1">//在USB中断函数调用</span>
+<span class="w">        </span><span class="n">send2uart</span><span class="p">(</span><span class="n">KEYBOARD_MODE</span><span class="p">,</span><span class="w"> </span><span class="n">p</span><span class="p">);</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span>
+<span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="no">BT_MODE</span><span class="w"> </span><span class="p">:</span><span class="c1">//在uart接收事件 或者usb中断函数调用</span>
+<span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="no">USB_MODE</span><span class="p">:</span><span class="c1">//在串口事件调用</span>
+<span class="w">        </span><span class="n">key_mapping</span><span class="p">((</span><span class="k">const</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">p</span><span class="p">);</span>
+<span class="w">        </span><span class="n">send2phone</span><span class="p">(</span><span class="n">TOUCH_SCREEN_MODE</span><span class="p">,</span><span class="w"> </span><span class="n">p</span><span class="p">);</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span>
+<span class="w">    </span><span class="k">case</span><span class="w"> </span><span class="no">MAPPING_MODE</span><span class="p">:</span>
+<span class="w">        </span><span class="n">send2phone</span><span class="p">(</span><span class="n">KEYBOARD_MODE</span><span class="p">,</span><span class="w"> </span><span class="n">p</span><span class="p">);</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span>
+<span class="w">    </span><span class="k">default</span><span class="w"> </span><span class="o">:</span>
+<span class="w">        </span><span class="n">printf_buf</span><span class="p">((</span><span class="n">u8</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">p</span><span class="p">,</span><span class="w"> </span><span class="mi">8</span><span class="p">);</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</div></blockquote>
+</li>
+</ul>
+<p>Adb 激活 MTK 手机：</p>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define     APP_ACTIVITY_PATH   &quot;com.zh-jieli.gmaeCenter/com.zh-jieli.gameCenter.activity.guide.SplashActivity\n&quot;</span>
+<span class="cp">#define     APP_WEBSITE         &quot;http:</span><span class="c1">//www.zh-jieli.com\n&quot;</span>
+<span class="cp">#define     APP_BASH_IN_PATH    &quot;/sdcard/jilei/active.bash&quot;</span>
+<span class="cp">#define     APP_BASH_OUT_PATH   &quot;/data/local/tmp/active.bash&quot;</span>
+
+<span class="n">u32</span><span class="w"> </span><span class="nf">adb_game_active</span><span class="p">()</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;%s() %d</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">__func__</span><span class="p">,</span><span class="w"> </span><span class="n">__LINE__</span><span class="p">);</span>
+<span class="w">    </span><span class="n">u32</span><span class="w"> </span><span class="n">max_len</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">adb</span><span class="p">.</span><span class="n">max_len</span><span class="p">;;</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="o">*</span><span class="n">adb_buffer</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">adb</span><span class="p">.</span><span class="n">buffer</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">//1，启动app</span>
+<span class="w">    </span><span class="n">adb_ex_cmd</span><span class="p">(</span><span class="s">&quot;am start -n &quot;</span><span class="w"> </span><span class="n">APP_ACTIVITY_PATH</span><span class="p">,</span><span class="w"> </span><span class="n">adb_buffer</span><span class="p">,</span><span class="w"> </span><span class="n">max_len</span><span class="p">);</span>
+<span class="w">    </span><span class="n">puts</span><span class="p">((</span><span class="kt">char</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">adb_buffer</span><span class="p">);</span>
+<span class="w">    </span><span class="c1">//查找Error字符串，如果找到跳转网页下载app，否则执行adb指令</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">strstr</span><span class="p">((</span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">adb_buffer</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Error&quot;</span><span class="p">)</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="nb">NULL</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">adb_ex_cmd</span><span class="p">(</span><span class="s">&quot;am start -a android.intent.action.VIEW -d &quot;</span><span class="w"> </span><span class="n">APP_WEBSITE</span><span class="p">,</span><span class="w"> </span><span class="n">adb_buffer</span><span class="p">,</span><span class="w"> </span><span class="n">max_len</span><span class="p">);</span>
+<span class="w">        </span><span class="n">puts</span><span class="p">((</span><span class="kt">char</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">adb_buffer</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">adb_ex_cmd</span><span class="p">(</span><span class="s">&quot;dd if=&quot;</span><span class="w"> </span><span class="n">APP_BASH_IN_PATH</span><span class="w"> </span><span class="s">&quot; of=&quot;</span><span class="w"> </span><span class="n">APP_BASH_OUT_PATH</span><span class="w"> </span><span class="s">&quot;</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">adb_buffer</span><span class="p">,</span><span class="w"> </span><span class="n">max_len</span><span class="p">);</span>
+<span class="w">        </span><span class="n">puts</span><span class="p">((</span><span class="kt">char</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">adb_buffer</span><span class="p">);</span>
+<span class="w">        </span><span class="n">adb_ex_cmd</span><span class="p">(</span><span class="s">&quot;chown shell &quot;</span><span class="w"> </span><span class="n">APP_BASH_OUT_PATH</span><span class="s">&quot;;chmod 777 &quot;</span><span class="n">APP_BASH_OUT_PATH</span><span class="w"> </span><span class="s">&quot;</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">adb_buffer</span><span class="p">,</span><span class="w"> </span><span class="n">max_len</span><span class="p">);</span>
+<span class="w">        </span><span class="n">puts</span><span class="p">((</span><span class="kt">char</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">adb_buffer</span><span class="p">);</span>
+<span class="w">        </span><span class="n">adb_ex_cmd</span><span class="p">(</span><span class="s">&quot;trap </span><span class="se">\&quot;\&quot;</span><span class="s"> HUP;sh &quot;</span><span class="n">APP_BASH_OUT_PATH</span><span class="w"> </span><span class="s">&quot;&amp;</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">adb_buffer</span><span class="p">,</span><span class="w"> </span><span class="n">max_len</span><span class="p">);</span>
+<span class="w">        </span><span class="n">puts</span><span class="p">((</span><span class="kt">char</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">adb_buffer</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</div></blockquote>
+<p>按键映射</p>
+<ul>
+<li><p>在这个函数里面处理按键映射（gamebox.c）。</p>
+<blockquote>
+<div><div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">key_mapping</span><span class="p">(</span><span class="k">const</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">keyboard_data_t</span><span class="w"> </span><span class="o">*</span><span class="n">k</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">get_phone_connect_status</span><span class="p">()</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+</pre></div>
+</div>
+</div></blockquote>
+</li>
+</ul>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

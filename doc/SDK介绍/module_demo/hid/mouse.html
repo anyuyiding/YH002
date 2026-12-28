@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2.4.4. 三模鼠标应用 &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="3. TRANSFER DEMO说明" href="../spple/index.html" />
+    <link rel="prev" title="2.4.3. 翻页器" href="keypage.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../index.html">1. 概述</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">2. HID DEMO说明</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="index.html#id1">2.1. 工程介绍</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#id2">2.2. 配置使用</a></li>
+<li class="toctree-l2"><a class="reference internal" href="index.html#hid">2.3. hid应用运行流程介绍</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html#case">2.4. 选择case应用</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="keyboard.html">2.4.1. hid按键</a></li>
+<li class="toctree-l3"><a class="reference internal" href="keyfob.html">2.4.2. 自拍杆</a></li>
+<li class="toctree-l3"><a class="reference internal" href="keypage.html">2.4.3. 翻页器</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">2.4.4. 三模鼠标应用</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#id2">2.4.4.1. 概述</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id3">2.4.4.2. 工程配置</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id4">2.4.4.3. 模式选择</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#ble">2.4.4.4. BLE模式运行逻辑</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#g">2.4.4.5. 2.4G模式运行逻辑</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#usb">2.4.4.6. USB模式运行逻辑</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id5">2.4.4.7. 休眠逻辑</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id6">2.4.4.8. 测试发数逻辑</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#case">2.4.4.9. case默认应用资源</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id7">2.4.4.10. case默认应用功能现象</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../spple/index.html">3. TRANSFER DEMO说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../driver/peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../other/dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/faq/index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../other/about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="index.html"><span class="section-number">2. </span>HID DEMO说明</a></li>
+      <li class="breadcrumb-item active"><span class="section-number">2.4.4. </span>三模鼠标应用</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="id1">
+<h1><span class="section-number">2.4.4. </span>三模鼠标应用<a class="headerlink" href="#id1" title="Permalink to this heading"></a></h1>
+<section id="id2">
+<h2><span class="section-number">2.4.4.1. </span>概述<a class="headerlink" href="#id2" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>支持标准的蓝牙BLE鼠标模式，蓝牙鼠标支持 windows 系统，mac 系统、安卓系统、ios 系统连接。</p></li>
+<li><p>支持2.4g + dongle鼠标133回报率模式（高回报率暂未支持）</p></li>
+<li><p>支持USB有线直连1k回报率模式</p></li>
+</ul>
+</section>
+<section id="id3">
+<h2><span class="section-number">2.4.4.2. </span>工程配置<a class="headerlink" href="#id3" title="Permalink to this heading"></a></h2>
+<ul class="simple">
+<li><p>使用快捷键Alt + g 打开app_config.h，配置’CONFIG_APP_MOUSE_DUAL’使能</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//app case 选择,只选1,要配置对应的board_config.h</span>
+<span class="cp">#define CONFIG_APP_KEYBOARD                 0</span><span class="c1">//hid按键 ,default case</span>
+<span class="cp">#define CONFIG_APP_KEYFOB                   0</span><span class="c1">//自拍器,</span>
+<span class="cp">#define CONFIG_APP_MOUSE_DUAL               1</span><span class="c1">//三模鼠标（ble&amp;2.4g&amp;usb） 需搭配CONFIG_BOARD_AW3XX_MOUSE板级,可配置单模ble</span>
+<span class="cp">#define CONFIG_APP_MOUSE_LOW_LATENCY        0</span><span class="c1">//AW33N暂不支持, 待迭代. 低延时从机，高回报率测试，需搭配CONFIG_BOARD_AW313A_MOUSE板级</span>
+<span class="cp">#define CONFIG_APP_KEYPAGE                  0</span><span class="c1">//翻页器</span>
+<span class="cp">#define CONFIG_APP_REMOTE_CONTROL           0</span><span class="c1">//AW33N暂不支持, 待迭代. 遥控器，需搭配CONFIG_BOARD_AW31A_RC板级</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>使用快捷键Alt + g 打开board_config.h，板级选择CONFIG_BOARD_AW33N_MOUSE</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#ifndef BOARD_CONFIG_H</span>
+<span class="cp">#define BOARD_CONFIG_H</span>
+
+<span class="c1">//#define CONFIG_BOARD_AW33N_DEMO</span>
+<span class="w"> </span><span class="cp">#define CONFIG_BOARD_AW33N_MOUSE</span>
+<span class="c1">// #define CONFIG_BOARD_AW33N_MOUSE_M143</span>
+<span class="c1">// #define CONFIG_BOARD_AW33N_RC</span>
+
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;board_aw33n_demo_cfg.h&quot;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;board_aw33n_mouse_cfg.h&quot;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;board_aw33n_mouse_m143_cfg.h&quot;</span>
+<span class="cp">#include</span><span class="w"> </span><span class="cpf">&quot;board_aw33n_rc_cfg.h&quot;</span>
+
+<span class="cp">#endif</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">apps/demo/hid/board/bd57/board_aw33n_mouse_cfg.h</span></code></p>
+<ul class="simple">
+<li><p>key IO配置，根据鼠标的硬件原理图来配置按键</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//*********************************************************************************//</span>
+<span class="c1">//                                 adkey 配置                                      //</span>
+<span class="c1">//*********************************************************************************//</span>
+<span class="cp">#define KEY_AD_EN				            ENABLE           </span><span class="c1">//&lt;AD按键使能</span>
+<span class="cp">#define AD_KEY_IO		                    IO_PORTA_09       </span><span class="c1">// 可用的IO见adc_ch_io_table</span>
+<span class="cp">#define EXTERN_R_UP                         0                 </span><span class="c1">// 220 -&gt; 22k,外挂上拉电阻,0使用内部上拉,内部上拉为10k</span>
+
+<span class="cp">#if EXTERN_R_UP</span>
+<span class="cp">#define R_UP                                EXTERN_R_UP</span>
+<span class="cp">#else</span>
+<span class="cp">#define R_UP                                100               </span><span class="c1">// 内部上拉为10K，有20%误差</span>
+<span class="cp">#endif</span>
+
+<span class="cp">#define ADC10_33                            (0x3ffL)</span>
+
+<span class="c1">// 根据具体电路配置</span>
+<span class="cp">#define ADC10_30   (ADC10_33 * 1000 / (1000 + R_UP)) </span><span class="c1">//100K</span>
+<span class="cp">#define ADC10_27   (ADC10_33 * 50   / (50  + R_UP))  </span><span class="c1">//5K</span>
+<span class="cp">#define ADC10_23   (ADC10_33 * 0    / (0  + R_UP))   </span><span class="c1">//0</span>
+<span class="cp">#define ADC10_20   (0)</span>
+<span class="cp">#define ADC10_17   (0)</span>
+<span class="cp">#define ADC10_13   (0)  </span><span class="c1">//NULL</span>
+<span class="cp">#define ADC10_10   (0)  </span><span class="c1">//NULL</span>
+<span class="cp">#define ADC10_07   (0)  </span><span class="c1">//NULL</span>
+<span class="cp">#define ADC10_04   (0)  </span><span class="c1">//NULL</span>
+<span class="cp">#define ADC10_00   (0)  </span><span class="c1">//NULL</span>
+
+<span class="cp">#define AD_NOKEY        ((ADC10_33 + ADC10_30) / 2)</span>
+<span class="cp">#define ADKEY1_0		((ADC10_30 + ADC10_27) / 2)</span>
+<span class="cp">#define ADKEY1_1		((ADC10_04 + ADC10_00) / 2)</span>
+<span class="cp">#define ADKEY1_2		((ADC10_23 + ADC10_20) / 2)</span>
+<span class="cp">#define ADKEY1_3		((ADC10_20 + ADC10_17) / 2)</span>
+<span class="cp">#define ADKEY1_4		((ADC10_17 + ADC10_13) / 2)</span>
+<span class="cp">#define ADKEY1_5		((ADC10_13 + ADC10_10) / 2)</span>
+<span class="cp">#define ADKEY1_6		((ADC10_10 + ADC10_07) / 2)</span>
+<span class="cp">#define ADKEY1_7		((ADC10_07 + ADC10_04) / 2)</span>
+<span class="cp">#define ADKEY1_8		((ADC10_27 + ADC10_23) / 2)</span>
+
+<span class="cp">#define TCFG_ADKEY_VALUE0                   0</span>
+<span class="cp">#define TCFG_ADKEY_VALUE1                   1</span>
+<span class="cp">#define TCFG_ADKEY_VALUE2                   2</span>
+<span class="cp">#define TCFG_ADKEY_VALUE3                   3</span>
+<span class="cp">#define TCFG_ADKEY_VALUE4                   4</span>
+<span class="cp">#define TCFG_ADKEY_VALUE5                   5</span>
+<span class="cp">#define TCFG_ADKEY_VALUE6                   6</span>
+<span class="cp">#define TCFG_ADKEY_VALUE7                   7</span>
+<span class="cp">#define TCFG_ADKEY_VALUE8                   8</span>
+<span class="cp">#define TCFG_ADKEY_VALUE9                   9</span>
+<span class="cp">#define KEY_CPI_VAL                         0</span>
+
+<span class="cp">#define TCFG_ADC_VTEMP_CH_EN                ENABLE </span><span class="c1">//温度采集功能</span>
+
+<span class="c1">//*********************************************************************************//</span>
+<span class="c1">//                                 iokey 配置                                      //</span>
+<span class="c1">//*********************************************************************************//</span>
+<span class="cp">#if LOW_CONNECT_INTERVAL_TEST</span>
+<span class="cp">#define KEY_IO_EN         	                DISABLE                  </span><span class="c1">//&lt;IO按键使能</span>
+<span class="cp">#else</span>
+<span class="cp">#define KEY_IO_EN         	                ENABLE                  </span><span class="c1">//&lt;IO按键使能</span>
+<span class="cp">#endif</span>
+<span class="cp">#define MOUSE_KEY_SCAN_MODE                 ENABLE_THIS_MOUDLE</span>
+
+<span class="cp">#define KEY_LK_VAL          BIT(0)   </span><span class="c1">//1</span>
+<span class="cp">#define KEY_RK_VAL          BIT(1)   </span><span class="c1">//2</span>
+<span class="cp">#define KEY_HK_VAL          BIT(2)   </span><span class="c1">//4</span>
+<span class="c1">// #define KEY_FB_VAL          BIT(3)   //8</span>
+<span class="c1">// #define KEY_BB_VAL          BIT(4)  //16</span>
+<span class="c1">// #define KEY_CPI_VAL         BIT(5)  //32</span>
+
+<span class="cp">#define KEY_LK_RK_VAL       (KEY_LK_VAL | KEY_RK_VAL)             </span><span class="c1">//3</span>
+<span class="cp">#define KEY_LK_HK_VAL       (KEY_LK_VAL | KEY_HK_VAL)             </span><span class="c1">//5</span>
+<span class="cp">#define KEY_RK_HK_VAL       (KEY_RK_VAL | KEY_HK_VAL)             </span><span class="c1">//6</span>
+<span class="cp">#define KEY_LK_RK_HK_VAL    (KEY_LK_VAL | KEY_RK_VAL | KEY_HK_VAL)</span><span class="c1">//7</span>
+
+<span class="cp">#define TCFG_IOKEY_MOUSE_LK_PORT		            IO_PORTA_04</span>
+<span class="cp">#define TCFG_IOKEY_MOUSE_RK_PORT		            IO_PORTA_06</span>
+<span class="cp">#define TCFG_IOKEY_MOUSE_HK_PORT		            IO_PORTA_05</span>
+<span class="c1">// #define TCFG_IOKEY_MOUSE_CPI_PORT		            IO_PORTA_11</span>
+<span class="cp">#if (LOW_CONNECT_INTERVAL_TEST == 0)</span>
+<span class="cp">#define TCFG_POWER_CHECK_MODE_ENABLE                0</span><span class="c1">//ENABLE</span>
+<span class="c1">// #define TCFG_IOKEY_MOUSE_SWITCH_PORT		        IO_PORTA_00</span>
+<span class="cp">#define TCFG_MOUSE_DET_S1_SWITCH_PORT		        IO_PORTB_01</span>
+<span class="cp">#define TCFG_MOUSE_DET_S2_SWITCH_PORT		        IO_PORTA_13</span>
+<span class="cp">#endif</span>
+
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>传感器 io配置</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//*********************************************************************************//</span>
+<span class="c1">//                                  optical mouse sensor配置                       //</span>
+<span class="c1">//*********************************************************************************//</span>
+<span class="cp">#if (LOW_CONNECT_INTERVAL_TEST == 0)</span>
+<span class="cp">#define TCFG_OMSENSOR_ENABLE</span>
+<span class="cp">#endif</span>
+
+<span class="cp">#define TCFG_S202_EN                              DISABLE</span>
+<span class="cp">#define TCFG_HAL3205_EN                           DISABLE</span>
+<span class="cp">#define TCFG_HAL3212_EN                           ENABLE</span>
+
+<span class="cp">#define TCFG_OPTICAL_SENSOR_SCLK_PORT             IO_PORTA_15</span>
+<span class="cp">#define TCFG_OPTICAL_SENSOR_DATA_PORT             IO_PORTA_14</span>
+<span class="cp">#define TCFG_OPTICAL_SENSOR_INT_PORT              IO_PORTB_01</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>鼠标滚轮器配置</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//*********************************************************************************//</span>
+<span class="c1">//                                  code switch配置                                //</span>
+<span class="c1">//*********************************************************************************//</span>
+<span class="cp">#if LOW_CONNECT_INTERVAL_TEST</span>
+<span class="cp">#define TCFG_CODE_SWITCH_ENABLE                   DISABLE_THIS_MOUDLE</span>
+<span class="cp">#else</span>
+<span class="cp">#define TCFG_CODE_SWITCH_ENABLE                   ENABLE_THIS_MOUDLE</span>
+<span class="cp">#endif</span>
+<span class="cp">#define TCFG_CODE_SWITCH_A_PHASE_PORT             IO_PORTA_03</span>
+<span class="cp">#define TCFG_CODE_SWITCH_B_PHASE_PORT             IO_PORTA_02</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">apps/demo/hid/board/bd57/board_aw33n_mouse_global_build_cfg.h</span></code></p>
+<ul class="simple">
+<li><p>默认打开USB模式，可以通过开关这个宏的方式来控制USB模式</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define HAS_USB_EN                              1</span>
+</pre></div>
+</div>
+</section>
+<section id="id4">
+<h2><span class="section-number">2.4.4.3. </span>模式选择<a class="headerlink" href="#id4" title="Permalink to this heading"></a></h2>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>三模鼠标默认有ble、2.4g和usb三种模式可以选择，通过拨码开关选择，具体逻辑代码如下：</p>
+</div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm"> *  \brief      mouse软件上电检测,ble&amp;2.4g模式切换</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \param      [in]</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \return</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \note</span>
+<span class="cm"> */</span>
+<span class="cm">/*************************************************************************************************/</span>
+
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">mouse_power_mode_check</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="cp">#ifdef TCFG_IOKEY_MOUSE_SWITCH_PORT</span>
+<span class="w">    </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">delay_10ms_cnt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">port_max_value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1023</span><span class="p">;</span>
+<span class="w">    </span><span class="c1">// 根据具体电路分压</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">port_side1_value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1023</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mi">2</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">port_size2_value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1023</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">3</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mi">4</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">vol_sum</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span><span class="w"> </span><span class="c1">// 用于累加电压值</span>
+
+<span class="w">    </span><span class="k">while</span><span class="w"> </span><span class="p">(</span><span class="mi">1</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">wdt_clear</span><span class="p">();</span>
+<span class="w">        </span><span class="n">delay_10ms</span><span class="p">(</span><span class="mi">1</span><span class="p">);</span>
+<span class="w">        </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">vol_value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">adc_get_value_blocking</span><span class="p">(</span><span class="n">adc_io2ch</span><span class="p">(</span><span class="n">TCFG_IOKEY_MOUSE_SWITCH_PORT</span><span class="p">));</span>
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;vol_value is %d&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">vol_value</span><span class="p">);</span>
+
+<span class="w">        </span><span class="c1">// filter error value</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">vol_value</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">port_max_value</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">continue</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+
+<span class="w">        </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;+&quot;</span><span class="p">);</span>
+<span class="w">        </span><span class="n">vol_sum</span><span class="w"> </span><span class="o">+=</span><span class="w"> </span><span class="n">vol_value</span><span class="p">;</span><span class="w"> </span><span class="c1">// 累加电压值</span>
+<span class="w">        </span><span class="n">delay_10ms_cnt</span><span class="o">++</span><span class="p">;</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">delay_10ms_cnt</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mi">10</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">vol_avg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">vol_sum</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mi">10</span><span class="p">;</span><span class="w"> </span><span class="c1">// 计算平均值</span>
+<span class="w">            </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;Average vol_value is %d&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">vol_avg</span><span class="p">);</span>
+
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">vol_avg</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">port_side1_value</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">vol_avg</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="n">port_size2_value</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                    </span><span class="n">mouse_switch_start_mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">HID_MODE_BLE</span><span class="p">;</span>
+<span class="w">                </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                    </span><span class="n">mouse_switch_start_mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">HID_MODE_24G</span><span class="p">;</span>
+<span class="w">                </span><span class="p">}</span>
+<span class="w">                </span><span class="k">return</span><span class="p">;</span>
+<span class="w">            </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;-&quot;</span><span class="p">);</span>
+<span class="w">                </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;switch enter softpoweroff</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">);</span>
+<span class="w">                </span><span class="n">p33_io_wakeup_edge</span><span class="p">(</span><span class="n">TCFG_IOKEY_MOUSE_SWITCH_PORT</span><span class="p">,</span><span class="w"> </span><span class="n">RISING_EDGE</span><span class="p">);</span>
+<span class="w">                </span><span class="n">app_power_set_soft_poweroff</span><span class="p">(</span><span class="nb">NULL</span><span class="p">);</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="cp">#endif</span>
+
+<span class="cp">#if TCFG_POWER_CHECK_MODE_ENABLE</span>
+<span class="w">    </span><span class="n">gpio_set_mode</span><span class="p">(</span><span class="n">IO_PORT_SPILT</span><span class="p">(</span><span class="n">TCFG_MOUSE_DET_S1_SWITCH_PORT</span><span class="p">),</span><span class="w"> </span><span class="n">PORT_INPUT_PULLUP_200K</span><span class="p">);</span>
+<span class="w">    </span><span class="n">gpio_set_mode</span><span class="p">(</span><span class="n">IO_PORT_SPILT</span><span class="p">(</span><span class="n">TCFG_MOUSE_DET_S2_SWITCH_PORT</span><span class="p">),</span><span class="w"> </span><span class="n">PORT_INPUT_PULLUP_200K</span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">gpio_read</span><span class="p">(</span><span class="n">TCFG_MOUSE_DET_S1_SWITCH_PORT</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">mouse_switch_start_mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">HID_MODE_BLE</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">gpio_read</span><span class="p">(</span><span class="n">TCFG_MOUSE_DET_S2_SWITCH_PORT</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">mouse_switch_start_mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">HID_MODE_24G</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">mouse_switch_start_mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">HID_MODE_USB</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;mode = %d&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">mouse_switch_start_mode</span><span class="p">);</span>
+<span class="cp">#endif</span>
+
+<span class="p">}</span>
+
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>初始化时检测拨码io高低电平从而判断选择哪种模式（ble或2.4g），通过软件检测的方式来实现，用户在做切换模式设计时也可以设计其他电路来实现模式的切换</p>
+</div>
+</section>
+<section id="ble">
+<h2><span class="section-number">2.4.4.4. </span>BLE模式运行逻辑<a class="headerlink" href="#ble" title="Permalink to this heading"></a></h2>
+<p><img alt="image-20240708134907999" src="../../_images/image-20240708134907999.png" /></p>
+<ul class="simple">
+<li><p><strong>配对与连接</strong></p></li>
+</ul>
+<p>启动配对模式：左键+中键+右键长按3s进入配对模式。选择ble模式后，上电默认会开启广播，广播30s没有连接进入软关机</p>
+<p><code class="docutils literal notranslate"><span class="pre">apps/demo/hid/examples/mouse_dual/app_mouse_dual.c</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="kt">void</span><span class="w"> </span><span class="nf">mouse_select_btmode</span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">mode</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mode</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">HID_MODE_USB</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">mouse_info</span><span class="p">.</span><span class="n">mouse_hid_mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mode</span><span class="p">;</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">pair_timer_id</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">sys_timeout_del</span><span class="p">(</span><span class="n">pair_timer_id</span><span class="p">);</span>
+<span class="w">            </span><span class="n">pair_timer_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="k">return</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mode</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">HID_MODE_INIT</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mouse_info</span><span class="p">.</span><span class="n">mouse_hid_mode</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">mode</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="k">return</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="n">mouse_info</span><span class="p">.</span><span class="n">mouse_hid_mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mode</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+
+<span class="w">    </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;###### %s: %d,%d</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">__FUNCTION__</span><span class="p">,</span><span class="w"> </span><span class="n">mode</span><span class="p">,</span><span class="w"> </span><span class="n">mouse_info</span><span class="p">.</span><span class="n">mouse_hid_mode</span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mouse_info</span><span class="p">.</span><span class="n">mouse_hid_mode</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">HID_MODE_BLE</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">mouse_info</span><span class="p">.</span><span class="n">mouse_hid_mode</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">HID_MODE_24G</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mouse_info</span><span class="p">.</span><span class="n">mouse_hid_mode</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">HID_MODE_BLE</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;---------app select ble--------</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">);</span>
+<span class="w">            </span><span class="n">rf_set_24g_hackable_coded</span><span class="p">(</span><span class="mi">0</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;---------app select 24g--------</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">);</span>
+<span class="w">            </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;set_24g_code: %04x&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">CFG_RF_24G_CODE_ID</span><span class="p">);</span>
+<span class="w">            </span><span class="n">rf_set_24g_hackable_coded</span><span class="p">(</span><span class="n">CFG_RF_24G_CODE_ID</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">STACK_MODULES_IS_SUPPORT</span><span class="p">(</span><span class="n">BT_BTSTACK_LE</span><span class="p">)</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="o">!</span><span class="n">BT_MODULES_IS_SUPPORT</span><span class="p">(</span><span class="n">BT_MODULE_LE</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;not surpport ble,make sure config !!!</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">);</span>
+<span class="w">            </span><span class="n">ASSERT</span><span class="p">(</span><span class="mi">0</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="c1">// 非测试模式并且没有绑定设备时关闭广播</span>
+<span class="cp">#if (TEST_MOUSE_SIMULATION_ENABLE == 0)</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">le_hogp_get_is_paired</span><span class="p">())</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">ble_module_enable</span><span class="p">(</span><span class="mi">0</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="cp">#endif</span>
+
+<span class="w">        </span><span class="n">ble_module_enable</span><span class="p">(</span><span class="mi">1</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="n">mouse_vm_deal</span><span class="p">(</span><span class="mi">1</span><span class="p">);</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<p>左中右键长按3s打开广播,这个操作会将配对信息清除，电脑或手机如果还存在配对信息，将无法根据mac地址自动回连</p>
+<p><code class="docutils literal notranslate"><span class="pre">apps/demo/hid/examples/mouse_dual/app_mouse_dual.c</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="w">        </span><span class="c1">// 中键+左键+右键, 长按数秒开广播</span>
+<span class="cp">#if (DOUBLE_KEY_HOLD_PAIR)</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">KEY_LK_RK_HK_VAL</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">event</span><span class="o">-&gt;</span><span class="n">u</span><span class="p">.</span><span class="n">key</span><span class="p">.</span><span class="n">value</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">event_type</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">KEY_EVENT_LONG</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">log_info</span><span class="p">(</span><span class="s">&quot;adv start:key3 hold:%d&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">mouse_double_key_long_cnt</span><span class="p">);</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">++</span><span class="n">mouse_double_key_long_cnt</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="n">DOUBLE_KEY_HOLD_CNT</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">ble_module_enable</span><span class="p">(</span><span class="mi">0</span><span class="p">);</span>
+<span class="w">                </span><span class="n">sys_timeout_add</span><span class="p">(</span><span class="nb">NULL</span><span class="p">,</span><span class="w"> </span><span class="n">mouse_bt_pair_mode_handle</span><span class="p">,</span><span class="w"> </span><span class="n">WAIT_DISCONN_TIME_MS</span><span class="p">);</span><span class="w"> </span><span class="c1">//确保断开连接</span>
+<span class="w">                </span><span class="n">mouse_double_key_long_cnt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">            </span><span class="k">return</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">mouse_double_key_long_cnt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="cp">#endif</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p><strong>搜索设备</strong>：计算机搜索附近的BLE设备，并找到鼠标。</p></li>
+<li><p><strong>配对与连接</strong>：计算机与鼠标交换密钥，建立安全连接。配对成功后，鼠标与计算机之间可以传输HID报文。</p></li>
+<li><p><strong>BLE HID协议</strong></p></li>
+</ul>
+<p>BLE HID协议是专门为低功耗设备设计的，允许鼠标、键盘等设备通过BLE与计算机进行通信。BLE HID设备使用标准的HID描述符来定义其功能和报告格式。</p>
+<p><code class="docutils literal notranslate"><span class="pre">apps/demo/hid/examples/mouse_dual/app_mouse_dual.h</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">mouse_report_map</span><span class="p">[]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Usage Page (Generic Desktop Ctrls) - 定义了后续字段的用途范畴，这里是通用桌面控制。</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Usage (Mouse) - 指定当前设备为鼠标。</span>
+<span class="w">    </span><span class="mh">0xA1</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Collection (Application) - 开始应用层集合，标志着一个应用集合的开始。</span>
+<span class="w">    </span><span class="mh">0x85</span><span class="p">,</span><span class="w"> </span><span class="n">MOUSE_SEND_DATA_REPORT_ID</span><span class="p">,</span><span class="w">                    </span><span class="c1">//   Report ID (1) - 报告ID为1。</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">//   Usage (Pointer) - 指明是一个指针设备（在这里，是个鼠标）。</span>
+<span class="w">    </span><span class="mh">0xA1</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w">                    </span><span class="c1">//   Collection (Physical) - 开始物理集合，表示这是个物理设备。</span>
+<span class="w">    </span><span class="c1">// Buttons (5 buttons)</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x05</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Report Count (5) - 报告包含5项数据。</span>
+<span class="w">    </span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Report Size (1) - 每项数据大小为1位。</span>
+<span class="w">    </span><span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x09</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Usage Page (Button) - 用途页面为按钮。</span>
+<span class="w">    </span><span class="mh">0x19</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Usage Minimum (0x01) - 按钮的最小值为1（第一个按钮）。</span>
+<span class="w">    </span><span class="mh">0x29</span><span class="p">,</span><span class="w"> </span><span class="mh">0x05</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Usage Maximum (0x05) - 按钮的最大值为5（第五个按钮）。</span>
+<span class="w">    </span><span class="mh">0x15</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Logical Minimum (0) - 数据的逻辑最小值为0。</span>
+<span class="w">    </span><span class="mh">0x25</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Logical Maximum (1) - 数据的逻辑最大值为1。</span>
+<span class="w">    </span><span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Input (Data,Var,Abs,No Wrap,Linear,Preferred State,No Null Position) - 输入类型，代表了按钮的状态。</span>
+<span class="w">    </span><span class="c1">// Padding for the buttons - 3 bits</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Report Count (1) - 一项填充数据。</span>
+<span class="w">    </span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x03</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Report Size (3) - 填充大小为3位，用于对齐字节。</span>
+<span class="w">    </span><span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Input (Const,Array,Abs,No Wrap,Linear,Preferred State,No Null Position) - 输入类型为常量，用于占位不使用。</span>
+<span class="w">    </span><span class="c1">// Wheel (8 bits)</span>
+<span class="w">    </span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x08</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Report Size (8) - 滚轮数据的大小为8位。</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Report Count (1) - 一项数据。</span>
+<span class="w">    </span><span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Usage Page (Generic Desktop Ctrls) - 同上。</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x38</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Usage (Wheel) - 滚轮。</span>
+<span class="w">    </span><span class="mh">0x15</span><span class="p">,</span><span class="w"> </span><span class="mh">0x81</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Logical Minimum (-127) - 滚轮数据的逻辑最小值为-127。</span>
+<span class="w">    </span><span class="mh">0x25</span><span class="p">,</span><span class="w"> </span><span class="mh">0x7F</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Logical Maximum (127) - 滚轮数据的逻辑最大值为127。</span>
+<span class="w">    </span><span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x06</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Input (Data,Var,Rel,No Wrap,Linear,Preferred State,No Null Position) - 输入类型，代表了滚轮的滚动。</span>
+<span class="w">    </span><span class="c1">// X and Y Axis (12 bits each)</span>
+<span class="w">    </span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x10</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Report Size (16) - 每项数据的大小为16位。</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Report Count (2) - 两项数据（X轴和Y轴）。</span>
+<span class="w">    </span><span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Usage Page (Generic Desktop Ctrls) - 同上，指定用途页面为通用桌面控制。</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x30</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Usage (X) - X轴。</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x31</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Usage (Y) - Y轴。</span>
+<span class="w">    </span><span class="mh">0x16</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w"> </span><span class="mh">0x80</span><span class="p">,</span><span class="w">              </span><span class="c1">//     Logical Minimum (-32768) - X和Y轴数据的逻辑最小值为-32768。</span>
+<span class="w">    </span><span class="mh">0x26</span><span class="p">,</span><span class="w"> </span><span class="mh">0xFF</span><span class="p">,</span><span class="w"> </span><span class="mh">0x7F</span><span class="p">,</span><span class="w">              </span><span class="c1">//     Logical Maximum (32767) - X和Y轴数据的逻辑最大值为32767。</span>
+<span class="w">    </span><span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x06</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Input (Data,Var,Rel,No Wrap,Linear,Preferred State,No Null Position) - 输入类型，代表了轴的移动。</span>
+<span class="w">    </span><span class="mh">0xC0</span><span class="p">,</span><span class="w">                          </span><span class="c1">//   End Collection - 结束当前集合。</span>
+<span class="w">    </span><span class="mh">0xC0</span><span class="p">,</span><span class="w">                           </span><span class="c1">// End Collection - 结束最外层的集合。</span>
+<span class="c1">// Volume and media control report</span>
+<span class="w">    </span><span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x0C</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage Page (Consumer Devices)</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Consumer Control)</span>
+<span class="w">    </span><span class="mh">0xA1</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="c1">// Collection (Application)</span>
+<span class="w">    </span><span class="mh">0x85</span><span class="p">,</span><span class="w"> </span><span class="n">CUSTOM_SEND_DATA_REPORT_ID</span><span class="p">,</span><span class="w"> </span><span class="c1">// Report ID (2)</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0xE9</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Volume Up)</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0xEA</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Volume Down)</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0xCD</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Play/Pause)</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0xE2</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Mute)</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0xB6</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Scan Next Track)</span>
+<span class="w">    </span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0xB5</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Scan Previous Track)</span>
+<span class="w">    </span><span class="mh">0x15</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w"> </span><span class="c1">// Logical Minimum (0)</span>
+<span class="w">    </span><span class="mh">0x25</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="c1">// Logical Maximum (1)</span>
+<span class="w">    </span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="c1">// Report Size (1)</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x06</span><span class="p">,</span><span class="w"> </span><span class="c1">// Report Count (6)</span>
+<span class="w">    </span><span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w"> </span><span class="c1">// Input (Data,Var,Abs)</span>
+<span class="w">    </span><span class="c1">// Padding for alignment</span>
+<span class="w">    </span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="c1">// Report Count (1)</span>
+<span class="w">    </span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w"> </span><span class="c1">// Report Size (2)</span>
+<span class="w">    </span><span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="c1">// Input (Const,Array,Abs)</span>
+<span class="w">    </span><span class="mh">0xC0</span><span class="w"> </span><span class="c1">// End Collection</span>
+<span class="p">};</span>
+</pre></div>
+</div>
+<p>这个HID报文定义了一个BLE鼠标的描述符，它包括了鼠标的主要功能，如按键、滚轮、X轴和Y轴的移动。该描述符还定义了音量和媒体控制功能。以下是每一部分的详细解释：</p>
+<p>顶层集合</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Usage Page (Generic Desktop Ctrls) - 定义了后续字段的用途范畴，这里是通用桌面控制。</span>
+<span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Usage (Mouse) - 指定当前设备为鼠标。</span>
+<span class="mh">0xA1</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Collection (Application) - 开始应用层集合，标志着一个应用集合的开始。</span>
+<span class="mh">0x85</span><span class="p">,</span><span class="w"> </span><span class="n">MOUSE_SEND_DATA_REPORT_ID</span><span class="p">,</span><span class="w"> </span><span class="c1">// Report ID (1) - 报告ID为1。</span>
+</pre></div>
+</div>
+<p>这部分代码定义了一个使用页面为“通用桌面控制”的鼠标设备，并且开始一个应用层集合，报告ID为1。</p>
+<p>指针设备（物理集合）</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Usage (Pointer) - 指明是一个指针设备（在这里，是个鼠标）。</span>
+<span class="mh">0xA1</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Collection (Physical) - 开始物理集合，表示这是个物理设备。</span>
+</pre></div>
+</div>
+<p>这一部分定义了一个指针设备，并开始一个物理集合。</p>
+<p>按钮</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x05</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Report Count (5) - 报告包含5项数据。</span>
+<span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Report Size (1) - 每项数据大小为1位。</span>
+<span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x09</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Usage Page (Button) - 用途页面为按钮。</span>
+<span class="mh">0x19</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Usage Minimum (0x01) - 按钮的最小值为1（第一个按钮）。</span>
+<span class="mh">0x29</span><span class="p">,</span><span class="w"> </span><span class="mh">0x05</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Usage Maximum (0x05) - 按钮的最大值为5（第五个按钮）。</span>
+<span class="mh">0x15</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Logical Minimum (0) - 数据的逻辑最小值为0。</span>
+<span class="mh">0x25</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Logical Maximum (1) - 数据的逻辑最大值为1。</span>
+<span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Input (Data,Var,Abs,No Wrap,Linear,Preferred State,No Null Position) - 输入类型，代表了按钮的状态。</span>
+</pre></div>
+</div>
+<p>这里定义了5个按钮，每个按钮的数据大小为1位。它们的逻辑值范围为0到1，表示按钮按下和释放状态。</p>
+<p>填充位</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Report Count (1) - 一项填充数据。</span>
+<span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x03</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Report Size (3) - 填充大小为3位，用于对齐字节。</span>
+<span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Input (Const,Array,Abs,No Wrap,Linear,Preferred State,No Null Position) - 输入类型为常量，用于占位不使用。</span>
+</pre></div>
+</div>
+<p>这里添加了3位填充位，以对齐字节。</p>
+<p>滚轮</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x08</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Report Size (8) - 滚轮数据的大小为8位。</span>
+<span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Report Count (1) - 一项数据。</span>
+<span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Usage Page (Generic Desktop Ctrls) - 同上。</span>
+<span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x38</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Usage (Wheel) - 滚轮。</span>
+<span class="mh">0x15</span><span class="p">,</span><span class="w"> </span><span class="mh">0x81</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Logical Minimum (-127) - 滚轮数据的逻辑最小值为-127。</span>
+<span class="mh">0x25</span><span class="p">,</span><span class="w"> </span><span class="mh">0x7F</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Logical Maximum (127) - 滚轮数据的逻辑最大值为127。</span>
+<span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x06</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Input (Data,Var,Rel,No Wrap,Linear,Preferred State,No Null Position) - 输入类型，代表了滚轮的滚动。</span>
+</pre></div>
+</div>
+<p>这里定义了滚轮数据，数据大小为8位，范围从-127到127，表示滚轮的滚动量。</p>
+<p>X轴和Y轴</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x10</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Report Size (16) - 每项数据的大小为16位。</span>
+<span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Report Count (2) - 两项数据（X轴和Y轴）。</span>
+<span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Usage Page (Generic Desktop Ctrls) - 同上，指定用途页面为通用桌面控制。</span>
+<span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x30</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Usage (X) - X轴。</span>
+<span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x31</span><span class="p">,</span><span class="w">                    </span><span class="c1">//     Usage (Y) - Y轴。</span>
+<span class="mh">0x16</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w"> </span><span class="mh">0x80</span><span class="p">,</span><span class="w">              </span><span class="c1">//     Logical Minimum (-32768) - X和Y轴数据的逻辑最小值为-32768。</span>
+<span class="mh">0x26</span><span class="p">,</span><span class="w"> </span><span class="mh">0xFF</span><span class="p">,</span><span class="w"> </span><span class="mh">0x7F</span><span class="p">,</span><span class="w">              </span><span class="c1">//     Logical Maximum (32767) - X和Y轴数据的逻辑最大值为32767。</span>
+<span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x06</span><span class="p">,</span><span class="w">                    </span><span class="c1">// Input (Data,Var,Rel,No Wrap,Linear,Preferred State,No Null Position) - 输入类型，代表了轴的移动。</span>
+</pre></div>
+</div>
+<p>这里定义了X轴和Y轴的数据，每个轴的数据大小为16位，范围从-32768到32767，表示鼠标的移动量。</p>
+<p>结束集合</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="mh">0xC0</span><span class="p">,</span><span class="w">                          </span><span class="c1">// End Collection - 结束当前集合。</span>
+<span class="mh">0xC0</span><span class="p">,</span><span class="w">                          </span><span class="c1">// End Collection - 结束最外层的集合。</span>
+</pre></div>
+</div>
+<p>结束物理集合和应用集合。</p>
+<p><strong>音量和媒体控制报文</strong></p>
+<p>顶层集合</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="mh">0x05</span><span class="p">,</span><span class="w"> </span><span class="mh">0x0C</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage Page (Consumer Devices)</span>
+<span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Consumer Control)</span>
+<span class="mh">0xA1</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="c1">// Collection (Application)</span>
+<span class="mh">0x85</span><span class="p">,</span><span class="w"> </span><span class="n">CUSTOM_SEND_DATA_REPORT_ID</span><span class="p">,</span><span class="w"> </span><span class="c1">// Report ID (2)</span>
+</pre></div>
+</div>
+<p>定义了一个使用页面为“消费者设备”的集合，报告ID为2。</p>
+<p>控制按钮</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0xE9</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Volume Up)</span>
+<span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0xEA</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Volume Down)</span>
+<span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0xCD</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Play/Pause)</span>
+<span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0xE2</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Mute)</span>
+<span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0xB6</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Scan Next Track)</span>
+<span class="mh">0x09</span><span class="p">,</span><span class="w"> </span><span class="mh">0xB5</span><span class="p">,</span><span class="w"> </span><span class="c1">// Usage (Scan Previous Track)</span>
+<span class="mh">0x15</span><span class="p">,</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span><span class="w"> </span><span class="c1">// Logical Minimum (0)</span>
+<span class="mh">0x25</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="c1">// Logical Maximum (1)</span>
+<span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="c1">// Report Size (1)</span>
+<span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x06</span><span class="p">,</span><span class="w"> </span><span class="c1">// Report Count (6)</span>
+<span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w"> </span><span class="c1">// Input (Data,Var,Abs)</span>
+</pre></div>
+</div>
+<p>定义了6个控制按钮，数据大小为1位，逻辑值范围为0到1，表示按钮的状态。</p>
+<p>填充位</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="mh">0x95</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="c1">// Report Count (1)</span>
+<span class="mh">0x75</span><span class="p">,</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span><span class="w"> </span><span class="c1">// Report Size (2)</span>
+<span class="mh">0x81</span><span class="p">,</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span><span class="w"> </span><span class="c1">// Input (Const,Array,Abs)</span>
+</pre></div>
+</div>
+<p>添加了2位填充位，以对齐字节。</p>
+<p>结束集合</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="mh">0xC0</span><span class="w"> </span><span class="c1">// End Collection</span>
+</pre></div>
+</div>
+<p>结束应用集合。</p>
+<p>这整个HID报文描述符定义了鼠标的基本功能（按键、滚轮、X轴和Y轴）以及音量和媒体控制功能，通过这些报文，鼠标可以向计算机报告其状态和用户的操作。</p>
+<ul class="simple">
+<li><p>数据采集与处理</p></li>
+</ul>
+<p>鼠标内部的传感器检测到用户的操作，如移动和点击。传感器将这些操作转换为数字信号。微处理器读取传感器数据，确定光标的移动量和按键状态。</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>ble模式通过蓝牙事件中断发数</p>
+</div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">//蓝牙EVT中断回调,注意代码执行时间要断</span>
+<span class="n">LP_RUNCODE_AT</span><span class="p">(.</span><span class="n">lp_running</span><span class="p">.</span><span class="n">app</span><span class="p">.</span><span class="n">text</span><span class="p">)</span>
+<span class="kt">void</span><span class="w"> </span><span class="n">conn_evt_probe_handle_hook</span><span class="p">(</span><span class="n">u16</span><span class="w"> </span><span class="n">conn_handle</span><span class="p">,</span><span class="w"> </span><span class="n">u16</span><span class="w"> </span><span class="n">event_cnt</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="c1">//保证每次连接事件推送一次发包操作</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">mouse_info</span><span class="p">.</span><span class="n">mouse_is_paired</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">return</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">mouse_sleep_exit_send_flag</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">mouse_conn_send_flag</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">bt_event_update_to_user</span><span class="p">(</span><span class="nb">NULL</span><span class="p">,</span><span class="w"> </span><span class="n">SYS_BT_EVENT_TYPE_CON_STATUS</span><span class="p">,</span><span class="w"> </span><span class="n">BT_STATUS_CONN_EVTT_PROBE</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="p">(</span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">sensor_send_flag</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">wheel_send_flag</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">button_send_flag</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">bt_event_update_to_user</span><span class="p">(</span><span class="nb">NULL</span><span class="p">,</span><span class="w"> </span><span class="n">SYS_BT_EVENT_TYPE_CON_STATUS</span><span class="p">,</span><span class="w"> </span><span class="n">BT_STATUS_CONN_SEND_DATA</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">        </span><span class="n">mouse_sleep_exit_send_flag</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="p">}</span>
+</pre></div>
+</div>
+<ul class="simple">
+<li><p><strong>生成HID报文</strong></p></li>
+</ul>
+<p>微处理器将传感器数据转换为HID报文。HID报文包含以下信息：</p>
+<ul class="simple">
+<li><p><strong>光标移动</strong>：表示光标在X和Y轴上的移动量。</p></li>
+<li><p><strong>按键状态</strong>：表示鼠标按键的按下或释放状态。</p></li>
+<li><p><strong>滚轮滚动</strong>：表示鼠标滚轮的滚动量。</p></li>
+<li><p>发送HID报文来实现对电脑或者手机的控制</p></li>
+</ul>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm"> *  \brief     鼠标发数函数，定时器调用</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \param      [in]</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \return</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \note</span>
+<span class="cm"> */</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">mouse_data_send</span><span class="p">(</span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">priv_hw</span><span class="p">,</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">hw_state</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="cm">/* mouse_reset_cnt++; */</span>
+<span class="w">    </span><span class="cm">/* uint32_t mouse_reset_cnt_max; */</span>
+<span class="w">    </span><span class="cm">/* if (mouse_info.mouse_hid_mode == HID_MODE_BLE) { */</span>
+<span class="w">    </span><span class="cm">/* mouse_reset_cnt_max = MOUSE_7MS_CLEAR_WDT_CNT_MAX; */</span>
+<span class="w">    </span><span class="cm">/* } else { */</span>
+<span class="w">    </span><span class="cm">/* mouse_reset_cnt_max = MOUSE_1MS_CLEAR_WDT_CNT_MAX; */</span>
+<span class="w">    </span><span class="cm">/* } */</span>
+<span class="w">    </span><span class="cm">/* if (mouse_reset_cnt &gt; mouse_reset_cnt_max) { */</span>
+<span class="w">    </span><span class="cm">/* #if (TCFG_HID_AUTO_SHUTDOWN_TIME) */</span>
+<span class="w">    </span><span class="cm">/* sys_timer_modify(mouse_info.mouse_auto_shutdown_timer, TCFG_HID_AUTO_SHUTDOWN_TIME * 1000); */</span>
+<span class="w">    </span><span class="cm">/* #endif */</span>
+<span class="w">    </span><span class="cm">/* 避免看门狗超时 */</span>
+<span class="w">    </span><span class="cm">/* wdt_clear(); */</span>
+<span class="w">    </span><span class="cm">/* mouse_reset_cnt = 0; */</span>
+<span class="w">    </span><span class="cm">/* } */</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mouse_info</span><span class="p">.</span><span class="n">mouse_hid_mode</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">HID_MODE_24G</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">SWITCH_MODE_24G_ENABLE</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="cp">#if 1</span>
+<span class="cp">#if CONFIG_BLE_CONNECT_SLOT</span>
+<span class="w">        </span><span class="n">hw_send_packet_fast</span><span class="p">(</span><span class="n">HID_REPORT_ID_01_SEND_HANDLE</span><span class="p">,</span><span class="w"> </span><span class="n">priv_hw</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="o">&amp;</span><span class="n">mouse_send_packet</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">mouse_packet_data_t</span><span class="p">),</span><span class="w"> </span><span class="mi">27</span><span class="p">,</span><span class="w"> </span><span class="n">hw_state</span><span class="p">);</span>
+<span class="cp">#else</span>
+<span class="c1">//直通接口</span>
+<span class="w">        </span><span class="n">ble_hid_data_send_hw_fast</span><span class="p">(</span><span class="n">MOUSE_SEND_DATA_REPORT_ID</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="o">&amp;</span><span class="n">mouse_send_packet</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">mouse_send_packet</span><span class="p">));</span>
+<span class="w">        </span><span class="n">putchar</span><span class="p">(</span><span class="sc">&#39;@&#39;</span><span class="p">);</span>
+<span class="w">        </span><span class="cm">/* ble_hid_data_send(MOUSE_SEND_DATA_REPORT_ID, (uint8_t *)&amp;mouse_send_packet, sizeof(mouse_send_packet)); */</span>
+<span class="cp">#endif</span>
+<span class="cp">#else </span><span class="c1">//如需进行长包短包间隔测试，可以运行下面发包逻辑</span>
+<span class="w">        </span><span class="k">static</span><span class="w"> </span><span class="n">u32</span><span class="w"> </span><span class="n">cnt</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="n">cnt</span><span class="o">++</span><span class="p">;</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">cnt</span><span class="w"> </span><span class="o">%</span><span class="w"> </span><span class="mi">1000</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="cm">/* log_info(&quot;hw_send_packet_fast[cnt:%d len:%d]&quot;, cnt, sizeof(mouse_packet_data_t)); */</span>
+<span class="w">            </span><span class="cm">/* put_buf((uint8_t *)&amp;mouse_send_packet, sizeof(mouse_packet_data_t)); */</span>
+<span class="w">            </span><span class="k">static</span><span class="w"> </span><span class="n">u8</span><span class="w"> </span><span class="n">data</span><span class="p">[</span><span class="mi">64</span><span class="p">]</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span><span class="mi">0</span><span class="p">};</span>
+<span class="w">            </span><span class="n">memset</span><span class="p">(</span><span class="n">data</span><span class="p">,</span><span class="w"> </span><span class="o">++</span><span class="n">data</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">data</span><span class="p">));</span>
+<span class="w">            </span><span class="c1">//测试发BLE长包</span>
+<span class="w">            </span><span class="n">hw_send_packet_fast</span><span class="p">(</span><span class="n">HID_REPORT_ID_01_SEND_HANDLE</span><span class="p">,</span><span class="w"> </span><span class="n">priv_hw</span><span class="p">,</span><span class="w"> </span><span class="n">data</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">data</span><span class="p">),</span><span class="w"> </span><span class="n">PACKET_DATE_LEN</span><span class="p">,</span><span class="w"> </span><span class="n">hw_state</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">hw_send_packet_fast</span><span class="p">(</span><span class="n">HID_REPORT_ID_01_SEND_HANDLE</span><span class="p">,</span><span class="w"> </span><span class="n">priv_hw</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="o">&amp;</span><span class="n">mouse_send_packet</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">mouse_packet_data_t</span><span class="p">),</span><span class="w"> </span><span class="mi">27</span><span class="p">,</span><span class="w"> </span><span class="n">hw_state</span><span class="p">);</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="cp">#endif</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mouse_info</span><span class="p">.</span><span class="n">mouse_hid_mode</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">HID_MODE_BLE</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">SWITCH_MODE_BLE_ENABLE</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="c1">//直通接口</span>
+<span class="w">        </span><span class="n">ble_hid_data_send_hw_fast</span><span class="p">(</span><span class="n">MOUSE_SEND_DATA_REPORT_ID</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="o">&amp;</span><span class="n">mouse_send_packet</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">mouse_send_packet</span><span class="p">));</span>
+<span class="w">        </span><span class="n">putchar</span><span class="p">(</span><span class="sc">&#39;@&#39;</span><span class="p">);</span>
+<span class="w">        </span><span class="cm">/* ble_hid_data_send(MOUSE_SEND_DATA_REPORT_ID, (uint8_t *)&amp;mouse_send_packet, sizeof(mouse_send_packet)); */</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mouse_info</span><span class="p">.</span><span class="n">mouse_hid_mode</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">HID_MODE_USB</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">SWITCH_MODE_USB_ENABLE</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">mouse_usb_data_send</span><span class="p">(</span><span class="n">MOUSE_SEND_DATA_REPORT_ID</span><span class="p">,</span><span class="w"> </span><span class="p">(</span><span class="kt">uint8_t</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="o">&amp;</span><span class="n">mouse_send_packet</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">mouse_send_packet</span><span class="p">));</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="c1">// 清除鼠标信息</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">button_send_flag</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">button_send_flag</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">wheel_send_flag</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">wheel_send_flag</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="w">        </span><span class="n">mouse_send_packet</span><span class="p">.</span><span class="n">wheel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">sensor_send_flag</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">mouse_flag</span><span class="p">.</span><span class="n">sensor_send_flag</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span>
+<span class="w">        </span><span class="n">memset</span><span class="p">((</span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="o">&amp;</span><span class="n">mouse_send_packet</span><span class="p">.</span><span class="n">xymovement</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="k">sizeof</span><span class="p">(</span><span class="n">mouse_send_packet</span><span class="p">.</span><span class="n">xymovement</span><span class="p">));</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="n">mouse_conn_send_flag</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="p">}</span>
+
+</pre></div>
+</div>
+</section>
+<section id="g">
+<h2><span class="section-number">2.4.4.5. </span>2.4G模式运行逻辑<a class="headerlink" href="#g" title="Permalink to this heading"></a></h2>
+<p><img alt="image-20240708114934650" src="../../_images/image-20240708114934650.png" /></p>
+<p>上图展示了一个BLE无线鼠标系统的详细架构。以下是对图中各部分的详细解释：</p>
+<ol class="arabic simple">
+<li><p>MOUSE SENSOR（鼠标传感器）</p></li>
+</ol>
+<ul class="simple">
+<li><p><strong>功能</strong>：检测鼠标的移动和按键操作，将这些物理操作转换为数字信号。</p></li>
+<li><p><strong>通信接口</strong>：使用SPI（串行外设接口）与鼠标主控芯片通信。</p></li>
+</ul>
+<ol class="arabic simple" start="2">
+<li><p>鼠标（BLE从机）</p></li>
+</ol>
+<ul class="simple">
+<li><p><strong>功能</strong>：接收来自鼠标传感器的数据，通过BLE（2.4GHz频段）发送HID（Human Interface Device）报文。</p></li>
+<li><p>通信接口</p>
+<ul>
+<li><p><strong>SPI</strong>：与鼠标传感器通信，接收传感器数据。</p></li>
+<li><p><strong>BLE（2.4GHz）</strong>：无线发送HID报文到BLE主机。</p></li>
+</ul>
+</li>
+</ul>
+<ol class="arabic simple" start="3">
+<li><p>BLE主机（USB接收器）</p></li>
+</ol>
+<ul class="simple">
+<li><p><strong>功能</strong>：作为BLE主机设备，接收来自BLE从机（鼠标）的HID报文，并通过USB接口将这些报文传输到计算机。</p></li>
+<li><p>通信接口</p>
+<ul>
+<li><p><strong>BLE（2.4GHz）</strong>：无线接收来自鼠标的HID报文。</p></li>
+<li><p><strong>USB</strong>：有线传输数据到计算机。</p></li>
+</ul>
+</li>
+</ul>
+<ol class="arabic simple" start="4">
+<li><p>带USB接口设备（计算机）</p></li>
+</ol>
+<ul class="simple">
+<li><p><strong>功能</strong>：接收来自BLE主机（USB接收器）的HID报文，并通过操作系统的HID驱动程序处理这些报文，将其转换为用户的操作（如光标移动、点击等）。</p></li>
+<li><p><strong>通信接口</strong>：通过USB接口与BLE主机通信。</p></li>
+</ul>
+<ol class="arabic simple" start="5">
+<li><p>工作流程</p></li>
+<li><p><strong>用户操作</strong>：用户移动鼠标或点击按钮。</p></li>
+<li><p><strong>传感器检测</strong>：鼠标传感器检测到用户的操作，并通过SPI接口将数据传输到鼠标主控芯片。</p></li>
+<li><p><strong>BLE从机发送数据</strong>：鼠标主控芯片将接收到的数据转换为HID报文，通过BLE（2.4GHz频段）发送到BLE主机（USB接收器）。</p></li>
+<li><p><strong>BLE主机接收数据</strong>：USB接收器接收到来自鼠标的HID报文，并通过USB接口将这些数据传输到计算机。</p></li>
+<li><p><strong>计算机处理数据</strong>：计算机通过USB接口接收HID报文，并由操作系统的HID驱动程序处理这些数据，实现用户的操作。</p></li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>2.4g模式和ble模式一样在蓝牙事件中断实现发数，2.4g暂未实现高回报率</p>
+</div>
+</section>
+<section id="usb">
+<h2><span class="section-number">2.4.4.6. </span>USB模式运行逻辑<a class="headerlink" href="#usb" title="Permalink to this heading"></a></h2>
+<p><img alt="image-20240708114622436" src="../../_images/image-20240708114622436.png" /></p>
+<p>上图展示了一个通过USB直接连接的有线鼠标系统。以下是对图中各部分的详细解释：</p>
+<p>有线鼠标</p>
+<ul class="simple">
+<li><p><strong>功能</strong>：这是一个有线鼠标，通过USB接口与计算机连接，负责检测用户的操作（移动、点击等），并通过HID（Human Interface Device）协议将这些操作转换为数据报文。</p></li>
+<li><p><strong>通信</strong>：鼠标通过USB电缆直接与计算机进行通信。</p></li>
+</ul>
+<p>带USB接口设备（计算机）</p>
+<ul class="simple">
+<li><p><strong>功能</strong>：这是计算机或任何带有USB接口的设备，接收来自有线鼠标的HID报文，并通过操作系统的HID驱动程序处理这些报文，将其转换为用户的操作（如光标移动、点击等）。</p></li>
+</ul>
+<p>工作流程</p>
+<ol class="arabic simple">
+<li><p><strong>用户操作</strong>：用户移动鼠标或点击按钮。</p></li>
+<li><p><strong>有线鼠标发送数据</strong>：鼠标的传感器检测到用户的操作，并将数据转换为HID报文，通过USB电缆发送到计算机。</p></li>
+<li><p><strong>计算机处理数据</strong>：计算机通过USB接口接收HID报文，并由操作系统的HID驱动程序处理这些数据，实现用户的操作。</p></li>
+</ol>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>USB模式的工作原理比较简单，直接使用一个1ms的硬件定时器去采集发数</p>
+</div>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm"> *  \brief     usb in 回调函数</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \param      [in]</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \return</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \note</span>
+<span class="cm"> */</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="kt">void</span><span class="w"> </span><span class="nf">mouse_usb_in_hook</span><span class="p">()</span>
+<span class="p">{</span>
+<span class="cp">#if SWITCH_MODE_BLE_ENABLE || SWITCH_MODE_24G_ENABLE</span>
+<span class="w">    </span><span class="c1">// 关闭蓝牙模块</span>
+<span class="w">    </span><span class="n">ble_module_enable</span><span class="p">(</span><span class="mi">0</span><span class="p">);</span>
+<span class="cp">#endif</span>
+<span class="w">    </span><span class="n">mouse_info_t</span><span class="w"> </span><span class="o">*</span><span class="n">mouse_info</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">mouse_get_status_info</span><span class="p">();</span>
+<span class="w">    </span><span class="n">mouse_select_btmode</span><span class="p">(</span><span class="n">HID_MODE_USB</span><span class="p">);</span>
+<span class="w">    </span><span class="cm">/* mouse_info-&gt;mouse_hid_mode = HID_MODE_USB; */</span>
+<span class="cp">#if TCFG_LED_ENABLE</span>
+<span class="w">    </span><span class="n">mouse_led_operate</span><span class="p">(</span><span class="n">MOUSE_LED_USB</span><span class="p">);</span>
+<span class="cp">#endif</span>
+<span class="w">    </span><span class="c1">// 开启usb定时器发数</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mouse_info</span><span class="o">-&gt;</span><span class="n">mouse_check_mode_timer</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">sys_s_hi_timer_modify</span><span class="p">(</span><span class="n">mouse_info</span><span class="o">-&gt;</span><span class="n">mouse_check_mode_timer</span><span class="p">,</span><span class="w"> </span><span class="mi">20</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">mouse_info</span><span class="o">-&gt;</span><span class="n">mouse_gtimer_tid</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">gptimer_set_timer_period</span><span class="p">(</span><span class="n">mouse_info</span><span class="o">-&gt;</span><span class="n">mouse_gtimer_tid</span><span class="p">,</span><span class="w"> </span><span class="n">MOUSE_USB_GTIMER_INIT_TIME</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">mouse_send_data_timer_init</span><span class="p">(</span><span class="n">MOUSE_USB_GTIMER_INIT_TIME</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+</section>
+<section id="id5">
+<h2><span class="section-number">2.4.4.7. </span>休眠逻辑<a class="headerlink" href="#id5" title="Permalink to this heading"></a></h2>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>睡眠可设置无操作定时软关机时间</p>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">apps/demo/hid/include/app</span> <span class="pre">config.h</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define CONFIG_BLE_CONNECT_SLOT            0 </span><span class="c1">//BLE高回报率设置, 支持私有协议,AW33三模鼠标暂不支持高回报率</span>
+<span class="cp">#define TCFG_HID_AUTO_SHUTDOWN_TIME       (0 * 60)      </span><span class="c1">//HID无操作自动关机(单位：秒)</span>
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>有按键和滚轮操作或者蓝牙事件都会重置定时器</p>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">apps/demo/hid/examples/mouse_dual/app_mouse_dual.c</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#if (TCFG_HID_AUTO_SHUTDOWN_TIME)</span>
+<span class="w">    </span><span class="c1">//重置无操作定时计数</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">event</span><span class="o">-&gt;</span><span class="n">type</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">SYS_DEVICE_EVENT</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">DEVICE_EVENT_FROM_POWER</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="p">(</span><span class="kt">int</span><span class="p">)</span><span class="n">event</span><span class="o">-&gt;</span><span class="n">arg</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="c1">//过滤电源消息</span>
+<span class="w">        </span><span class="n">sys_timer_modify</span><span class="p">(</span><span class="n">mouse_info</span><span class="p">.</span><span class="n">mouse_auto_shutdown_timer</span><span class="p">,</span><span class="w"> </span><span class="n">TCFG_HID_AUTO_SHUTDOWN_TIME</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">1000</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="cp">#endif</span>
+
+</pre></div>
+</div>
+</section>
+<section id="id6">
+<h2><span class="section-number">2.4.4.8. </span>测试发数逻辑<a class="headerlink" href="#id6" title="Permalink to this heading"></a></h2>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>鼠标应用中添加了模拟sensor发数的逻辑，当滑动鼠标回报率未能成功到达预期时，可以用来测试是传感器数据获取流程出现问题，还是BLE主从通信是否存在问题,会默认控制鼠标画正方形</p>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">apps/demo/hid/examples/mouse_dual/app_mouse_dual.h</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="c1">// 模拟sensor发数使能</span>
+<span class="cp">#define TEST_MOUSE_SIMULATION_ENABLE        0</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">apps/demo/hid/examples/mouse_dual/app_mouse_dual.c</span></code></p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#if TEST_MOUSE_SIMULATION_ENABLE</span>
+<span class="w">    </span><span class="n">mouse_send_data_test</span><span class="p">();</span>
+<span class="cp">#else</span>
+<span class="p">....</span>
+<span class="c1">//=====================================MOUSE TEST==================================================//</span>
+<span class="cp">#if TEST_MOUSE_SIMULATION_ENABLE</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="cm">/*!</span>
+<span class="cm"> *  \brief  mouse测试函数</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \param</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \return</span>
+<span class="cm"> *</span>
+<span class="cm"> *  \note   持续控制鼠标画一个矩形</span>
+<span class="cm"> */</span>
+<span class="cm">/*************************************************************************************************/</span>
+<span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="n">mouse_send_data_test</span><span class="p">(</span><span class="kt">void</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">static</span><span class="w"> </span><span class="kt">int16_t</span><span class="w"> </span><span class="n">deltaX</span><span class="p">,</span><span class="w"> </span><span class="n">deltaY</span><span class="p">;</span>
+<span class="w">    </span><span class="k">static</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">dcount</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">100</span><span class="p">;</span>
+
+<span class="w">    </span><span class="n">dcount</span><span class="o">++</span><span class="p">;</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">dcount</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mi">100</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">dcount</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">((</span><span class="n">deltaX</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="p">(</span><span class="n">deltaY</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">4</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">deltaX</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">4</span><span class="p">;</span>
+<span class="w">            </span><span class="n">deltaY</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">((</span><span class="n">deltaX</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">4</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="p">(</span><span class="n">deltaY</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">deltaX</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">            </span><span class="n">deltaY</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-4</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">((</span><span class="n">deltaX</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="p">(</span><span class="n">deltaY</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">-4</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">deltaX</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-4</span><span class="p">;</span>
+<span class="w">            </span><span class="n">deltaY</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">((</span><span class="n">deltaX</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">-4</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="p">(</span><span class="n">deltaY</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">deltaX</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">            </span><span class="n">deltaY</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">4</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">deltaX</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">4</span><span class="p">;</span>
+<span class="w">            </span><span class="n">deltaY</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="w">    </span><span class="n">mouse_optical_sensor_event</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="n">deltaX</span><span class="p">,</span><span class="w"> </span><span class="n">deltaY</span><span class="p">);</span>
+<span class="p">}</span>
+<span class="c1">//=====================================MOUSE TEST==================================================//</span>
+<span class="cp">#endif</span>
+</pre></div>
+</div>
+</section>
+<section id="case">
+<h2><span class="section-number">2.4.4.9. </span>case默认应用资源<a class="headerlink" href="#case" title="Permalink to this heading"></a></h2>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>demo默认占用外设资源如下，具体可以查看
+apps/demo/hid/board/bd57/board_aw33n_mouse_cfg.h</p>
+</div>
+<ul class="simple">
+<li><p>I/O口占用情况</p></li>
+</ul>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>PA口 I/O</p></th>
+<th class="head"><p>默认占用情况</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>PA11</p></td>
+<td><p>默认打印UART0引脚</p></td>
+</tr>
+<tr class="row-odd"><td><p>PA4</p></td>
+<td><p>鼠标左键</p></td>
+</tr>
+<tr class="row-even"><td><p>PA6</p></td>
+<td><p>鼠标右键</p></td>
+</tr>
+<tr class="row-odd"><td><p>PA5</p></td>
+<td><p>鼠标中键</p></td>
+</tr>
+<tr class="row-even"><td><p>PA9</p></td>
+<td><p>ADKEY</p></td>
+</tr>
+</tbody>
+</table>
+<ul class="simple">
+<li><p>硬件定时器占用情况</p></li>
+</ul>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>定时器</p></th>
+<th class="head"><p>默认占用情况</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>TIMER0</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+<tr class="row-odd"><td><p>TIMER1</p></td>
+<td><p>USB模式定时采集数据发数</p></td>
+</tr>
+<tr class="row-even"><td><p>TIMER2</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+<tr class="row-odd"><td><p>TIMER3</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+</tbody>
+</table>
+<ul class="simple">
+<li><p>串口占用情况</p></li>
+</ul>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>串口</p></th>
+<th class="head"><p>默认占用情况</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>UART0</p></td>
+<td><p>SDK打印</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART1</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+<tr class="row-even"><td><p>UART2</p></td>
+<td><p>暂无使用</p></td>
+</tr>
+</tbody>
+</table>
+<ul class="simple">
+<li><p>USB暂用情况</p></li>
+</ul>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>USB</p></th>
+<th class="head"><p>默认占用情况</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>USB0</p></td>
+<td><p>默认使用USB模式发数</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="id7">
+<h2><span class="section-number">2.4.4.10. </span>case默认应用功能现象<a class="headerlink" href="#id7" title="Permalink to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>操作行为</p></th>
+<th class="head"><p>现象</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>进入配对模式后，使用bd57 dongle(2.4g)/电脑(ble)连接进行绑定操作，name为AW3XN_DUAL_MOUSE(BLE)</p></td>
+<td><p>能够成功绑定连接</p></td>
+</tr>
+<tr class="row-odd"><td><p>左键+中键+右键长按3s进入配对模式</p></td>
+<td><p>能够成功绑定连接</p></td>
+</tr>
+<tr class="row-even"><td><p>拨码切换模式  1. 上档为ble模式 2. 下档为24g模式 3. 中间档为关机或UBS模式</p></td>
+<td><p>操作正常</p></td>
+</tr>
+<tr class="row-odd"><td><p>拨码开关在中间档同时插上usb，关闭蓝牙,（ble或2.4g）转为USB模式</p></td>
+<td><p>操作正常</p></td>
+</tr>
+<tr class="row-even"><td><p>左，中、右键</p></td>
+<td><p>操作正常</p></td>
+</tr>
+<tr class="row-odd"><td><p>DPI切换键</p></td>
+<td><p>操作正常</p></td>
+</tr>
+<tr class="row-even"><td><p>滑轮</p></td>
+<td><p>操作正常</p></td>
+</tr>
+<tr class="row-odd"><td><p>侧键1</p></td>
+<td><p>操作正常</p></td>
+</tr>
+<tr class="row-even"><td><p>侧键2</p></td>
+<td><p>操作正常</p></td>
+</tr>
+<tr class="row-odd"><td><p>所有模式1min无鼠标操作进入睡眠，按键唤醒</p></td>
+<td><p>行为正常</p></td>
+</tr>
+<tr class="row-even"><td><p>2.4g模式下dongle进入suspend，主机主动断开，进入睡眠</p></td>
+<td><p>行为正常</p></td>
+</tr>
+<tr class="row-odd"><td><p>移动顺滑</p></td>
+<td><p>行为正常</p></td>
+</tr>
+<tr class="row-even"><td><p>鼠标移动回包率(usb最高稳定在900+，ble和2.4g最高133)</p></td>
+<td><p>行为正常</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="keypage.html" class="btn btn-neutral float-left" title="2.4.3. 翻页器" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="../spple/index.html" class="btn btn-neutral float-right" title="3. TRANSFER DEMO说明" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

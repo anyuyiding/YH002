@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+  <meta charset="utf-8" /><meta name="generator" content="Docutils 0.18.1: http://docutils.sourceforge.net/" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>硬件设计问题 &mdash; JL Project Documentation</title>
+      <link rel="stylesheet" href="../../_static/pygments.css" type="text/css" />
+      <link rel="stylesheet" href="../../_static/css/theme.css" type="text/css" />
+      <link rel="stylesheet" href="https://doc.zh-jieli.com/static/css/custom.css" type="text/css" />
+  <!--[if lt IE 9]>
+    <script src="../../_static/js/html5shiv.min.js"></script>
+  <![endif]-->
+  
+        <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
+        <script src="../../_static/jquery.js"></script>
+        <script src="../../_static/underscore.js"></script>
+        <script src="../../_static/_sphinx_javascript_frameworks_compat.js"></script>
+        <script src="../../_static/doctools.js"></script>
+        <script src="../../_static/sphinx_highlight.js"></script>
+        <script src="https://doc.zh-jieli.com/static/js/custom.js"></script>
+    <script src="../../_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="../../index.html">
+            
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">入门开发</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/1.%E5%BC%80%E5%8F%91%E6%9D%BF%E6%A6%82%E8%BF%B0.html">1. 开发板概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/2.%E8%8A%AF%E7%89%87%E7%89%B9%E7%82%B9.html">2. 芯片特点</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/3.%E7%B3%BB%E7%BB%9F%E6%A1%86%E5%9B%BE.html">3. 系统框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/4.%E5%8A%9F%E8%83%BD%E6%A1%86%E5%9B%BE.html">4. 功能框图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/5.%E6%A0%B8%E5%BF%83%E6%9D%BFIO%E5%8A%9F%E8%83%BD%E5%9B%BE%E8%A1%A8.html">5. 核心板IO功能图表</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/6.%E6%89%A9%E5%B1%95%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html">6. 扩展使用指南</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../introduction/8.%E5%BC%80%E5%8F%91%E6%9D%BF%E7%94%B3%E8%AF%B7%E9%93%BE%E6%8E%A5.html">7. 开发板申请链接</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">快速入门</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/preparation/index.html">1. 开发准备说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/environmental_install/index.html">2. 开发环境安装说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/project_download/index.html">3. SDK工程编译与下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/sdk_app_develop/index.html">4. SDK应用开发说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../getting_started/code_debug/index.html">5. 调试方式</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工程模板</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/index.html">1. 概述</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/hid/index.html">2. HID DEMO说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../module_demo/spple/index.html">3. TRANSFER DEMO说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">驱动:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../driver/peripheral/index.html">1. 外设驱动</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">蓝牙:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../bluetooth/index.html">1. 蓝牙说明</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">系统记忆:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../sys_memory/sys_memory.html">1. 系统记忆存储</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">升级:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_main.html">1. AW33N 升级简要说明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/update_structure/update_ota_strcuture.html">2. AW33N 升级结构和双备份升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/testbox_update/testbox_update.html">3. AW33N 测试盒升级</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../update/ota_update/phone_ota_update_slave/ota_update_slave.html">4. AW33N 手机ota升级slave</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">其他</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../dut/index.html">DUT/FCC/</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../lowpower/index.html">低功耗与唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../quick_start/quick_start_aw31.html">快速唤醒</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../flash_protect/index.html">FLASH硬件写保护功能</a></li>
+<li class="toctree-l1"><a class="reference internal" href="index.html">FAQ汇总</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../community/index.html">社区</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../version/index.html">版本</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../copyright/index.html">版权</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../disclaimer/index.html">免责声明</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../about/index.html">关于</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">JL_UNIVERSAL_MCU_SDK</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">硬件设计问题</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="hardware-faq">
+<span id="id1"></span><h1>硬件设计问题<a class="headerlink" href="#hardware-faq" title="Permalink to this heading"></a></h1>
+<ol class="arabic">
+<li><p>查找芯片datasheet和参考设计原理图</p>
+<p>路径：杰理文档系统-文档中心-AW33-代码仓库 <a class="reference external" href="https://gitee.com/Jieli-Tech/fw-AW31_BT_SDK/tree/master/doc/datasheet/AW31N/AW31N">AW31N</a> ，即可查找到AW33N的芯片手册和该芯片的参考原理图。</p>
+</li>
+<li><p>静电、浪涌保护</p>
+<p>请参照芯片参考原理图中的描述说明。</p>
+</li>
+<li><p>程序下载相关问题</p>
+<p>初次下载程序的芯片：使用USB通信线连接电脑和开发板USB0即可进入下载，具体连接信号为：USBDP（USB0DP）、USBDM（USB0DM）、VBAT、GND。</p>
+<p>不是初次下载程序的芯片：使用杰理强制升级工具进行程序的下载，使用方法见“ <a class="reference external" href="https://doc.zh-jieli.com/Tools/zh-cn/dev_tools/forced_upgrade/index.html">杰理科技强制升级工具4.0</a> ”使用说明。</p>
+<p>1、免晶振芯片需要烧写（Trim）之后才能进入下载模式，且杰理升级工具的第2位需要拨到ON状态。（免晶振芯片特点：常作为通用MCU，芯片没有RF引脚和蓝牙功能）</p>
+<p>2、芯片没有进入下载模式，从几个常见地方进行问题排查：USB线是否完好、芯片是否焊接好（查看芯片引脚二极管特性）、VBAT电源电压是否正常。</p>
+<p>3、查看芯片引脚二级管特性方法：</p>
+<p>使用万用表测量二级管的档位，红表笔接芯片GND，黑表笔接要测量的芯片引脚，如果测量出来的二极管特性范围为0.4~0.8V，则该芯片引脚正常。如果二极管特性测量异常，一是芯片没有焊好或者PCB有断路，二是芯片存在损坏。测试二极管特性方法如下图所示，图中红表笔接GND，黑表笔接VDDIO，测量结果如图为
+0.5392V，表示VDDIO引脚正常。</p>
+<blockquote>
+<div><figure class="align-default">
+<img alt="" src="../../_images/%E7%A1%AC%E4%BB%B6%E8%AE%BE%E8%AE%A1%E9%97%AE%E9%A2%98002.jpeg" />
+</figure>
+</div></blockquote>
+</li>
+<li><p>复位模块相关问题</p>
+<p>1、设计思路：开关-NPN三极管-P型MOS管组合构成开关电路，AW31N芯片可由LDOIN供电运行，也可由VBAT供电运行，故使用两个开关电路实现不同输入电源情况下的复位操作。</p>
+<p>2、模块对应的原理图和实物图如下所示。如果按下Reset按键不能实现复位，首先排查按键是否损坏，然后排查三极管和MOS是否损坏。</p>
+<p>3、按键是否损坏：按键四个脚对应1-4。其中1脚和2脚、3脚和4脚内部是分别连接在一起，且3、4脚连接到GND。使用万用表测量按键按下的时候，1脚和4脚是否通路。如果按键按下，1、4脚未通路，则按键损坏。</p>
+<p>4、三极管：三极管三个脚对应5-7，其中5脚为b极、6脚为e极、7脚为c极。将低电平（GND）施加到e极，将高电平（VBAT）通过R4施加到e级，使用万用表测量e极和c极之间是否通路，如果未通路，则三极管损坏。</p>
+<p>5、MOS管是否损坏：MOS管三个脚对应8-10，其中8脚为G极、9脚为S极、10脚为D极。将低电平（GND）施加到G极，将高电平（VBAT）施加到S级，使用万用表测量S极和D极之间是否通路，如果未通路，则MOS管损坏。</p>
+<blockquote>
+<div><figure class="align-default">
+<img alt="" src="../../_images/%E7%A1%AC%E4%BB%B6%E8%AE%BE%E8%AE%A1%E9%97%AE%E9%A2%98003.png" />
+</figure>
+<figure class="align-default">
+<img alt="" src="../../_images/%E7%A1%AC%E4%BB%B6%E8%AE%BE%E8%AE%A1%E9%97%AE%E9%A2%98004.png" />
+</figure>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>将R9和R10焊上0Ω电阻，并将R4-R7电阻去掉，且将LED去掉，可准确测试芯片的工作电流和进入低功耗时的芯片功耗。</p>
+</div>
+</div></blockquote>
+</li>
+<li><p>PMU模块简略框图</p>
+<blockquote>
+<div><figure class="align-default">
+<img alt="" src="../../_images/%E7%A1%AC%E4%BB%B6%E8%AE%BE%E8%AE%A1%E9%97%AE%E9%A2%98005.png" />
+</figure>
+</div></blockquote>
+<p>1、框图中实线表示常用的电源PMU配置。</p>
+<p>2、LDOIN单独供电时，芯片能不能运行？</p>
+<p>答：主要和VBAT端电压是否正常有关，间接的和程序的配置有关。</p>
+<p>当程序打开充电模式，VBAT端在没有外部电源输入的情况下，VDDIO电压为3.0V，VBAT电压为4.2V，故DCDC模块电压为1.25V，此时芯片正常运行，各模块功能正常。</p>
+<p>当程序没有打开充电模式，VBAT在没有外部电源输入的情况下，VDDIO电压为3.3V，VBAT电压约为0，故DCDC模块没有输出，芯片在上电瞬间有打印，然后进入Soft power off（软关机），不再有打印信息，同时搜索不到蓝牙。</p>
+<p>3、LDOIN端口外接5V电源，VBAT端口接4.2V电池，此时芯片工作是消耗哪一个端口的能量？</p>
+<p>答：LDOIN和VBAT端都有外接电源时，芯片工作是消耗的VBAT端口的电量。当VBAT端口的电量小于充电检测电压值时，芯片通过内部锂电充电功能，使用LDOIN外接电源对VBAT端的电池进行充电，直至充电满4.2V为止。</p>
+</li>
+</ol>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2010-2026, 杰理科技股份有限公司.
+      <span class="lastupdated">Last updated on Jun 18, 2026.
+      </span></p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

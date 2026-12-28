@@ -1,0 +1,6 @@
+.. _dev_faq:
+
+开发常见问题
+############
+ 
+- 请跳转  `Gitee issue <https://gitee.com/Jieli-Tech/fw-AW31_BT_SDK/issues/I58TZ0#>`_ 查看是否已有解决方法或进行提问
