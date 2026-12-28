@@ -1,0 +1,2175 @@
+Archive member included to satisfy reference by file (symbol)
+
+../../../../../apps/include_lib/liba/bd57/flash/update_lib.a(update_main.o)
+                              obj/Release/app/bsp/common/update/testbox_update.o (symbol from plugin) (app_active_update_task_init)
+../../../../../apps/include_lib/liba/bd57/flash/update_lib.a(download_loop.o)
+                              update_main.o (symbol from plugin) (update_get_err_code)
+../../../../../apps/include_lib/liba/bd57/flash/update_lib.a(ble_ll_ch_update.o)
+                              obj/Release/app/bsp/common/update/testbox_update.o (symbol from plugin) (ble_ll_ch_update_op)
+../../../../../apps/include_lib/liba/bd57/flash/update_lib.a(IDU_update.o)
+                              download_loop.o (symbol from plugin) (IDU_secufw_head_check)
+../../../../../apps/include_lib/liba/bd57/flash/update_lib.a(encrypt_api.o)
+                              download_loop.o (symbol from plugin) (decode_data_by_user_key)
+../../../../../apps/include_lib/liba/bd57/flash/update_lib.a(flash_fs_api.o)
+                              download_loop.o (symbol from plugin) (jl_file_head_valid_check)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(crc16.o)
+                              obj/Release/app/bsp/common/update/update.o (symbol from plugin) (CRC16)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(tick_timer_cpu.o)
+                              obj/Release/app/bsp/start/init.o (symbol from plugin) (tick_timer_set_state)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(debug.o)
+                              obj/Release/app/bsp/start/bd57/main.o (symbol from plugin) (exception_analyze)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(gpio_func.o)
+                              obj/Release/app/bsp/cpu/pwm_led_v2.o (symbol from plugin) (gpio_set_function)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(gpio_irq.o)
+                              obj/Release/demo/transfer/examples/trans_data/ble_trans.o (symbol from plugin) (gpio_irq_config)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(gpio.o)
+                              obj/Release/app/bsp/common/ir/ir_decoder.o (symbol from plugin) (gpio_set_mode)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(iic_hw_v2.o)
+                              obj/Release/app/bsp/cpu/iic_api.o (symbol from plugin) (hw_iic_reset)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(efuse_otp.o)
+                              obj/Release/app/bsp/start/bd57/main.o (symbol from plugin) (efuse_init)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(uart_v3.o)
+                              obj/Release/app/bsp/common/scale_uart/scale_uart.o (symbol from plugin) (uart_init)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(exti.o)
+                              gpio_irq.o (symbol from plugin) (exti_init)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(usb_v5.o)
+                              obj/Release/app/bsp/common/usb/device/usb_device_config.o (symbol from plugin) (usb_sofie_enable)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(clock.o)
+                              usb_v5.o (symbol from plugin) (delay)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(hwi.o)
+                              obj/Release/demo/transfer/modules/user_cfg.o (symbol from plugin) (delay_nops)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(boot_flash.o)
+                              obj/Release/app/bsp/start/cfg_bin.o (symbol from plugin) (boot_info)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(gptimer_utils.o)
+                              obj/Release/app/bsp/common/ir/ir_decoder.o (symbol from plugin) (gptimer_init)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(strc.o)
+                              clock.o (symbol from plugin) (get_stc_pll_trim_feq)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(lrc24m.o)
+                              clock.o (symbol from plugin) (lrc24m_sw_open)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(power_hw.o)
+                              obj/Release/app/bsp/cpu/bd57/power/power_app.o (symbol from plugin) (mask_softflag_config)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(power_driver.o)
+                              obj/Release/app/bsp/cpu/bd57/power/power_app.o (symbol from plugin) (power_early_init)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(pdown.o)
+                              obj/Release/app/bsp/cpu/bd57/power_api.o (symbol from plugin) (lowpower_dump)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(poff.o)
+                              power_hw.o (symbol from plugin) (deepsleep_sign_set)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(power_trim.o)
+                              obj/Release/app/bsp/cpu/bd57/power/power_app.o (symbol from plugin) (pmu_trim)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(power_compat.o)
+                              obj/Release/demo/transfer/app_main.o (symbol from plugin) (clr_wdt)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(power_debug.o)
+                              pdown.o (symbol from plugin) (lp_dump_ram)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(port.o)
+                              obj/Release/app/bsp/cpu/bd57/power/power_app.o (symbol from plugin) (init_boot_rom)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(basic_funt.o)
+                              port.o (symbol from plugin) (Imap_to_gpio)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(reset.o)
+                              update_main.o (symbol from plugin) (p33_soft_reset)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(peripherals.o)
+                              power_hw.o (symbol from plugin) (usb_close_demo)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(os_cpu_c.o)
+                              obj/Release/app/bsp/cpu/bd57/power_api.o (symbol from plugin) (vPortSuppressTicksAndSleep)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(lptmr.o)
+                              pdown.o (symbol from plugin) (__lp_timer_is_running)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(p33.o)
+                              clock.o (symbol from plugin) (dvdd_vol_sel)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(pmu_wakeup.o)
+                              power_hw.o (symbol from plugin) (p33_io_wakeup_dump)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(p33_io_pinr.o)
+                              obj/Release/app/bsp/cpu/bd57/power/power_app.o (symbol from plugin) (gpio_longpress_pin0_reset_config)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(wdt.o)
+                              obj/Release/app/bsp/start/bd57/main.o (symbol from plugin) (wdt_init)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(p33_io_mclr.o)
+                              obj/Release/app/bsp/cpu/bd57/power/power_app.o (symbol from plugin) (p33_mclr_sw)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(ana_control_ic.o)
+                              power_hw.o (symbol from plugin) (LS_ENTER_SOFF)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(dcdc_cfg_ic.o)
+                              power_hw.o (symbol from plugin) (power_set_mode)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(pmu_flow_ic.o)
+                              power_hw.o (symbol from plugin) (pdown_poff_enter_ic)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(power_manage.o)
+                              pdown.o (symbol from plugin) (lower_power_bt_group_query)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(rom_funt.o)
+                              power_hw.o (symbol from plugin) (lrc24m_div16_tmr1_udelay)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(reg_check.o)
+                              power_hw.o (symbol from plugin) (power_p33_reg_check_init)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(rtc_dev.o)
+                              power_hw.o (symbol from plugin) (rtc_is_soff_need_keep_clk)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(startup.o)
+                              (_start)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(gpcnt.o)
+                              lrc24m.o (symbol from plugin) (gpcnt_get_num_blocking)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(gpio_hw.o)
+                              gpio.o (symbol from plugin) (gpio_hw_write)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(lpuart.o)
+                              pmu_flow_ic.o (symbol from plugin) (lpuart_copy_fifo_poff_kst)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(gptimer.o)
+                              gptimer_utils.o (symbol from plugin) (timer_hw_tid2timer)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(rtc_lptmr_hw_v4.o)
+                              rtc_dev.o (symbol from plugin) (vir_rtc_lptmr1_irq_handler)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(rtc_lptmr.o)
+                              rtc_dev.o (symbol from plugin) (rtc_lptmr_init)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(datetime_utils.o)
+                              rtc_dev.o (symbol from plugin) (is_leap_year)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(osc_32k.o)
+                              rtc_lptmr_hw_v4.o (symbol from plugin) (rtc_ext_osc_init)
+../../../../../apps/include_lib/liba/bd57/flash/fs_lib.a(sdfile_new.o)
+                              obj/Release/app/bsp/start/flash_init.o (symbol from plugin) (sdfile_init)
+../../../../../apps/include_lib/liba/bd57/flash/malloc_lib.a(heap_4.o)
+                              obj/Release/app/bsp/common/my_malloc.o (symbol from plugin) (vPortInit)
+../../../../../apps/include_lib/liba/bd57/flash/sys_timer_lib.a(sys_timer.o)
+                              obj/Release/demo/transfer/app_main.o (symbol from plugin) (timer_task_scan)
+../../../../../apps/include_lib/liba/bd57/flash/tzflash_lib.a(tzflash_api.o)
+                              clock.o (symbol from plugin) (tzspi_clock_critical_exit)
+../../../../../apps/include_lib/liba/bd57/flash/tzflash_lib.a(tzflash.o)
+                              tzflash_api.o (symbol from plugin) (tzflash_update_reg)
+../../../../../apps/include_lib/liba/bd57/flash/tzflash_lib.a(tzsfc_v4.o)
+                              tzflash_api.o (symbol from plugin) (sfc0_get_mode)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(RF.o)
+                              obj/Release/demo/transfer/modules/user_cfg.o (symbol from plugin) (bt_max_pwr_set)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(btcontroller_heap.o)
+                              obj/Release/app/bsp/cpu/bd57/cpu_debug.o (symbol from plugin) (__bt_get_free_size)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(lbuf.o)
+                              btcontroller_heap.o (symbol from plugin) (lbuf_init_btctrler)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(cmac_low_power.o)
+                              RF.o (symbol from plugin) (cmac_enter_deepsleep)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(cmac_lib_utils.o)
+                              cmac_low_power.o (symbol from plugin) (cmac_get_target_time_delta)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(cmac_strc_dete.o)
+                              strc.o (symbol from plugin) (cmac_get_strc_hz)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(cmac_list.o)
+                              cmac_low_power.o (symbol from plugin) (cmac_list_inapp_kick_next_state)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(hci_controller.o)
+                              obj/Release/app/bsp/common/update/update.o (symbol from plugin) (hci_controller_destory)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(device_manager.o)
+                              hci_controller.o (symbol from plugin) (set_bt_afh_classs_enc)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(link_task.o)
+                              hci_controller.o (symbol from plugin) (link_task_close_all)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(vendor_manager.o)
+                              hci_controller.o (symbol from plugin) (hci_vendor_cmd_handler)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(hci_ll_cmds.o)
+                              hci_controller.o (symbol from plugin) (ll_push_acl_data)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_vendor.o)
+                              obj/Release/app/bsp/common/third_party_profile/jieli/gatt_common/le_gatt_client.o (symbol from plugin) (ble_vendor_get_peer_rssi)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_extended_advertising.o)
+                              hci_controller.o (symbol from plugin) (ll_ext_destroy)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(llcp_sm_sca.o)
+                              hci_ll_cmds.o (symbol from plugin) (ll_modify_sleep_clock_accuracy)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(llcp_sm_encrypt.o)
+                              hci_ll_cmds.o (symbol from plugin) (ll_enable_encryption)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_white_list.o)
+                              hci_ll_cmds.o (symbol from plugin) (ll_white_list_init)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_msg.o)
+                              llcp_sm_sca.o (symbol from plugin) (ll_msg_alloc)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_ext_init.o)
+                              ll_extended_advertising.o (symbol from plugin) (ll_destroy_ext_init)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(llcp_sm_cce.o)
+                              hci_ll_cmds.o (symbol from plugin) (ll_per_start_cce_process)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(llcp_sm_vendor_jl.o)
+                              ble_ll_ch_update.o (symbol from plugin) (ll_update_send_data_handle)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_slave.o)
+                              ble_ll_ch_update.o (symbol from plugin) (unregister_ll_update_handle)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_adv.o)
+                              hci_ll_cmds.o (symbol from plugin) (ll_adv_set_params)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(llcp_sm_data_extension.o)
+                              hci_ll_cmds.o (symbol from plugin) (ll_set_data_length)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_ext_scan.o)
+                              ll_extended_advertising.o (symbol from plugin) (ll_ext_scan_close)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_periodic_advertising.o)
+                              ll_ext_scan.o (symbol from plugin) (le_periodic_sync_timeout_close)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(llcp_sm_common.o)
+                              llcp_sm_encrypt.o (symbol from plugin) (llcp_is_collison)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_clk.o)
+                              llcp_sm_vendor_jl.o (symbol from plugin) (ll_clk_event_oneshot_add)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_init.o)
+                              hci_ll_cmds.o (symbol from plugin) (ll_init_open)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(link_layer.o)
+                              llcp_sm_sca.o (symbol from plugin) (ll_calc_clock_accuracy)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(llcp_sm_ping.o)
+                              link_layer.o (symbol from plugin) (ll_calc_ping_ms)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_resolve_list.o)
+                              ll_adv.o (symbol from plugin) (ll_resolve_list_IRK_verify)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_multiple_phys.o)
+                              link_layer.o (symbol from plugin) (__reset_CodedPHY_conn_winsize)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(llcp_sm_cis_terminate.o)
+                              ll_slave.o (symbol from plugin) (llcp_slv_cis_term_init)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(llcp_sm_pc.o)
+                              ll_slave.o (symbol from plugin) (llcp_slv_pc_init)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_keys.o)
+                              hci_ll_cmds.o (symbol from plugin) (ll_read_local_p256_public_key)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_events.o)
+                              ll_extended_advertising.o (symbol from plugin) (le_enhanced_connection_complete_event)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_data_extension.o)
+                              hci_ll_cmds.o (symbol from plugin) (ll_read_maximum_data_length)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_scan.o)
+                              ll_events.o (symbol from plugin) (le_scan_filter_duplicates)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(hci_ll.o)
+                              link_layer.o (symbol from plugin) (ll_hci_private_free_dma_rx)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(llcp_sm_conn_update.o)
+                              hci_ll_cmds.o (symbol from plugin) (ll_connection_update)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_strings.o)
+                              llcp_sm_common.o (symbol from plugin) (ll_msg_string_dump)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_ext_adv.o)
+                              ll_extended_advertising.o (symbol from plugin) (ll_alloc_adv_set)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(direct_test_dut.o)
+                              hci_ll_cmds.o (symbol from plugin) (le_receive_test_handle)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(bb_le_clk.o)
+                              ll_periodic_advertising.o (symbol from plugin) (bb_le_clk_get_time_us)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ble_cmac_regs.o)
+                              llcp_sm_vendor_jl.o (symbol from plugin) (ble_pll_comp_reset)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(bb_le_link.o)
+                              RF.o (symbol from plugin) (le_hw_reset_power)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(bb_le_conn.o)
+                              bb_le_link.o (symbol from plugin) (cble_set_hrate_update)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(bb_le_dut.o)
+                              direct_test_dut.o (symbol from plugin) (le_hw_dut_close)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(bb_le_ext_init.o)
+                              ll_ext_init.o (symbol from plugin) (__ext_init_ops)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(bb_le_ext_link.o)
+                              ll_ext_scan.o (symbol from plugin) (bb_le_ext_header_resolve)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(bb_le_pdu.o)
+                              bb_le_ext_init.o (symbol from plugin) (hw_alloc_rx)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(bb_le_scan.o)
+                              bb_le_link.o (symbol from plugin) (le_hw_scanning)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(analog_ble.o)
+                              llcp_sm_pc.o (symbol from plugin) (bt_get_max_tx_power)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(bb_le_adv.o)
+                              bb_le_link.o (symbol from plugin) (le_hw_set_adv_data)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(bb_le_init.o)
+                              bb_le_link.o (symbol from plugin) (le_hw_initiating)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(bb_le_cis.o)
+                              bb_le_link.o (symbol from plugin) (bb_le_cis_set_winsize)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(bb_le_ext_pdu.o)
+                              bb_le_ext_link.o (symbol from plugin) (hw_alloc_ext_tx)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(bb_le_ext_scan.o)
+                              ll_ext_scan.o (symbol from plugin) (__ext_scan_ops)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ble_cmac_pdu.o)
+                              bb_le_link.o (symbol from plugin) (bb_le_cmac_tx_malloc)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(bb_le_ext_adv.o)
+                              ll_periodic_advertising.o (symbol from plugin) (le_padvb_vendor_push_data)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(hw_bt_api.o)
+                              obj/Release/app/bsp/common/temp_trim/dtemp_pll_trim.o (symbol from plugin) (get_bta_pll_midbank_temp)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(hw_bt_lc.o)
+                              hw_bt_api.o (symbol from plugin) (hw_bt_lc_init)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(lco_ctl_mng.o)
+                              ble_cmac_regs.o (symbol from plugin) (get_sfr_cnt_q_real)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(misc_hw.o)
+                              ll_scan.o (symbol from plugin) (crc_get_16bit)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(lc_uart_hw.o)
+                              hw_bt_lc.o (symbol from plugin) (osc_uart_init)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(btcontroller_util.o)
+                              hci_controller.o (symbol from plugin) (btctler_little_endian_read_16)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(hw_dma.o)
+                              bb_le_link.o (symbol from plugin) (hw_dma_init)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(aes128.o)
+                              hci_ll_cmds.o (symbol from plugin) (aes128_start)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(thread.o)
+                              hci_controller.o (symbol from plugin) (thread_owner_init)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(sys_timer.o)
+                              ll_msg.o (symbol from plugin) (sys_timer_get_time)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(vsprintf.o)
+                              link_layer.o (symbol from plugin) (__vsprintf_len)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(cmac.o)
+                              hci_controller.o (symbol from plugin) (cmac_init)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(cmac_debug.o)
+                              cmac_low_power.o (symbol from plugin) (cmac_port_debug_init)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(cmac_api.o)
+                              bb_le_dut.o (symbol from plugin) (cmac_hw_num_change)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(cmac_lpbf_app.o)
+                              ble_cmac_pdu.o (symbol from plugin) (cmac_rx_cur_lpbf_update_by_ac)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(cmac_cb_app.o)
+                              cmac.o (symbol from plugin) (c2a_cb_read_by_app)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(cmac_lc_app.o)
+                              bb_le_link.o (symbol from plugin) (cmac_lc_sinrx_api)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(cmac_timing.o)
+                              cmac.o (symbol from plugin) (cmac_timing_init)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(cmac_msg_app.o)
+                              cmac_api.o (symbol from plugin) (cmac_msg_app_analysis)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ble_cmac_adv.o)
+                              cmac_msg_app.o (symbol from plugin) (cmac_msg_adv_handler)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ble_cmac_scan.o)
+                              cmac_msg_app.o (symbol from plugin) (cmac_msg_scan_handler)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ble_cmac_init.o)
+                              cmac_msg_app.o (symbol from plugin) (cmac_msg_init_handler)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ble_cmac_conn.o)
+                              cmac_msg_app.o (symbol from plugin) (cmac_msg_conn_handler)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ble_cmac_cis.o)
+                              ble_cmac_conn.o (symbol from plugin) (cmac_msg_cis_handler)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ble_cmac_dut.o)
+                              cmac_msg_app.o (symbol from plugin) (cmac_msg_dut_handler)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ble_cmac_channel.o)
+                              ble_cmac_conn.o (symbol from plugin) (ble_channel_remap_index)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ble_cmac_cs.o)
+                              cmac_msg_app.o (symbol from plugin) (cmac_msg_cs_handler)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ble_cmac_ext_adv_tx.o)
+                              cmac_msg_app.o (symbol from plugin) (cmac_msg_ext_adv_handler)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ble_cmac_ext_aux_tx.o)
+                              cmac_msg_app.o (symbol from plugin) (cmac_msg_ext_aux_handler)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ble_cmac_ext_sync_tx.o)
+                              cmac_msg_app.o (symbol from plugin) (cmac_msg_ext_esync_handler)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ble_cmac_ext_adv_rx.o)
+                              cmac_msg_app.o (symbol from plugin) (cmac_msg_scan_adv_handler)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ble_cmac_ext_aux_rx.o)
+                              cmac_msg_app.o (symbol from plugin) (cmac_msg_scan_aux_handler)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ble_cmac_api.o)
+                              bb_le_cis.o (symbol from plugin) (ble_conn_phy_encoding_analysis)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(btctrler_task.o)
+                              hci_ll.o (symbol from plugin) (btctrler_hci_cmd_to_task)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(prbs9.o)
+                              bb_le_dut.o (symbol from plugin) (prbs9_tb)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(llcp_sm_conn_subrate.o)
+                              ll_slave.o (symbol from plugin) (llcp_slv_conn_subrate_init)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_master.o)
+                              ll_init.o (symbol from plugin) (master_rx_conn_post_handler)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(llcp_sm_phy_update.o)
+                              ll_multiple_phys.o (symbol from plugin) (ll_get_current_phy)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_afh.o)
+                              llcp_sm_common.o (symbol from plugin) (ll_update_ch_done_afh_callback)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_buf.o)
+                              bb_le_link.o (symbol from plugin) (ll_buf_free)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_pc.o)
+                              link_layer.o (symbol from plugin) (link_power_control_init)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(llcp_sm_cs.o)
+                              bb_le_conn.o (symbol from plugin) (ll_create_cs_link_test)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_sm_acad.o)
+                              ll_ext_adv.o (symbol from plugin) (ll_acad_init)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_cs.o)
+                              llcp_sm_cs.o (symbol from plugin) (ll_create_cs_link)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(bb_le_encrypt.o)
+                              bb_le_link.o (symbol from plugin) (bb_le_set_receive_encrypted)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(bb_le_cs.o)
+                              bb_le_link.o (symbol from plugin) (bb_le_create_cs)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(bb_le_phy.o)
+                              bb_le_ext_link.o (symbol from plugin) (__get_data_phy)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(aes_hw.o)
+                              aes128.o (symbol from plugin) (aes128_start_enc)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_bis.o)
+                              ll_sm_acad.o (symbol from plugin) (ll_big_by_handle)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(ll_bis_slave.o)
+                              ll_bis.o (symbol from plugin) (ll_bis_tx_post_handler)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(bb_le_bis.o)
+                              ll_bis_slave.o (symbol from plugin) (__bis_adv_ops)
+../../../../../apps/include_lib/liba/bd57/flash/bt_protocol_lib.a(btstack_task.o)
+                              btctrler_task.o (symbol from plugin) (btctrl_task_resume)
+../../../../../apps/include_lib/liba/bd57/flash/bt_protocol_lib.a(hci_vendor.o)
+                              btstack_task.o (symbol from plugin) (hci_event_handler)
+../../../../../apps/include_lib/liba/bd57/flash/bt_protocol_lib.a(btstack_memory.o)
+                              hci_vendor.o (symbol from plugin) (btstack_memory_le_hci_connection_get)
+../../../../../apps/include_lib/liba/bd57/flash/bt_protocol_lib.a(btstack_linked_list.o)
+                              hci_vendor.o (symbol from plugin) (btstack_linked_list_empty)
+../../../../../apps/include_lib/liba/bd57/flash/bt_protocol_lib.a(utils.o)
+                              obj/Release/app/bsp/common/third_party_profile/jieli/gatt_common/le_gatt_client.o (symbol from plugin) (little_endian_read_16)
+../../../../../apps/include_lib/liba/bd57/flash/bt_protocol_lib.a(run_loop.o)
+                              btstack_task.o (symbol from plugin) (bt_profile_loop)
+../../../../../apps/include_lib/liba/bd57/flash/bt_protocol_lib.a(att_send.o)
+                              obj/Release/app/bsp/common/third_party_profile/jieli/gatt_common/le_gatt_common.o (symbol from plugin) (multi_att_ccc_config_init)
+../../../../../apps/include_lib/liba/bd57/flash/bt_protocol_lib.a(client_user.o)
+                              obj/Release/app/bsp/common/third_party_profile/jieli/gatt_common/le_gatt_client.o (symbol from plugin) (user_client_set_search_complete)
+../../../../../apps/include_lib/liba/bd57/flash/bt_protocol_lib.a(l2cap.o)
+                              obj/Release/app/bsp/common/third_party_profile/jieli/gatt_common/le_gatt_common.o (symbol from plugin) (le_l2cap_register_packet_handler)
+../../../../../apps/include_lib/liba/bd57/flash/bt_protocol_lib.a(le_device_db_memory.o)
+                              obj/Release/app/bsp/common/third_party_profile/jieli/gatt_common/le_gatt_common.o (symbol from plugin) (le_device_db_init)
+../../../../../apps/include_lib/liba/bd57/flash/bt_protocol_lib.a(l2cap_signaling.o)
+                              l2cap.o (symbol from plugin) (l2cap_outgoing_acl_len)
+../../../../../apps/include_lib/liba/bd57/flash/bt_protocol_lib.a(gatt_client.o)
+                              obj/Release/app/bsp/common/third_party_profile/jieli/gatt_common/le_gatt_common.o (symbol from plugin) (gatt_client_register_packet_handler)
+../../../../../apps/include_lib/liba/bd57/flash/bt_protocol_lib.a(btstack_main.o)
+                              device_manager.o (symbol from plugin) (lmp_hci_disconnect)
+../../../../../apps/include_lib/liba/bd57/flash/bt_protocol_lib.a(att_dispatch.o)
+                              btstack_main.o (symbol from plugin) (att_global_info_init)
+../../../../../apps/include_lib/liba/bd57/flash/bt_protocol_lib.a(att_server.o)
+                              obj/Release/app/bsp/common/third_party_profile/jieli/gatt_common/le_gatt_server.o (symbol from plugin) (att_server_init)
+../../../../../apps/include_lib/liba/bd57/flash/bt_protocol_lib.a(sm.o)
+                              obj/Release/app/bsp/common/third_party_profile/jieli/gatt_common/le_gatt_common.o (symbol from plugin) (sm_event_callback_set)
+../../../../../apps/include_lib/liba/bd57/flash/bt_protocol_lib.a(btstack_sys_timer.o)
+                              gatt_client.o (symbol from plugin) (btstack_set_timer)
+../../../../../apps/include_lib/liba/bd57/flash/bt_protocol_lib.a(remote_device_list.o)
+                              sm.o (symbol from plugin) (ble_list_get_conn_addr_item)
+../../../../../apps/include_lib/liba/bd57/flash/bt_protocol_lib.a(att_db.o)
+                              att_server.o (symbol from plugin) (att_set_cur_con_handle)
+../../../../../apps/include_lib/liba/bd57/flash/crypto_toolbox_lib.a(aes_cmac.o)
+                              ll_bis.o (symbol from plugin) (aes_cmac)
+../../../../../apps/include_lib/liba/bd57/flash/crypto_toolbox_lib.a(rijndael.o)
+                              aes_cmac.o (symbol from plugin) (rijndaelSetupEncrypt)
+../../../../../apps/include_lib/liba/bd57/flash/periphy_lib.a(usb_phy.o)
+                              obj/Release/app/bsp/common/usb/device/uac1.o (symbol from plugin) (usb_g_iso_read)
+../../../../../apps/include_lib/liba/bd57/flash/periphy_lib.a(otg.o)
+                              obj/Release/app/bsp/common/usb/device/usb_suspend_resume.o (symbol from plugin) (usb_otg_resume)
+../../../../../apps/include_lib/liba/bd57/flash/periphy_lib.a(usb_setup.o)
+                              obj/Release/app/bsp/common/usb/device/detect_host_type.o (symbol from plugin) (usb_device2id)
+../../../../../apps/include_lib/liba/bd57/flash/periphy_lib.a(descriptor.o)
+                              obj/Release/app/bsp/common/usb/device/usb_device.o (symbol from plugin) (usb_add_desc_config)
+../../../../../apps/include_lib/liba/bd57/flash/printf_lib.a(printf-stdarg.o)
+                              obj/Release/demo/transfer/examples/trans_data/ble_trans.o (symbol from plugin) (puts)
+../../../../../apps/include_lib/liba/bd57/flash/dev_mg_lib.a(device_api.o)
+                              obj/Release/app/bsp/device/device_app.o (symbol from plugin) (dev_open)
+../../../../../apps/include_lib/liba/bd57/flash/vm_lib.a(vm.o)
+                              flash_fs_api.o (symbol from plugin) (vm_defrag_for_update)
+../../../../../apps/include_lib/liba/bd57/flash/cfg_tool_lib.a(syscfg_api.o)
+                              obj/Release/app/bsp/start/cfg_bin.o (symbol from plugin) (syscfg_read)
+../../../../../apps/include_lib/liba/bd57/flash/cfg_tool_lib.a(cfg_otp.o)
+                              tzflash_api.o (symbol from plugin) (votp_get_ptr)
+../../../../../apps/include_lib/liba/bd57/flash/cfg_tool_lib.a(cfg_bin.o)
+                              syscfg_api.o (symbol from plugin) (syscfg_bin_enable)
+../../../../../apps/include_lib/liba/bd57/flash/cfg_tool_lib.a(cfg_btif.o)
+                              syscfg_api.o (symbol from plugin) (syscfg_btif_enable)
+../../../../../apps/include_lib/liba/bd57/flash/jl_sm_q32s_lto.a(jl_sm1_decrypt.c.o)
+                              download_loop.o (symbol from plugin) (jl_sm1_key_decode)
+../../../../../apps/include_lib/liba/bd57/flash/jl_sm_q32s_lto.a(gen_key.c.o)
+                              IDU_update.o (symbol from plugin) (fw_gen_key)
+../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(spinlock.o)
+                              lbuf.o (symbol from plugin) (spin_lock)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(h4_controller_interface.o)
+                              btstack_task.o (symbol from plugin) (hci_transport_h4_controller_instance)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(h4_uart_interface_loop.o)
+                              btstack_task.o (symbol from plugin) (hci_transport_uart_instance)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(hci_device_manager.o)
+                              hci_vendor.o (symbol from plugin) (dev_hci_set_event_mask)
+../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a(h4_uart_hw.o)
+                              h4_uart_interface_loop.o (symbol from plugin) (__uart_tx)
+C:\JL\pi32\q32s-lib\libm.a(lib_a-s_ceil.o)
+                              ll_bis_slave.o (symbol from plugin) (ceil)
+C:\JL\pi32\q32s-lib\libc.a(lib_a-memcmp.o)
+                              obj/Release/app/bsp/common/third_party_profile/jieli/gatt_common/le_gatt_client.o (symbol from plugin) (memcmp)
+C:\JL\pi32\q32s-lib\libc.a(lib_a-memcpy.o)
+                              obj/Release/app/bsp/common/rdec_soft/rdec_soft.o (symbol from plugin) (memcpy)
+C:\JL\pi32\q32s-lib\libc.a(lib_a-memset.o)
+                              obj/Release/app/bsp/common/ir/ir_decoder.o (symbol from plugin) (memset)
+C:\JL\pi32\q32s-lib\libc.a(lib_a-qsort.o)
+                              obj/Release/app/bsp/cpu/gpadc.o (symbol from plugin) (qsort)
+C:\JL\pi32\q32s-lib\libc.a(lib_a-strchr.o)
+                              sdfile_new.o (symbol from plugin) (strchr)
+C:\JL\pi32\q32s-lib\libc.a(lib_a-strcmp.o)
+                              obj/Release/app/bsp/cpu/bd57/device.o (symbol from plugin) (strcmp)
+C:\JL\pi32\q32s-lib\libc.a(lib_a-strcpy.o)
+                              vsprintf.o (symbol from plugin) (strcpy)
+C:\JL\pi32\q32s-lib\libc.a(lib_a-strlen.o)
+                              obj/Release/app/bsp/common/third_party_profile/jieli/gatt_common/le_gatt_common.o (symbol from plugin) (strlen)
+C:\JL\pi32\q32s-lib\libc.a(lib_a-strncmp.o)
+                              obj/Release/app/bsp/cpu/bd57/device.o (symbol from plugin) (strncmp)
+C:\JL\pi32\q32s-lib\libcompiler-rt.a(adddf3.o)
+                              C:\JL\pi32\q32s-lib\libm.a(lib_a-s_ceil.o) (__adddf3)
+C:\JL\pi32\q32s-lib\libcompiler-rt.a(ashldi3.o)
+                              C:\JL\pi32\q32s-lib\libcompiler-rt.a(adddf3.o) (__ashldi3)
+C:\JL\pi32\q32s-lib\libcompiler-rt.a(comparedf2.o)
+                              C:\JL\pi32\q32s-lib\libm.a(lib_a-s_ceil.o) (__gtdf2)
+C:\JL\pi32\q32s-lib\libcompiler-rt.a(lshrdi3.o)
+                              C:\JL\pi32\q32s-lib\libcompiler-rt.a(adddf3.o) (__lshrdi3)
+C:\JL\pi32\q32s-lib\libcompiler-rt.a(comparesf2.o)
+                              ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o (__gtsf2)
+C:\JL\pi32\q32s-lib\libcompiler-rt.a(fixsfsi.o)
+                              ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o (__fixsfsi)
+C:\JL\pi32\q32s-lib\libcompiler-rt.a(fixunssfsi.o)
+                              ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o (__fixunssfsi)
+C:\JL\pi32\q32s-lib\libcompiler-rt.a(floatsisf.o)
+                              ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o (__floatsisf)
+C:\JL\pi32\q32s-lib\libcompiler-rt.a(floatundisf.o)
+                              ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o (__floatundisf)
+C:\JL\pi32\q32s-lib\libcompiler-rt.a(floatunsisf.o)
+                              ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o (__floatunsisf)
+C:\JL\pi32\q32s-lib\libcompiler-rt.a(muldi3.o)
+                              ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o (__muldi3)
+C:\JL\pi32\q32s-lib\libcompiler-rt.a(udivdi3.o)
+                              ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o (__udivdi3)
+C:\JL\pi32\q32s-lib\libcompiler-rt.a(udivmoddi4.o)
+                              C:\JL\pi32\q32s-lib\libcompiler-rt.a(udivdi3.o) (__udivmoddi4)
+
+Allocating common symbols
+Common symbol       size              file
+
+etm_point_r_32      0x0               debug.o (symbol from plugin)
+app_var             0x0               obj/Release/demo/transfer/app_main.o (symbol from plugin)
+ll_set_code_type    0x0               ll_vendor.o (symbol from plugin)
+ccm_status          0x0               aes_hw.o (symbol from plugin)
+cmac_timing         0x0               cmac_timing.o (symbol from plugin)
+vm_config           0x0               sdfile_new.o (symbol from plugin)
+etm_point_r_16      0x0               debug.o (symbol from plugin)
+event_pool          0x0               obj/Release/app/bsp/common/msg/sys_event.o (symbol from plugin)
+timer_head          0x0               sys_timer.o (symbol from plugin)
+device_otg          0x0               otg.o (symbol from plugin)
+xosc_user_parma     0x0               clock.o (symbol from plugin)
+etm_point_w_16      0x0               debug.o (symbol from plugin)
+etm_point_w_32      0x0               debug.o (symbol from plugin)
+etm_point_w_8       0x0               debug.o (symbol from plugin)
+etm_point_r_8       0x0               debug.o (symbol from plugin)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/bt_common/ble_test_api.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/code_switch/code_switch.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/common_uart/common_uart_control.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/config/lib_power_config.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/gsensor/fmy/gsensor_api.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/gsensor/fmy/gSensor_manage.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/gsensor/fmy/msa310.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/gsensor/fmy/msa310_function.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/gsensor/fmy/SC7A20_E.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/gsensor/fmy/SC7A20_TR.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/ir/ir_decoder.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/ir/ir_encoder.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/key/key.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/key/key_drv_ad.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/key/key_drv_io.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/key/key_drv_matrix.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/led/led_control.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/ledc/ledc.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/ledc/ledc_demo.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/mouse_sensor/hal3205/hal3205.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/mouse_sensor/hal3212/hal3212.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/mouse_sensor/OMSensor_manage.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/mouse_sensor/s202/s202.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/msg/msg.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/msg/sys_event.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/my_malloc.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/power_manage/app_power_mg.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/rdec_soft/rdec_soft.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/rtc/rtc_demo.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/scale_uart/scale_uart.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/sys_memory/sys_memory.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/tab_read.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/temp_trim/adc_dtemp_alog.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/temp_trim/dtemp_pll_trim.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/third_party_profile/common/custom_cfg.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/third_party_profile/jieli/gatt_common/le_gatt_client.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/third_party_profile/jieli/gatt_common/le_gatt_common.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/third_party_profile/jieli/gatt_common/le_gatt_server.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/third_party_profile/jieli/JL_rcsp/rcsp_bluetooth.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/third_party_profile/jieli/JL_rcsp/rcsp_hid/rcsp_hid_inter.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/third_party_profile/jieli/JL_rcsp/rcsp_msg.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/third_party_profile/jieli/JL_rcsp/rcsp_update/rcsp_ch_loader_download.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/third_party_profile/jieli/JL_rcsp/rcsp_update/rcsp_user_update.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/update/dual_update_crc_cal.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/update/dual_update_demo.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/update/testbox_uart_update.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/update/testbox_update.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/update/update.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/usb/device/cdc.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/usb/device/custom_hid.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/usb/device/descriptor.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/usb/device/detect_host_type.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/usb/device/hid_keyboard.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/usb/device/hid_media.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/usb/device/hid_mouse.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/usb/device/hid_no_ep.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/usb/device/msd.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/usb/device/msd_upgrade.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/usb/device/task_pc.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/usb/device/uac1.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/usb/device/usb_device.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/usb/device/usb_device_config.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/usb/device/usb_suspend_resume.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/usb/device/user_setup.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/vm/nvm_api.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/common/vm/vm_api.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/cpu/bd57/cordic.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/cpu/bd57/cpu_debug.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/cpu/bd57/device.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/cpu/bd57/gpadc_hw.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/cpu/bd57/led/pwm_led_clk.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/cpu/bd57/my_print.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/cpu/bd57/power/power_app.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/cpu/bd57/power/power_config.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/cpu/bd57/power_api.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/cpu/bd57/tick_timer_sys.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/cpu/gpadc.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/cpu/gpadc_hw_v11.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/cpu/iic_api.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/cpu/iic_soft.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/cpu/led_api.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/cpu/pwm_led_v2.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/cpu/uart_debug.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/device/device_app.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/device/device_list.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/start/bd57/cfg_bin_read.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/start/bd57/main.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/start/cfg_bin.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/start/flash_init.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/app/bsp/start/init.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/app_main.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/config/lib_btctrler_config.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/config/lib_btstack_config.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/config/lib_driver_config.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/config/lib_profile_config.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/config/lib_system_config.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/config/lib_update_config.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/config/log_config.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/at_char_com/app_at_char_com.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/at_char_com/at_char_cmds.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/at_char_com/at_char_uart.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/at_char_com/ble_at_char.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/at_char_com/ble_at_char_client.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/at_char_com/ble_at_char_server.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/custom_db_update/app_custom_db_update.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/dongle/app_dongle.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/dongle/ble_dg_central.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/dongle/dg_audio_demo.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/dongle/ota_dg_central.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/fast_boot_soff/app_fast_boot_soff.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/fast_boot_soff/ble_fast_boot_soff.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/findmy/app_fmy.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/findmy/ble_fmy.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/findmy/ble_fmy_fmna.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/findmy/ble_fmy_ota.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/findmy/ble_fmy_sensor_uart.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/fmy_fhn_dual/app_fmy_fhn_dual.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/fmy_fhn_dual/ble_fmy_fhn_dual.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/google_fhn/app_google_fhn.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/google_fhn/ble_google_fhn.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/idle/app_idle.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/multi_conn/app_multi_conn.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/multi_conn/ble_multi.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/multi_conn/ble_multi_adv.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/multi_conn/ble_multi_central.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/multi_conn/ble_multi_peripheral.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/multi_conn/ble_multi_scan.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/nonconn_trans/app_nonconn_trans.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/nonconn_trans/ble_noconn_deal.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/trans_data/app_trans.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/trans_data/ble_trans.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/trans_data/led_dp_ctrl.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/examples/trans_data/trans_custom_proto.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/modules/app_comm_proc.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/modules/bt/app_comm_ble.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/modules/findmy/findmy_product_test.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/modules/user_cfg.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/version.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/board/bd57/board_aw33n_demo.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/board/bd57/board_aw33n_dongle.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/board/bd57/board_aw33n_fastboot.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/board/bd57/board_aw33n_fhn.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/board/bd57/board_aw33n_fmy.o (symbol from plugin)
+ .text          0x00000000        0x0 obj/Release/demo/transfer/board/bd57/board_aw33n_fmy_fhn.o (symbol from plugin)
+ .text          0x00000000        0x0 update_main.o (symbol from plugin)
+ .text          0x00000000        0x0 download_loop.o (symbol from plugin)
+ .text          0x00000000        0x0 ble_ll_ch_update.o (symbol from plugin)
+ .text          0x00000000        0x0 IDU_update.o (symbol from plugin)
+ .text          0x00000000        0x0 encrypt_api.o (symbol from plugin)
+ .text          0x00000000        0x0 flash_fs_api.o (symbol from plugin)
+ .text          0x00000000        0x0 crc16.o (symbol from plugin)
+ .text          0x00000000        0x0 tick_timer_cpu.o (symbol from plugin)
+ .text          0x00000000        0x0 debug.o (symbol from plugin)
+ .text          0x00000000        0x0 gpio_func.o (symbol from plugin)
+ .text          0x00000000        0x0 gpio_irq.o (symbol from plugin)
+ .text          0x00000000        0x0 gpio.o (symbol from plugin)
+ .text          0x00000000        0x0 iic_hw_v2.o (symbol from plugin)
+ .text          0x00000000        0x0 efuse_otp.o (symbol from plugin)
+ .text          0x00000000        0x0 uart_v3.o (symbol from plugin)
+ .text          0x00000000        0x0 exti.o (symbol from plugin)
+ .text          0x00000000        0x0 usb_v5.o (symbol from plugin)
+ .text          0x00000000        0x0 clock.o (symbol from plugin)
+ .text          0x00000000        0x0 hwi.o (symbol from plugin)
+ .text          0x00000000        0x0 boot_flash.o (symbol from plugin)
+ .text          0x00000000        0x0 gptimer_utils.o (symbol from plugin)
+ .text          0x00000000        0x0 strc.o (symbol from plugin)
+ .text          0x00000000        0x0 lrc24m.o (symbol from plugin)
+ .text          0x00000000        0x0 power_hw.o (symbol from plugin)
+ .text          0x00000000        0x0 power_driver.o (symbol from plugin)
+ .text          0x00000000        0x0 pdown.o (symbol from plugin)
+ .text          0x00000000        0x0 poff.o (symbol from plugin)
+ .text          0x00000000        0x0 power_trim.o (symbol from plugin)
+ .text          0x00000000        0x0 power_compat.o (symbol from plugin)
+ .text          0x00000000        0x0 power_debug.o (symbol from plugin)
+ .text          0x00000000        0x0 port.o (symbol from plugin)
+ .text          0x00000000        0x0 basic_funt.o (symbol from plugin)
+ .text          0x00000000        0x0 reset.o (symbol from plugin)
+ .text          0x00000000        0x0 peripherals.o (symbol from plugin)
+ .text          0x00000000        0x0 os_cpu_c.o (symbol from plugin)
+ .text          0x00000000        0x0 lptmr.o (symbol from plugin)
+ .text          0x00000000        0x0 p33.o (symbol from plugin)
+ .text          0x00000000        0x0 pmu_wakeup.o (symbol from plugin)
+ .text          0x00000000        0x0 p33_io_pinr.o (symbol from plugin)
+ .text          0x00000000        0x0 wdt.o (symbol from plugin)
+ .text          0x00000000        0x0 p33_io_mclr.o (symbol from plugin)
+ .text          0x00000000        0x0 ana_control_ic.o (symbol from plugin)
+ .text          0x00000000        0x0 dcdc_cfg_ic.o (symbol from plugin)
+ .text          0x00000000        0x0 pmu_flow_ic.o (symbol from plugin)
+ .text          0x00000000        0x0 power_manage.o (symbol from plugin)
+ .text          0x00000000        0x0 rom_funt.o (symbol from plugin)
+ .text          0x00000000        0x0 reg_check.o (symbol from plugin)
+ .text          0x00000000        0x0 rtc_dev.o (symbol from plugin)
+ .text          0x00000000        0x0 ../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(startup.o)
+ .text          0x00000000        0x0 gpcnt.o (symbol from plugin)
+ .text          0x00000000        0x0 gpio_hw.o (symbol from plugin)
+ .text          0x00000000        0x0 lpuart.o (symbol from plugin)
+ .text          0x00000000        0x0 gptimer.o (symbol from plugin)
+ .text          0x00000000        0x0 rtc_lptmr_hw_v4.o (symbol from plugin)
+ .text          0x00000000        0x0 rtc_lptmr.o (symbol from plugin)
+ .text          0x00000000        0x0 datetime_utils.o (symbol from plugin)
+ .text          0x00000000        0x0 osc_32k.o (symbol from plugin)
+ .text          0x00000000        0x0 sdfile_new.o (symbol from plugin)
+ .text          0x00000000        0x0 heap_4.o (symbol from plugin)
+ .text          0x00000000        0x0 sys_timer.o (symbol from plugin)
+ .text          0x00000000        0x0 tzflash_api.o (symbol from plugin)
+ .text          0x00000000        0x0 tzflash.o (symbol from plugin)
+ .text          0x00000000        0x0 tzsfc_v4.o (symbol from plugin)
+ .text          0x00000000        0x0 RF.o (symbol from plugin)
+ .text          0x00000000        0x0 btcontroller_heap.o (symbol from plugin)
+ .text          0x00000000        0x0 lbuf.o (symbol from plugin)
+ .text          0x00000000        0x0 cmac_low_power.o (symbol from plugin)
+ .text          0x00000000        0x0 cmac_lib_utils.o (symbol from plugin)
+ .text          0x00000000        0x0 cmac_strc_dete.o (symbol from plugin)
+ .text          0x00000000        0x0 cmac_list.o (symbol from plugin)
+ .text          0x00000000        0x0 hci_controller.o (symbol from plugin)
+ .text          0x00000000        0x0 device_manager.o (symbol from plugin)
+ .text          0x00000000        0x0 link_task.o (symbol from plugin)
+ .text          0x00000000        0x0 vendor_manager.o (symbol from plugin)
+ .text          0x00000000        0x0 hci_ll_cmds.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_vendor.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_extended_advertising.o (symbol from plugin)
+ .text          0x00000000        0x0 llcp_sm_sca.o (symbol from plugin)
+ .text          0x00000000        0x0 llcp_sm_encrypt.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_white_list.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_msg.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_ext_init.o (symbol from plugin)
+ .text          0x00000000        0x0 llcp_sm_cce.o (symbol from plugin)
+ .text          0x00000000        0x0 llcp_sm_vendor_jl.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_slave.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_adv.o (symbol from plugin)
+ .text          0x00000000        0x0 llcp_sm_data_extension.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_ext_scan.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_periodic_advertising.o (symbol from plugin)
+ .text          0x00000000        0x0 llcp_sm_common.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_clk.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_init.o (symbol from plugin)
+ .text          0x00000000        0x0 link_layer.o (symbol from plugin)
+ .text          0x00000000        0x0 llcp_sm_ping.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_resolve_list.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_multiple_phys.o (symbol from plugin)
+ .text          0x00000000        0x0 llcp_sm_cis_terminate.o (symbol from plugin)
+ .text          0x00000000        0x0 llcp_sm_pc.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_keys.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_events.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_data_extension.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_scan.o (symbol from plugin)
+ .text          0x00000000        0x0 hci_ll.o (symbol from plugin)
+ .text          0x00000000        0x0 llcp_sm_conn_update.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_strings.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_ext_adv.o (symbol from plugin)
+ .text          0x00000000        0x0 direct_test_dut.o (symbol from plugin)
+ .text          0x00000000        0x0 bb_le_clk.o (symbol from plugin)
+ .text          0x00000000        0x0 ble_cmac_regs.o (symbol from plugin)
+ .text          0x00000000        0x0 bb_le_link.o (symbol from plugin)
+ .text          0x00000000        0x0 bb_le_conn.o (symbol from plugin)
+ .text          0x00000000        0x0 bb_le_dut.o (symbol from plugin)
+ .text          0x00000000        0x0 bb_le_ext_init.o (symbol from plugin)
+ .text          0x00000000        0x0 bb_le_ext_link.o (symbol from plugin)
+ .text          0x00000000        0x0 bb_le_pdu.o (symbol from plugin)
+ .text          0x00000000        0x0 bb_le_scan.o (symbol from plugin)
+ .text          0x00000000        0x0 analog_ble.o (symbol from plugin)
+ .text          0x00000000        0x0 bb_le_adv.o (symbol from plugin)
+ .text          0x00000000        0x0 bb_le_init.o (symbol from plugin)
+ .text          0x00000000        0x0 bb_le_cis.o (symbol from plugin)
+ .text          0x00000000        0x0 bb_le_ext_pdu.o (symbol from plugin)
+ .text          0x00000000        0x0 bb_le_ext_scan.o (symbol from plugin)
+ .text          0x00000000        0x0 ble_cmac_pdu.o (symbol from plugin)
+ .text          0x00000000        0x0 bb_le_ext_adv.o (symbol from plugin)
+ .text          0x00000000        0x0 hw_bt_api.o (symbol from plugin)
+ .text          0x00000000        0x0 hw_bt_lc.o (symbol from plugin)
+ .text          0x00000000        0x0 lco_ctl_mng.o (symbol from plugin)
+ .text          0x00000000        0x0 misc_hw.o (symbol from plugin)
+ .text          0x00000000        0x0 lc_uart_hw.o (symbol from plugin)
+ .text          0x00000000        0x0 btcontroller_util.o (symbol from plugin)
+ .text          0x00000000        0x0 hw_dma.o (symbol from plugin)
+ .text          0x00000000        0x0 aes128.o (symbol from plugin)
+ .text          0x00000000        0x0 thread.o (symbol from plugin)
+ .text          0x00000000        0x0 sys_timer.o (symbol from plugin)
+ .text          0x00000000        0x0 vsprintf.o (symbol from plugin)
+ .text          0x00000000        0x0 cmac.o (symbol from plugin)
+ .text          0x00000000        0x0 cmac_debug.o (symbol from plugin)
+ .text          0x00000000        0x0 cmac_api.o (symbol from plugin)
+ .text          0x00000000        0x0 cmac_lpbf_app.o (symbol from plugin)
+ .text          0x00000000        0x0 cmac_cb_app.o (symbol from plugin)
+ .text          0x00000000        0x0 cmac_lc_app.o (symbol from plugin)
+ .text          0x00000000        0x0 cmac_timing.o (symbol from plugin)
+ .text          0x00000000        0x0 cmac_msg_app.o (symbol from plugin)
+ .text          0x00000000        0x0 ble_cmac_adv.o (symbol from plugin)
+ .text          0x00000000        0x0 ble_cmac_scan.o (symbol from plugin)
+ .text          0x00000000        0x0 ble_cmac_init.o (symbol from plugin)
+ .text          0x00000000        0x0 ble_cmac_conn.o (symbol from plugin)
+ .text          0x00000000        0x0 ble_cmac_cis.o (symbol from plugin)
+ .text          0x00000000        0x0 ble_cmac_dut.o (symbol from plugin)
+ .text          0x00000000        0x0 ble_cmac_channel.o (symbol from plugin)
+ .text          0x00000000        0x0 ble_cmac_cs.o (symbol from plugin)
+ .text          0x00000000        0x0 ble_cmac_ext_adv_tx.o (symbol from plugin)
+ .text          0x00000000        0x0 ble_cmac_ext_aux_tx.o (symbol from plugin)
+ .text          0x00000000        0x0 ble_cmac_ext_sync_tx.o (symbol from plugin)
+ .text          0x00000000        0x0 ble_cmac_ext_adv_rx.o (symbol from plugin)
+ .text          0x00000000        0x0 ble_cmac_ext_aux_rx.o (symbol from plugin)
+ .text          0x00000000        0x0 ble_cmac_api.o (symbol from plugin)
+ .text          0x00000000        0x0 btctrler_task.o (symbol from plugin)
+ .text          0x00000000        0x0 prbs9.o (symbol from plugin)
+ .text          0x00000000        0x0 llcp_sm_conn_subrate.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_master.o (symbol from plugin)
+ .text          0x00000000        0x0 llcp_sm_phy_update.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_afh.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_buf.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_pc.o (symbol from plugin)
+ .text          0x00000000        0x0 llcp_sm_cs.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_sm_acad.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_cs.o (symbol from plugin)
+ .text          0x00000000        0x0 bb_le_encrypt.o (symbol from plugin)
+ .text          0x00000000        0x0 bb_le_cs.o (symbol from plugin)
+ .text          0x00000000        0x0 bb_le_phy.o (symbol from plugin)
+ .text          0x00000000        0x0 aes_hw.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_bis.o (symbol from plugin)
+ .text          0x00000000        0x0 ll_bis_slave.o (symbol from plugin)
+ .text          0x00000000        0x0 bb_le_bis.o (symbol from plugin)
+ .text          0x00000000        0x0 btstack_task.o (symbol from plugin)
+ .text          0x00000000        0x0 hci_vendor.o (symbol from plugin)
+ .text          0x00000000        0x0 btstack_memory.o (symbol from plugin)
+ .text          0x00000000        0x0 btstack_linked_list.o (symbol from plugin)
+ .text          0x00000000        0x0 utils.o (symbol from plugin)
+ .text          0x00000000        0x0 run_loop.o (symbol from plugin)
+ .text          0x00000000        0x0 att_send.o (symbol from plugin)
+ .text          0x00000000        0x0 client_user.o (symbol from plugin)
+ .text          0x00000000        0x0 l2cap.o (symbol from plugin)
+ .text          0x00000000        0x0 le_device_db_memory.o (symbol from plugin)
+ .text          0x00000000        0x0 l2cap_signaling.o (symbol from plugin)
+ .text          0x00000000        0x0 gatt_client.o (symbol from plugin)
+ .text          0x00000000        0x0 btstack_main.o (symbol from plugin)
+ .text          0x00000000        0x0 att_dispatch.o (symbol from plugin)
+ .text          0x00000000        0x0 att_server.o (symbol from plugin)
+ .text          0x00000000        0x0 sm.o (symbol from plugin)
+ .text          0x00000000        0x0 btstack_sys_timer.o (symbol from plugin)
+ .text          0x00000000        0x0 remote_device_list.o (symbol from plugin)
+ .text          0x00000000        0x0 att_db.o (symbol from plugin)
+ .text          0x00000000        0x0 aes_cmac.o (symbol from plugin)
+ .text          0x00000000        0x0 rijndael.o (symbol from plugin)
+ .text          0x00000000        0x0 usb_phy.o (symbol from plugin)
+ .text          0x00000000        0x0 otg.o (symbol from plugin)
+ .text          0x00000000        0x0 usb_setup.o (symbol from plugin)
+ .text          0x00000000        0x0 descriptor.o (symbol from plugin)
+ .text          0x00000000        0x0 printf-stdarg.o (symbol from plugin)
+ .text          0x00000000        0x0 device_api.o (symbol from plugin)
+ .text          0x00000000        0x0 vm.o (symbol from plugin)
+ .text          0x00000000        0x0 syscfg_api.o (symbol from plugin)
+ .text          0x00000000        0x0 cfg_otp.o (symbol from plugin)
+ .text          0x00000000        0x0 cfg_bin.o (symbol from plugin)
+ .text          0x00000000        0x0 cfg_btif.o (symbol from plugin)
+ .text          0x00000000        0x0 jl_sm1_decrypt.c.o (symbol from plugin)
+ .text          0x00000000        0x0 gen_key.c.o (symbol from plugin)
+ .text          0x00000000        0x0 spinlock.o (symbol from plugin)
+ .text          0x00000000        0x0 h4_controller_interface.o (symbol from plugin)
+ .text          0x00000000        0x0 h4_uart_interface_loop.o (symbol from plugin)
+ .text          0x00000000        0x0 hci_device_manager.o (symbol from plugin)
+ .text          0x00000000        0x0 h4_uart_hw.o (symbol from plugin)
+ .text          0x00000000      0x112 C:\JL\pi32\q32s-lib\libm.a(lib_a-s_ceil.o)
+ .text          0x00000000       0x3c C:\JL\pi32\q32s-lib\libc.a(lib_a-memcmp.o)
+ .text          0x00000000      0x106 C:\JL\pi32\q32s-lib\libc.a(lib_a-memcpy.o)
+ .text          0x00000000       0x56 C:\JL\pi32\q32s-lib\libc.a(lib_a-memset.o)
+ .text          0x00000000       0x16 C:\JL\pi32\q32s-lib\libc.a(lib_a-strchr.o)
+ .text          0x00000000       0xa8 C:\JL\pi32\q32s-lib\libc.a(lib_a-strcmp.o)
+ .text          0x00000000       0x82 C:\JL\pi32\q32s-lib\libc.a(lib_a-strcpy.o)
+ .text          0x00000000        0xe C:\JL\pi32\q32s-lib\libc.a(lib_a-strlen.o)
+ .text          0x00000000       0x1e C:\JL\pi32\q32s-lib\libc.a(lib_a-strncmp.o)
+ .text          0x00000000      0x30e C:\JL\pi32\q32s-lib\libcompiler-rt.a(adddf3.o)
+ .text          0x00000000       0x26 C:\JL\pi32\q32s-lib\libcompiler-rt.a(ashldi3.o)
+ .text          0x00000000      0x156 C:\JL\pi32\q32s-lib\libcompiler-rt.a(comparedf2.o)
+ .text          0x00000000       0x36 C:\JL\pi32\q32s-lib\libcompiler-rt.a(fixunssfsi.o)
+ .text          0x00000000       0x60 C:\JL\pi32\q32s-lib\libcompiler-rt.a(floatsisf.o)
+ .text          0x00000000       0x54 C:\JL\pi32\q32s-lib\libcompiler-rt.a(floatunsisf.o)
+ .text          0x00000000       0x36 C:\JL\pi32\q32s-lib\libcompiler-rt.a(muldi3.o)
+ .text          0x00000000       0x10 C:\JL\pi32\q32s-lib\libcompiler-rt.a(udivdi3.o)
+ .text          0x00000000      0x1f8 C:\JL\pi32\q32s-lib\libcompiler-rt.a(udivmoddi4.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+app_code         0x08000100         0x001fff00         xr
+irq_vec          0x07f0df00         0x00000100         xr
+ram0             0x07f01000         0x0000bf8c         rw
+boot_ram         0x07f0dd0c         0x00000024         rw
+unuse_mem        0x40000000         0x40000000         rw
+cmac_ram0        0x07f0cf8c         0x00000d80         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD obj/Release/app/bsp/common/bt_common/ble_test_api.o
+LOAD ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+LOAD obj/Release/app/bsp/common/code_switch/code_switch.o
+LOAD obj/Release/app/bsp/common/common_uart/common_uart_control.o
+LOAD obj/Release/app/bsp/common/config/lib_power_config.o
+LOAD obj/Release/app/bsp/common/gsensor/fmy/gsensor_api.o
+LOAD obj/Release/app/bsp/common/gsensor/fmy/gSensor_manage.o
+LOAD obj/Release/app/bsp/common/gsensor/fmy/msa310.o
+LOAD obj/Release/app/bsp/common/gsensor/fmy/msa310_function.o
+LOAD obj/Release/app/bsp/common/gsensor/fmy/SC7A20_E.o
+LOAD obj/Release/app/bsp/common/gsensor/fmy/SC7A20_TR.o
+LOAD obj/Release/app/bsp/common/ir/ir_decoder.o
+LOAD obj/Release/app/bsp/common/ir/ir_encoder.o
+LOAD obj/Release/app/bsp/common/key/key.o
+LOAD obj/Release/app/bsp/common/key/key_drv_ad.o
+LOAD obj/Release/app/bsp/common/key/key_drv_io.o
+LOAD obj/Release/app/bsp/common/key/key_drv_matrix.o
+LOAD obj/Release/app/bsp/common/led/led_control.o
+LOAD obj/Release/app/bsp/common/ledc/ledc.o
+LOAD obj/Release/app/bsp/common/ledc/ledc_demo.o
+LOAD obj/Release/app/bsp/common/mouse_sensor/hal3205/hal3205.o
+LOAD obj/Release/app/bsp/common/mouse_sensor/hal3212/hal3212.o
+LOAD obj/Release/app/bsp/common/mouse_sensor/OMSensor_manage.o
+LOAD obj/Release/app/bsp/common/mouse_sensor/s202/s202.o
+LOAD obj/Release/app/bsp/common/msg/msg.o
+LOAD obj/Release/app/bsp/common/msg/sys_event.o
+LOAD obj/Release/app/bsp/common/my_malloc.o
+LOAD obj/Release/app/bsp/common/power_manage/app_power_mg.o
+LOAD obj/Release/app/bsp/common/rdec_soft/rdec_soft.o
+LOAD obj/Release/app/bsp/common/rtc/rtc_demo.o
+LOAD obj/Release/app/bsp/common/scale_uart/scale_uart.o
+LOAD obj/Release/app/bsp/common/sys_memory/sys_memory.o
+LOAD obj/Release/app/bsp/common/tab_read.o
+LOAD obj/Release/app/bsp/common/temp_trim/adc_dtemp_alog.o
+LOAD obj/Release/app/bsp/common/temp_trim/dtemp_pll_trim.o
+LOAD obj/Release/app/bsp/common/third_party_profile/common/custom_cfg.o
+LOAD obj/Release/app/bsp/common/third_party_profile/jieli/gatt_common/le_gatt_client.o
+LOAD obj/Release/app/bsp/common/third_party_profile/jieli/gatt_common/le_gatt_common.o
+LOAD obj/Release/app/bsp/common/third_party_profile/jieli/gatt_common/le_gatt_server.o
+LOAD obj/Release/app/bsp/common/third_party_profile/jieli/JL_rcsp/rcsp_bluetooth.o
+LOAD obj/Release/app/bsp/common/third_party_profile/jieli/JL_rcsp/rcsp_hid/rcsp_hid_inter.o
+LOAD obj/Release/app/bsp/common/third_party_profile/jieli/JL_rcsp/rcsp_msg.o
+LOAD obj/Release/app/bsp/common/third_party_profile/jieli/JL_rcsp/rcsp_update/rcsp_ch_loader_download.o
+LOAD obj/Release/app/bsp/common/third_party_profile/jieli/JL_rcsp/rcsp_update/rcsp_user_update.o
+LOAD obj/Release/app/bsp/common/update/dual_update_crc_cal.o
+LOAD obj/Release/app/bsp/common/update/dual_update_demo.o
+LOAD obj/Release/app/bsp/common/update/testbox_uart_update.o
+LOAD obj/Release/app/bsp/common/update/testbox_update.o
+LOAD obj/Release/app/bsp/common/update/update.o
+LOAD obj/Release/app/bsp/common/usb/device/cdc.o
+LOAD obj/Release/app/bsp/common/usb/device/custom_hid.o
+LOAD obj/Release/app/bsp/common/usb/device/descriptor.o
+LOAD obj/Release/app/bsp/common/usb/device/detect_host_type.o
+LOAD obj/Release/app/bsp/common/usb/device/hid_keyboard.o
+LOAD obj/Release/app/bsp/common/usb/device/hid_media.o
+LOAD obj/Release/app/bsp/common/usb/device/hid_mouse.o
+LOAD obj/Release/app/bsp/common/usb/device/hid_no_ep.o
+LOAD obj/Release/app/bsp/common/usb/device/msd.o
+LOAD obj/Release/app/bsp/common/usb/device/msd_upgrade.o
+LOAD obj/Release/app/bsp/common/usb/device/task_pc.o
+LOAD obj/Release/app/bsp/common/usb/device/uac1.o
+LOAD obj/Release/app/bsp/common/usb/device/usb_device.o
+LOAD obj/Release/app/bsp/common/usb/device/usb_device_config.o
+LOAD obj/Release/app/bsp/common/usb/device/usb_suspend_resume.o
+LOAD obj/Release/app/bsp/common/usb/device/user_setup.o
+LOAD obj/Release/app/bsp/common/vm/nvm_api.o
+LOAD obj/Release/app/bsp/common/vm/vm_api.o
+LOAD obj/Release/app/bsp/cpu/bd57/cordic.o
+LOAD obj/Release/app/bsp/cpu/bd57/cpu_debug.o
+LOAD obj/Release/app/bsp/cpu/bd57/device.o
+LOAD obj/Release/app/bsp/cpu/bd57/gpadc_hw.o
+LOAD obj/Release/app/bsp/cpu/bd57/led/pwm_led_clk.o
+LOAD obj/Release/app/bsp/cpu/bd57/my_print.o
+LOAD obj/Release/app/bsp/cpu/bd57/power/power_app.o
+LOAD obj/Release/app/bsp/cpu/bd57/power/power_config.o
+LOAD obj/Release/app/bsp/cpu/bd57/power_api.o
+LOAD obj/Release/app/bsp/cpu/bd57/tick_timer_sys.o
+LOAD obj/Release/app/bsp/cpu/gpadc.o
+LOAD obj/Release/app/bsp/cpu/gpadc_hw_v11.o
+LOAD obj/Release/app/bsp/cpu/iic_api.o
+LOAD obj/Release/app/bsp/cpu/iic_soft.o
+LOAD obj/Release/app/bsp/cpu/led_api.o
+LOAD obj/Release/app/bsp/cpu/pwm_led_v2.o
+LOAD obj/Release/app/bsp/cpu/uart_debug.o
+LOAD obj/Release/app/bsp/device/device_app.o
+LOAD obj/Release/app/bsp/device/device_list.o
+LOAD obj/Release/app/bsp/start/bd57/cfg_bin_read.o
+LOAD obj/Release/app/bsp/start/bd57/main.o
+LOAD obj/Release/app/bsp/start/cfg_bin.o
+LOAD obj/Release/app/bsp/start/flash_init.o
+LOAD obj/Release/app/bsp/start/init.o
+LOAD obj/Release/demo/transfer/app_main.o
+LOAD obj/Release/demo/transfer/config/lib_btctrler_config.o
+LOAD obj/Release/demo/transfer/config/lib_btstack_config.o
+LOAD obj/Release/demo/transfer/config/lib_driver_config.o
+LOAD obj/Release/demo/transfer/config/lib_profile_config.o
+LOAD obj/Release/demo/transfer/config/lib_system_config.o
+LOAD obj/Release/demo/transfer/config/lib_update_config.o
+LOAD obj/Release/demo/transfer/config/log_config.o
+LOAD obj/Release/demo/transfer/examples/at_char_com/app_at_char_com.o
+LOAD obj/Release/demo/transfer/examples/at_char_com/at_char_cmds.o
+LOAD obj/Release/demo/transfer/examples/at_char_com/at_char_uart.o
+LOAD obj/Release/demo/transfer/examples/at_char_com/ble_at_char.o
+LOAD obj/Release/demo/transfer/examples/at_char_com/ble_at_char_client.o
+LOAD obj/Release/demo/transfer/examples/at_char_com/ble_at_char_server.o
+LOAD obj/Release/demo/transfer/examples/custom_db_update/app_custom_db_update.o
+LOAD obj/Release/demo/transfer/examples/dongle/app_dongle.o
+LOAD obj/Release/demo/transfer/examples/dongle/ble_dg_central.o
+LOAD obj/Release/demo/transfer/examples/dongle/dg_audio_demo.o
+LOAD obj/Release/demo/transfer/examples/dongle/ota_dg_central.o
+LOAD obj/Release/demo/transfer/examples/fast_boot_soff/app_fast_boot_soff.o
+LOAD obj/Release/demo/transfer/examples/fast_boot_soff/ble_fast_boot_soff.o
+LOAD obj/Release/demo/transfer/examples/findmy/app_fmy.o
+LOAD obj/Release/demo/transfer/examples/findmy/ble_fmy.o
+LOAD obj/Release/demo/transfer/examples/findmy/ble_fmy_fmna.o
+LOAD obj/Release/demo/transfer/examples/findmy/ble_fmy_ota.o
+LOAD obj/Release/demo/transfer/examples/findmy/ble_fmy_sensor_uart.o
+LOAD obj/Release/demo/transfer/examples/fmy_fhn_dual/app_fmy_fhn_dual.o
+LOAD obj/Release/demo/transfer/examples/fmy_fhn_dual/ble_fmy_fhn_dual.o
+LOAD obj/Release/demo/transfer/examples/google_fhn/app_google_fhn.o
+LOAD obj/Release/demo/transfer/examples/google_fhn/ble_google_fhn.o
+LOAD obj/Release/demo/transfer/examples/idle/app_idle.o
+LOAD obj/Release/demo/transfer/examples/multi_conn/app_multi_conn.o
+LOAD obj/Release/demo/transfer/examples/multi_conn/ble_multi.o
+LOAD obj/Release/demo/transfer/examples/multi_conn/ble_multi_adv.o
+LOAD obj/Release/demo/transfer/examples/multi_conn/ble_multi_central.o
+LOAD obj/Release/demo/transfer/examples/multi_conn/ble_multi_peripheral.o
+LOAD obj/Release/demo/transfer/examples/multi_conn/ble_multi_scan.o
+LOAD obj/Release/demo/transfer/examples/nonconn_trans/app_nonconn_trans.o
+LOAD obj/Release/demo/transfer/examples/nonconn_trans/ble_noconn_deal.o
+LOAD obj/Release/demo/transfer/examples/trans_data/app_trans.o
+LOAD obj/Release/demo/transfer/examples/trans_data/ble_trans.o
+LOAD obj/Release/demo/transfer/examples/trans_data/led_dp_ctrl.o
+LOAD obj/Release/demo/transfer/examples/trans_data/trans_custom_proto.o
+LOAD obj/Release/demo/transfer/modules/app_comm_proc.o
+LOAD obj/Release/demo/transfer/modules/bt/app_comm_ble.o
+LOAD obj/Release/demo/transfer/modules/findmy/findmy_product_test.o
+LOAD obj/Release/demo/transfer/modules/user_cfg.o
+LOAD obj/Release/demo/transfer/version.o
+LOAD obj/Release/demo/transfer/board/bd57/board_aw33n_demo.o
+LOAD obj/Release/demo/transfer/board/bd57/board_aw33n_dongle.o
+LOAD obj/Release/demo/transfer/board/bd57/board_aw33n_fastboot.o
+LOAD obj/Release/demo/transfer/board/bd57/board_aw33n_fhn.o
+LOAD obj/Release/demo/transfer/board/bd57/board_aw33n_fmy.o
+LOAD obj/Release/demo/transfer/board/bd57/board_aw33n_fmy_fhn.o
+START GROUP
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/agreement.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/update_lib.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/fs_lib.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/malloc_lib.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/sys_timer_lib.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/tzflash_lib.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/bt_controller_lib.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/bt_protocol_lib.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/crypto_toolbox_lib.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/periphy_lib.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/printf_lib.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/dev_mg_lib.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/lib_ima_stream_decode.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/lib_sbc_stddec.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/pll_frac_lib.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/vm_lib.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/cfg_tool_lib.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/MotionDetection.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/fmna_auth.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/jl_sm_q32s_lto.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/lib_ccm_cipher_hw.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/libmbedtls_lib.a
+LOAD ../../../../../apps/include_lib/liba/bd57/flash/kfifo_lib.a
+END GROUP
+                0x08000000                _SFC_MEMORY_START_ADDR = 0x8000000
+                0x0fffffff                _SFC_MEMORY_END_ADDR = 0xfffffff
+                0x07e00000                _SFC_MMU_START_ADDR = 0x7e00000
+                0x00200000                _SFC_MMU_SIZE = 0x200000
+                0x07f0ddac                jlfs_image_head = 0x7f0ddac
+                0x07ef8000                _MASK_ROM_ADDR = 0x7ef8000
+                0x07efde34                tzflash_cpu2flash_addr = 0x7efde34
+                0x07efde38                tzflash_flash2cpu_addr = 0x7efde38
+                0x07efde3c                tzflash_write_reg = 0x7efde3c
+                0x07efde40                tzflash_read_reg = 0x7efde40
+                0x07efde44                tzflash_update_reg_rom = 0x7efde44
+                0x07efde48                tzflash_read = 0x7efde48
+                0x07efde4c                tzflash_write_rom = 0x7efde4c
+                0x07efde50                tzflash_erase_rom = 0x7efde50
+                0x07ef8f8e                tzspi_enter_spi_mode = 0x7ef8f8e
+                0x07ef9096                tzspi_exit_spi_mode = 0x7ef9096
+                0x07efde54                tzflash_erase_zone_rom = 0x7efde54
+                0x07efde58                tzflash_spi_init = 0x7efde58
+                0x07efde5c                tzflash_sfc_init = 0x7efde5c
+                0x07efde60                tzflash_ioctl_rom = 0x7efde60
+                0x07efde64                tzflash_sfc_reinit = 0x7efde64
+                0x07efde68                boot_mmu_init = 0x7efde68
+                0x07efde6c                run_app = 0x7efde6c
+                0x07efde70                app_version_check = 0x7efde70
+                0x07efde74                sdk_chip_key_verify_v2 = 0x7efde74
+                0x07efde78                jl_sm_decrypt_core = 0x7efde78
+                0x07efde7c                crc16_xmodem = 0x7efde7c
+                0x07efde80                __local_irq_enable = 0x7efde80
+                0x07efde84                __local_irq_disable = 0x7efde84
+                0x07efde88                request_irq_rom = 0x7efde88
+                0x07efde8c                lp_signature_set = 0x7efde8c
+                0x07efde90                memcmp = 0x7efde90
+                0x07efde94                memcpy = 0x7efde94
+                0x07efde98                memmove = 0x7efde98
+                0x07efde9c                memset = 0x7efde9c
+                0x07efdea0                strchr = 0x7efdea0
+                0x07efdea4                strcmp = 0x7efdea4
+                0x07efdea8                strcpy = 0x7efdea8
+                0x07efdeac                strncpy = 0x7efdeac
+                0x07efdeb0                strlen = 0x7efdeb0
+                0x07efdeb4                __muldi3 = 0x7efdeb4
+                0x07efdeb8                __udivdi3 = 0x7efdeb8
+                0x07efdebc                __udivmoddi4 = 0x7efdebc
+                0x07efdec0                __umoddi3 = 0x7efdec0
+                0x07efdec4                __ashldi3 = 0x7efdec4
+                0x07efdec8                __fixunssfsi = 0x7efdec8
+                0x07efdecc                __floatsisf = 0x7efdecc
+                0x07efded0                __floatunsisf = 0x7efded0
+                0x07efded4                ic_pll_init = 0x7efded4
+                0x07efded8                sfc_suspend = 0x7efded8
+                0x07efdedc                sfc_resume = 0x7efdedc
+                0x07efdee0                sfc_drop_cache = 0x7efdee0
+                0x07efdee4                get_lrc_nr = 0x7efdee4
+                0x07efdee8                lco48m_init = 0x7efdee8
+                0x07efdeec                IcuEnable = 0x7efdeec
+                0x07efdef0                IcuInitial = 0x7efdef0
+                0x07efdef4                IcuFlushinvAll = 0x7efdef4
+                0x07efdef8                IcuWaitIdle = 0x7efdef8
+                0x07efdefc                IcuSetWayNum = 0x7efdefc
+                0x07efdf00                IcuDisable = 0x7efdf00
+                0x07efdf04                IcuPfetchRegion = 0x7efdf04
+                0x07efdf08                IcuLockRegion = 0x7efdf08
+                0x07efdf0c                chip_crc16 = 0x7efdf0c
+                0x07efdf10                CrcDecode = 0x7efdf10
+                0x07efdf14                mask_init = 0x7efdf14
+                0x07efdf18                wdt_clear = 0x7efdf18
+                0x07efdf1c                nvram_set_boot_param_with_args = 0x7efdf1c
+                0x07efdf20                chip_reset = 0x7efdf20
+                0x07efdf24                flash_poweron = 0x7efdf24
+                0x07efdf28                flash_poweron_base = 0x7efdf28
+                0x07efdf2c                flash_poweroff = 0x7efdf2c
+                0x07efdf30                flash_poweroff_base = 0x7efdf30
+                0x07efdf34                spi_io_mount = 0x7efdf34
+                0x07efdf38                spi_io_unmount = 0x7efdf38
+                0x07efdf3c                get_sfc_data_width = 0x7efdf3c
+                0x07efdf40                spi_port_io_init = 0x7efdf40
+                0x07efdf44                spi_port_io_uninit = 0x7efdf44
+                0x07efdf48                get_cur_flash_port = 0x7efdf48
+                0x07efdf4c                usb_slave_mode = 0x7efdf4c
+                0x07efdf50                uart_set_dma_dir = 0x7efdf50
+                0x07efdf54                doe = 0x7efdf54
+                0x07efdf58                cbuf_read = 0x7efdf58
+                0x07efdf5c                cbuf_prewrite = 0x7efdf5c
+                0x07efdf60                cbuf_updata_prewrite = 0x7efdf60
+                0x07efdf64                cbuf_discard_prewrite = 0x7efdf64
+                0x07efdf68                cbuf_write = 0x7efdf68
+                0x07efdf6c                cbuf_is_write_able = 0x7efdf6c
+                0x07efdf70                cbuf_write_alloc = 0x7efdf70
+                0x07efdf74                cbuf_write_updata = 0x7efdf74
+                0x07efdf78                cbuf_read_alloc = 0x7efdf78
+                0x07efdf7c                cbuf_read_updata = 0x7efdf7c
+                0x07efdf80                cbuf_init = 0x7efdf80
+                0x07efdf84                cbuf_clear = 0x7efdf84
+                0x07efdf88                cbuf_rewrite = 0x7efdf88
+                0x07efdf8c                cbuf_get_writeptr = 0x7efdf8c
+                0x07efdf90                cbuf_get_data_size = 0x7efdf90
+                0x07efdf94                cbuf_get_readptr = 0x7efdf94
+                0x07efdf98                cbuf_read_goback = 0x7efdf98
+                0x07efdf9c                cbuf_get_data_len = 0x7efdf9c
+                0x07efdfa0                cbuf_read_alloc_len = 0x7efdfa0
+                0x07efdfa4                cbuf_read_alloc_len_updata = 0x7efdfa4
+                0x07efdfa8                clock_enter_deep_sleep = 0x7efdfa8
+                0x07efdfac                clock_exit_deep_sleep = 0x7efdfac
+                0x07efdfb0                mpu_enter_deep_sleep = 0x7efdfb0
+                0x07efdfb4                mpu_exit_deepsleep = 0x7efdfb4
+                0x07efdfb8                sfc_enter_deepsleep = 0x7efdfb8
+                0x07efdfbc                sfc_exit_deepsleep = 0x7efdfbc
+                0x07efdfc0                irq_enter_deepsleep = 0x7efdfc0
+                0x07efdfc4                irq_exit_deepsleep = 0x7efdfc4
+                0x07efdfc8                core_sfr_enter_deepsleep = 0x7efdfc8
+                0x07efdfcc                core_sfr_exit_deepsleep = 0x7efdfcc
+                0x07efdfd0                rom_gpio_enter_deep_sleep = 0x7efdfd0
+                0x07efdfd4                rom_gpio_exit_deep_sleep = 0x7efdfd4
+                0x07efdfd8                app_gpio_enter_deep_sleep = 0x7efdfd8
+                0x07efdfdc                app_gpio_exit_deepsleep = 0x7efdfdc
+                0x07efdfe0                crossbar_enter_deep_sleep = 0x7efdfe0
+                0x07efdfe4                crossbar_exit_deep_sleep = 0x7efdfe4
+                0x07efdfe8                iomc_enter_deep_sleep = 0x7efdfe8
+                0x07efdfec                iomc_exit_deep_sleep = 0x7efdfec
+                0x07efdff0                xosc_async_init = 0x7efdff0
+                0x07efdff4                tcnt_us = 0x7efdff4
+                0x07efdff8                tus_cnt = 0x7efdff8
+                0x07efdffc                lptmr_get_cnt = 0x7efdffc
+                0x07f0df00                _IRQ_MEM_ADDR = 0x7f0df00
+                0x07f01000                _RAM_LIMIT_L = 0x7f01000
+                0x07f0e000                _RAM_LIMIT_H = 0x7f0e000
+                0x07f0d93c                _MASK_USED_MEM_END = 0x7f0d93c
+                0x07f0dd30                _MASK_EXPORT_MEM_BEGIN = 0x7f0dd30
+                0x00000104                _MASK_EXPORT_MEM_SIZE = 0x104
+                0x07f01000                _UBOOT_LOADER_RAM_START = 0x7f01000
+                0x07f0d130                _UBOOT_LOADER_RAM_END = 0x7f0d130
+                0x0000c130                _UBOOT_LOADER_RAM_SIZE = 0xc130
+                0x07efa87e                efuse_rd_page = 0x7efa87e
+                0x07f0dd30                g_boot_soft_flag = 0x7f0dd30
+                0x07f0ddf8                irq_lock_cnt = 0x7f0ddf8
+                0x07f0dde8                efuse_page0 = 0x7f0dde8
+                0x07f0ddec                efuse_page1 = 0x7f0ddec
+                0x07f0ddf0                efuse_page2 = 0x7f0ddf0
+                0x07f0ddf4                efuse_page3 = 0x7f0ddf4
+                0x07f0de18                flash_context = 0x7f0de18
+                0x07f0dd44                nvram_list = 0x7f0dd44
+                0x07ef8004                exception_irq_handler = 0x7ef8004
+                0x00000024                _BOOT_RAM_SIZE = 0x24
+                0x07f0dd0c                _BOOT_RAM_BEGIN = (_MASK_EXPORT_MEM_BEGIN - _BOOT_RAM_SIZE)
+                0x00003000                _NOT_KEEP_RAM_SIZE = 0x3000
+                0x00000200                UPDATA_SIZE = 0x200
+                0x07f0db30                UPDATA_BEG = (_MASK_EXPORT_MEM_BEGIN - UPDATA_SIZE)
+                0x00000000                CMAC_CODE_INC_SIZE = 0x0
+                0x00000980                CMAC_CODE_SIZE = (0x980 + CMAC_CODE_INC_SIZE)
+                0x00000d80                CMAC_RAM0_SIZE = ((CMAC_CODE_SIZE + 0x200) + 0x200)
+                0x07f0cf8c                CMAC_RAM0_BEG = (_BOOT_RAM_BEGIN - CMAC_RAM0_SIZE)
+                0x07f01000                RAM0_BEG = _UBOOT_LOADER_RAM_START
+                0x0000bf8c                RAM0_SIZE = (CMAC_RAM0_BEG - RAM0_BEG)
+                0x07f0dd0c                . = ORIGIN (boot_ram)
+
+.boot_data
+ *(.boot_info)
+                0x07f01000                . = ORIGIN (ram0)
+
+.debug_data     0x07f01000        0x0
+                [!provide]                PROVIDE (debug_buf_start, .)
+ *(.debug.data.bss)
+ *(.debug.data)
+                0x07f01000                . = (((. + 0x3) / 0x4) * 0x4)
+
+.nk_bss         0x07f01000      0xe48
+                0x07f01000                nk_ram_start = .
+ *(.not_keep_ram)
+ *(.update_ctrl_ram)
+ *(.update_main_not_keep_ram)
+ *(.testbox_uart_not_keep_ram)
+                0x07f01000                PROVIDE (_nk_ram_malloc_start, .)
+ *(.sec_bt_nk_ram)
+ .sec_bt_nk_ram
+                0x07f01000      0x744 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x07f01744                PROVIDE (_nk_ram_malloc_end, .)
+                0x07f01744                . = ALIGN (0x4)
+ *(.sstack_magic)
+                0x07f01744                . = ALIGN (0x4)
+                0x07f01744                _cpu0_sstack_begin = .
+                [!provide]                PROVIDE (cpu0_sstack_begin, .)
+ *(.sstack)
+ .sstack        0x07f01744      0x700 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x07f01e44                . = ALIGN (0x4)
+                0x07f01e44                _cpu0_sstack_end = .
+                [!provide]                PROVIDE (cpu0_sstack_end, .)
+ *(.sstack_top)
+ .sstack_top    0x07f01e44        0x4 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x07f01e44                _sstack_top
+                0x07f01e48                . = ALIGN (0x4)
+ *(.sstack_magic0)
+                0x07f01e48                . = ALIGN (0x4)
+                0x07f01e48                PROVIDE (_nk_ram_remain_start, .)
+                0x07f01e48                PROVIDE (nk_ram_end, .)
+
+.data           0x07f01e48     0x3738
+                [!provide]                PROVIDE (data_buf_start, .)
+ *(.data_magic)
+ *(.data)
+ *fill*         0x07f01e48        0x8 
+ .data          0x07f01e50       0xfc ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.*.data)
+ .msg.data      0x07f01f4c        0x2 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .ttmr_cpu.data
+                0x07f01f4e        0x1 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *fill*         0x07f01f4f        0x1 
+ .uart.data     0x07f01f50        0x2 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *fill*         0x07f01f52        0x2 
+ .power_driver.data
+                0x07f01f54        0x8 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .pmu_flow_ic.data
+                0x07f01f5c        0x1 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *fill*         0x07f01f5d        0x3 
+ .heep_4.data   0x07f01f60       0x14 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.common)
+                0x07f01f74                _bt_lib_data_start = .
+                0x07f01f74                btstack_data_start = .
+ *(.bt_stack_data)
+ .bt_stack_data
+                0x07f01f74       0x1a ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.ble_db_data)
+ *(.ble_sm_data)
+ *(.ble_att_data)
+ *(.ble_gatt_data)
+ *(.app_ble_manage.data)
+ *(.app_spp_manage.data)
+                0x07f01f8e                BTSTACK_LE_HOST_MESH_DATA_START = .
+                0x07f01f90                . = ((. + 0x3) & 0xfffffffc)
+ *fill*         0x07f01f8e        0x2 
+                0x07f01f90                _net_buf_pool_list = .
+ *(._net_buf_pool.static.*)
+ *(.ble_mesh_data)
+ *(.ble_mesh_tinycrypt_data)
+                0x00000002                BTSTACK_LE_HOST_MESH_DATA_SIZE = ABSOLUTE ((. - BTSTACK_LE_HOST_MESH_DATA_START))
+                0x07f01f90                _fmna_data_begin = .
+ *(.fmna_stack_data)
+ *(.fmna_plaform_data)
+ *(.fmna_crypto_data)
+                0x07f01f90                _fmna_data_end = .
+                0x00000000                btstack_fmna_data_size = ABSOLUTE ((. - _fmna_data_begin))
+                0x07f01f90                . = ALIGN (0x4)
+                0x07f01f90                _gfps_data_begin = .
+ *(.google_fast_pair.data)
+                0x07f01f90                _gfps_data_end = .
+                0x07f01f90                . = ALIGN (0x4)
+ *(.crypto_data)
+ *(.uECC_data)
+                0x07f01f90                . = ALIGN (0x4)
+                0x07f01f90                btstack_data_end = .
+                0x07f01f90                btctler_data_start = .
+                0x07f01f90                BTCTLER_CONTROLLER_DATA_START = .
+ *(.bt_rf_data)
+ .bt_rf_data    0x07f01f90        0xd ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.vendor_manager_data)
+ *(.hci_controller_data)
+ *fill*         0x07f01f9d        0x3 
+ .hci_controller_data
+                0x07f01fa0        0xc ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x0000001c                BTCTLER_CONTROLLER_DATA_SIZE = ABSOLUTE ((. - BTCTLER_CONTROLLER_DATA_START))
+                0x07f01fac                BTCTLER_LE_CONTROLLER_DATA_START = .
+ *(.ble_ll_data)
+ .ble_ll_data   0x07f01fac       0x14 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.ble_rf_data)
+ .ble_rf_data   0x07f01fc0        0xe ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.ble_hci_data)
+ *fill*         0x07f01fce        0x2 
+ .ble_hci_data  0x07f01fd0       0x79 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x0000009d                BTCTLER_LE_CONTROLLER_DATA_SIZE = ABSOLUTE ((. - BTCTLER_LE_CONTROLLER_DATA_START))
+                0x07f02049                BTCTLER_CL_DATA_START = .
+                0x00000000                BTCTLER_CL_DATA_SIZE = ABSOLUTE ((. - BTCTLER_CL_DATA_START))
+                0x07f02049                btctler_data_end = .
+                0x07f02049                _bt_lib_data_end = .
+                0x07f02049                cache_Lx_code_text_begin = .
+ *(.cmac_sch_data)
+ *fill*         0x07f02049        0x3 
+ .cmac_sch_data
+                0x07f0204c       0x18 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.cmac_lib_data)
+ *(.cmac_app_data)
+ *(.bt_lbuf_data)
+ *libcompiler_rt.a*:(.text .rodata)
+ *(.audio_isr_text)
+ *(.*.text.cache.L1)
+ .common.text.cache.L1
+                0x07f02064      0x17e ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .clock.text.cache.L1
+                0x07f021e2       0xd2 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .power_driver.text.cache.L1
+                0x07f022b4      0x416 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .gpcnt.text.cache.L1
+                0x07f026ca       0x62 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.*.text.cache.L2)
+ .log_ut.text.cache.L2
+                0x07f0272c        0x4 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .tick_timer.text.cache.L2
+                0x07f02730       0x34 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.*.text.cache.L3)
+ *(.log_ut_text)
+                0x07f02764                . = ALIGN (0x4)
+                0x07f02764                lp_target_begin = .
+                [!provide]                PROVIDE (lp_target_begin, .)
+ *(.lp_target)
+ .lp_target     0x07f02764       0xfc ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x07f02764                ir_encoder_lp_target
+                0x07f02770                key_lp_target
+                0x07f0277c                msg_lowpower_target
+                0x07f02788                sys_event_lowpower_target
+                0x07f02794                plll_trim_lp_target
+                0x07f027a0                usb_slave_lp_target
+                0x07f027ac                sleep_check_en_target
+                0x07f027b8                gpadc_lp_target
+                0x07f027c4                pwm_led_lp_target
+                0x07f027d0                le_trans_state_lp_target
+                0x07f027dc                update_lowpower_target
+                0x07f027e8                uart_driver_target
+                0x07f027f4                strc_trim_driver_target
+                0x07f02800                lpuart_lp_target
+                0x07f0280c                ll_msg_lowpower_target
+                0x07f02818                link_layer_lowpower_target
+                0x07f02824                btstack_lowpower_target
+                0x07f02830                hci_vendor_lowpower_target
+                0x07f0283c                att_send_lowpower_target
+                0x07f02848                btstack_main_lowpower_target
+                0x07f02854                usb_dev_lp_target
+                0x07f02860                lp_target_end = .
+                [!provide]                PROVIDE (lp_target_end, .)
+                0x07f02860                . = ALIGN (0x4)
+                0x07f02860                lp_request_begin = .
+                [!provide]                PROVIDE (lp_request_begin, .)
+ *(.lp_request)
+ .lp_request    0x07f02860        0xc ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x07f02860                tzspi_lp
+                0x07f0286c                lp_request_end = .
+                [!provide]                PROVIDE (lp_request_end, .)
+ *(.lp_running.*)
+ .lp_running.query.text
+                0x07f0286c      0x162 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .lp_running.cpu.text
+                0x07f029ce       0xfa ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .lp_running.sys.text
+                0x07f02ac8      0x124 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .lp_running.bsp.text
+                0x07f02bec      0x444 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .lp_running.pmu.text
+                0x07f03030       0x5c ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .lp_running.app.text
+                0x07f0308c      0x224 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x07f032b0                . = ALIGN (0x4)
+                0x07f032b0                loop_detect_handler_begin = .
+ *(.loop_detect_region)
+ .loop_detect_region
+                0x07f032b0        0x8 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x07f032b0                systimer_schedule
+                0x07f032b8                loop_detect_handler_end = .
+ *(.cmac_ram_const)
+ *(.cmac_ram_code)
+ .cmac_ram_code
+                0x07f032b8      0x9da ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.cmac_sch_ram_code)
+ .cmac_sch_ram_code
+                0x07f03c92      0x8a2 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.cmac_poff_code)
+ .cmac_poff_code
+                0x07f04534      0x138 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.cmac_adv_code)
+ .cmac_adv_code
+                0x07f0466c      0x288 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.cmac_conn_code)
+ .cmac_conn_code
+                0x07f048f4      0x924 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.bt_lbuf_code)
+ .bt_lbuf_code  0x07f05218      0x1aa ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.bt_lbuf_const)
+ *(.ble_sleep_code)
+ *fill*         0x07f053c2        0x2 
+ .ble_sleep_code
+                0x07f053c4      0x1bc ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x07f05580                update_data_start = .
+                0x07f05580                update_data_end = .
+
+.lowpower_overlay
+                0x07f05580     0x1602 load address 0x00200000
+                [!provide]                PROVIDE (power_driver_data_start, .)
+                [!provide]                PROVIDE (power_driver_osc_data_start, .)
+ *(.power_driver_osc.data.overlay)
+ *(.power_driver_osc.text.cache.L1.overlay)
+                [!provide]                PROVIDE (power_driver_osc_data_end, .)
+ *(.power_driver.data.overlay)
+ .power_driver.data.overlay
+                0x07f05580       0x20 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.power_driver.text.cache.L1.overlay)
+ .power_driver.text.cache.L1.overlay
+                0x07f055a0      0x9cc ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x07f05f6c                . = ALIGN (0x4)
+                0x07f05f6c                deepsleep_target_begin = .
+                [!provide]                PROVIDE (deepsleep_target_begin, .)
+ *(.deepsleep_target)
+ .deepsleep_target
+                0x07f05f6c       0x60 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x07f05f6c                iic_hw
+                0x07f05f7c                deepsleep_uart
+                0x07f05f8c                exti_sleep
+                0x07f05f9c                gptimer
+                0x07f05fac                tzspi
+                0x07f05fbc                bt_rf_deepsleep
+                0x07f05fcc                deepsleep_target_end = .
+                [!provide]                PROVIDE (deepsleep_target_end, .)
+ *(.power_manage.text.data)
+ *(.power_manage.text)
+ .power_manage.text
+                0x07f05fcc      0x2ea ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.power_manage.text.const)
+ *(.pdown.text.data)
+ *(.pdown.text)
+ *fill*         0x07f062b6        0x2 
+ .pdown.text    0x07f062b8      0x8ca ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.pdown.text.const)
+ *(.lp_flow.text.data)
+ *(.lp_flow.text)
+ *(.lp_flow.text.const)
+                [!provide]                PROVIDE (power_driver_data_end, .)
+                [!provide]                PROVIDE (__load_start_lowpower_overlay, LOADADDR (.lowpower_overlay))
+                [!provide]                PROVIDE (__load_stop_lowpower_overlay, (LOADADDR (.lowpower_overlay) + SIZEOF (.lowpower_overlay)))
+
+.update_overlay
+                0x07f05580        0x8 load address 0x00201602
+                [!provide]                PROVIDE (update_data_start, .)
+ *(.update.data.overlay)
+ .update.data.overlay
+                0x07f05580        0x8 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x07f05588                update_data_overlay_end = .
+ *(.update.data.local_val.overlay)
+                [!provide]                PROVIDE (update_data_end, .)
+                [!provide]                PROVIDE (__load_start_update_overlay, LOADADDR (.update_overlay))
+                [!provide]                PROVIDE (__load_stop_update_overlay, (LOADADDR (.update_overlay) + SIZEOF (.update_overlay)))
+
+.fmna_overlay   0x07f05580        0x0 load address 0x0020160a
+                [!provide]                PROVIDE (fmna_data_overlay_start, .)
+ *(.fmna.data.overlay)
+                0x07f05580                fmna_data_overlay_end = .
+ *(.fmna.bss.pairring1.overlay)
+ *(.fmna.bss.pairring2.overlay)
+ *(.fmna.bss.pairring3.overlay)
+ *(.fmna.data.local_val.overlay)
+                [!provide]                PROVIDE (fmna_data_overlay_end, .)
+                [!provide]                PROVIDE (__load_start_fmna_overlay, LOADADDR (.fmna_overlay))
+                [!provide]                PROVIDE (__load_stop_fmna_overlay, (LOADADDR (.fmna_overlay) + SIZEOF (.fmna_overlay)))
+
+.dut_overlay    0x07f05580        0x0 load address 0x0020160a
+                [!provide]                PROVIDE (dut_data_start, .)
+ *(.dut.text.cache.L1.overlay)
+                [!provide]                PROVIDE (update_data_end, .)
+                [!provide]                PROVIDE (__load_start_dut_overlay, LOADADDR (.dut_overlay))
+                [!provide]                PROVIDE (__load_stop_dut_overlay, (LOADADDR (.dut_overlay) + SIZEOF (.dut_overlay)))
+
+.hw_bt_overlay  0x07f05580     0x1018 load address 0x0020160a
+                [!provide]                PROVIDE (hw_bt_bss_overlay_start, .)
+ *(.hw_bt.bss.overlay1)
+ .hw_bt.bss.overlay1
+                0x07f05580      0x80c ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.hw_bt.bss.overlay2)
+ .hw_bt.bss.overlay2
+                0x07f05d8c      0x80c ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                [!provide]                PROVIDE (hw_bt_bss_overlay__end, .)
+                [!provide]                PROVIDE (__load_start_hw_bt_overlay, LOADADDR (.hw_bt_overlay))
+                [!provide]                PROVIDE (__load_stop_hw_bt_overlay, (LOADADDR (.hw_bt_overlay) + SIZEOF (.hw_bt_overlay)))
+                0x07f06b82                cache_Lx_code_text_end = .
+
+.bss            0x07f06b84     0x2214 load address 0x00202c10
+                [!provide]                PROVIDE (bss_buf_start, .)
+                0x07f06b84                . = ALIGN (0x4)
+ *(.stack_magic)
+                0x07f06b84                . = ALIGN (0x4)
+                0x07f06b84                _cpu0_ustack_begin = .
+                [!provide]                PROVIDE (cpu0_ustack_begin, .)
+ *(.ustack)
+ .ustack        0x07f06b84      0x500 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x07f07084                . = ALIGN (0x4)
+                0x07f07084                _cpu0_ustack_end = .
+                [!provide]                PROVIDE (cpu0_ustack_end, .)
+ *(.ustack_top)
+ .ustack_top    0x07f07084        0x4 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x07f07084                _ustack_top
+                0x07f07088                . = ALIGN (0x4)
+ *(.stack_magic0)
+                0x07f07088                . = ALIGN (0x4)
+                0x07f07088                _system_data_begin = .
+ *(.bss)
+ *fill*         0x07f07088        0x8 
+ .bss           0x07f07090      0xdd0 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.*.data.bss)
+ .msg.data.bss  0x07f07e60       0xac ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .malloc.data.bss
+                0x07f07f0c        0x2 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *fill*         0x07f07f0e        0x2 
+ .ttmr_sys.data.bss
+                0x07f07f10       0x10 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .uart.data.bss
+                0x07f07f20       0xa8 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .power_driver.data.bss
+                0x07f07fc8      0x26c ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .poff.data.bss
+                0x07f08234        0x8 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .power_manage.data.bss
+                0x07f0823c        0x4 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .heep_4.data.bss
+                0x07f08240        0xc ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .spi.data.bss  0x07f0824c       0x30 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .cfg_otp.data.bss
+                0x07f0827c        0x4 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .cfg_bin.data.bss
+                0x07f08280       0x18 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .cfg_btif.data.bss
+                0x07f08298        0x4 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.non_volatile_ram)
+ *(.cmac_sch_bss)
+ .cmac_sch_bss  0x07f0829c       0x16 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.cmac_lib_bss)
+ *(.cmac_app_bss)
+ *fill*         0x07f082b2        0x2 
+ .cmac_app_bss  0x07f082b4      0x33c ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.bt_lbuf_bss)
+ *(.ble_rf_bss)
+ .ble_rf_bss    0x07f085f0       0x88 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.usb_config_var)
+ *(.hid_config_var)
+ *(.usb_hid.keep_ram)
+                0x07f08678                . = ALIGN (0x4)
+                0x07f08678                _bt_lib_bss_start = .
+                0x07f08678                btstack_bss_start = .
+ *(.bt_stack_bss)
+ .bt_stack_bss  0x07f08678      0x158 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.ble_db_bss)
+ *(.ble_sm_bss)
+ .ble_sm_bss    0x07f087d0        0x4 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.ble_att_bss)
+ .ble_att_bss   0x07f087d4       0x40 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.ble_gatt_bss)
+ *(.btstack_pool)
+ *(.app_ble_manage.data.bss)
+ *(.app_spp_manage.data.bss)
+                0x07f08814                BTSTACK_LE_HOST_MESH_BSS_START = .
+ *(.ble_mesh_bss)
+ *(.ble_mesh_tinycrypt_bss)
+                0x00000000                BTSTACK_LE_HOST_MESH_BSS_SIZE = ABSOLUTE ((. - BTSTACK_LE_HOST_MESH_BSS_START))
+                0x07f08814                . = ALIGN (0x4)
+                0x07f08814                _fmna_bss_begin = .
+ *(.fmna_stack_bss)
+ *(.fmna_plaform_bss)
+ *(.fmna_crypto_bss)
+                0x07f08814                _fmna_bss_end = .
+                0x00000000                btstack_fmna_bss_size = (_fmna_bss_end - _fmna_bss_begin)
+                0x07f08814                . = ALIGN (0x4)
+                0x07f08814                _gfps_bss_begin = .
+ *(.google_fast_pair.data.bss)
+                0x07f08814                _gfps_bss_end = .
+                0x07f08814                . = ALIGN (0x4)
+ *(.crypto_bss)
+ *(.uECC_bss)
+                0x07f08814                . = ALIGN (0x4)
+                0x07f08814                btstack_bss_end = .
+                0x07f08814                btctler_bss_start = .
+                0x07f08814                BTCTLER_CONTROLLER_BSS_START = .
+ *(.bt_rf_data_bss)
+ .bt_rf_data_bss
+                0x07f08814      0x20c ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.hci_controller_data_bss)
+ .hci_controller_data_bss
+                0x07f08a20       0x48 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.vendor_manager_data_bss)
+                0x00000254                BTCTLER_CONTROLLER_BSS_SIZE = ABSOLUTE ((. - BTCTLER_CONTROLLER_BSS_START))
+                0x07f08a68                BTCTLER_LE_CONTROLLER_BSS_START = .
+ *(.ble_hci_data_bss)
+ .ble_hci_data_bss
+                0x07f08a68       0x80 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.ble_ll_data_bss)
+ .ble_ll_data_bss
+                0x07f08ae8      0x2b0 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.ble_rf_data_bss)
+                0x00000330                BTCTLER_LE_CONTROLLER_BSS_SIZE = ABSOLUTE ((. - BTCTLER_LE_CONTROLLER_BSS_START))
+                0x07f08d98                BTCTLER_CL_BSS_START = .
+                0x00000000                BTCTLER_CL_BSS_SIZE = ABSOLUTE ((. - BTCTLER_CL_BSS_START))
+                0x07f08d98                btctler_bss_end = .
+                0x07f08d98                _bt_lib_bss_end = .
+                0x07f08d98                _system_data_end = .
+                0x07f08d98                update_bss_start = .
+ *(.update_bss)
+                0x07f08d98                update_bss_end = .
+
+.lowpower_bss_overlay
+                0x07f08d98      0x954 load address 0x00210000
+                [!provide]                PROVIDE (power_driver_data_bss_start, .)
+ *(.power_driver_osc.data.bss.overlay)
+ *(.power_driver.data.bss.overlay)
+ .power_driver.data.bss.overlay
+                0x07f08d98      0x954 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                [!provide]                PROVIDE (power_driver_data_bss_end, .)
+                [!provide]                PROVIDE (__load_start_lowpower_bss_overlay, LOADADDR (.lowpower_bss_overlay))
+                [!provide]                PROVIDE (__load_stop_lowpower_bss_overlay, (LOADADDR (.lowpower_bss_overlay) + SIZEOF (.lowpower_bss_overlay)))
+
+.update_bss_overlay
+                0x07f08d98      0xeb4 load address 0x00210954
+                [!provide]                PROVIDE (update_bss_start, .)
+ *(.update.bss.overlay)
+ .update.bss.overlay
+                0x07f08d98      0xeb4 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                [!provide]                PROVIDE (update_bss_end, .)
+                [!provide]                PROVIDE (__load_start_update_bss_overlay, LOADADDR (.update_bss_overlay))
+                [!provide]                PROVIDE (__load_stop_update_bss_overlay, (LOADADDR (.update_bss_overlay) + SIZEOF (.update_bss_overlay)))
+
+.fmna_bss_overlay
+                0x07f08d98        0x0 load address 0x00211808
+                [!provide]                PROVIDE (fmna_bss_overlay_start, .)
+ *(.fmna.bss.pairring4.overlay)
+                [!provide]                PROVIDE (fmna_bss_overlay_end, .)
+                [!provide]                PROVIDE (__load_start_fmna_bss_overlay, LOADADDR (.fmna_bss_overlay))
+                [!provide]                PROVIDE (__load_stop_fmna_bss_overlay, (LOADADDR (.fmna_bss_overlay) + SIZEOF (.fmna_bss_overlay)))
+
+.dut_bss_overlay
+                0x07f08d98        0x0 load address 0x00211808
+                [!provide]                PROVIDE (dut_bss_overlay_start, .)
+ *(.dut.bss.overlay)
+                [!provide]                PROVIDE (dut_bss_overlay_end, .)
+                [!provide]                PROVIDE (__load_start_dut_bss_overlay, LOADADDR (.dut_bss_overlay))
+                [!provide]                PROVIDE (__load_stop_dut_bss_overlay, (LOADADDR (.dut_bss_overlay) + SIZEOF (.dut_bss_overlay)))
+
+.nv_ram_malloc  0x07f09c4c      0x8ec load address 0x00211808
+                0x07f09c4c                PROVIDE (_nv_ram_malloc_start, .)
+ *(.sec_bt_nv_ram)
+ .sec_bt_nv_ram
+                0x07f09c4c      0x8ec ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x07f0a538                PROVIDE (_nv_ram_malloc_end, .)
+                0x07f0a538                p33_sfr_store_addr_val = .
+
+.heap_buf       0x07f0a538     0x2a54 load address 0x002120f4
+                0x07f0a538                PROVIDE (_free_start, .)
+ *(.sec_sys_heap)
+ .sec_sys_heap  0x07f0a538     0x1000 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x07f0b538                PROVIDE (_nv_ram_remain_start, .)
+                0x07f0cf8c                . = (LENGTH (ram0) + ORIGIN (ram0))
+ *fill*         0x07f0b538     0x1a54 
+                0x07f0cf8c                PROVIDE (_free_end, .)
+                0x07f0cf8c                PROVIDE (nv_ram_end, .)
+                0x07f0cf8c                _ram_end = .
+                0x07f0cf8c                . = ORIGIN (cmac_ram0)
+
+.cmac           0x07f0cfa0      0x980
+                0x07f0cfa0                cmac_bin_begin = .
+ *(.version)
+                0x07f0cfd0                . = (cmac_bin_begin + 0x30)
+ *fill*         0x07f0cfa0       0x30 
+                0x07f0cfd0                cmac_code_begin = .
+ *(.cmac_code)
+                0x07f0d920                . = (cmac_bin_begin + CMAC_CODE_SIZE)
+ *fill*         0x07f0cfd0      0x950 
+                0x07f0d920                cmac_code_end = .
+                0x07f0d920                cmac_bss_begin = .
+ *(.cmac_bss)
+                0x07f0d920                cmac_bss_end = .
+                0x07f0d920                . = ALIGN (0x4)
+                0x08000100                . = ORIGIN (app_code)
+
+.app_code       0x08000100    0x21198
+                0x08000100                app_code_text_begin = .
+ *(.chip_entry_text)
+ .chip_entry_text
+                0x08000100       0x8c ../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(startup.o)
+                0x08000100                _start
+ *(.start.text)
+ *(.*.text.const)
+ .msg.text.const
+                0x0800018c       0x77 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .malloc.text.const
+                0x08000203       0x4f ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *fill*         0x08000252        0x2 
+ .uart.text.const
+                0x08000254       0x24 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *fill*         0x08000278        0x8 
+ .power_driver.text.const
+                0x08000280      0x30b ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .heep_4.text.const
+                0x0800058b       0xa5 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .spi.text.const
+                0x08000630       0x8a ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .cfg_bin.text.const
+                0x080006ba        0x6 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.*.text)
+ .uart.text     0x080006c0      0x62c ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .uart_debug.text
+                0x08000cec       0x40 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .msg.text      0x08000d2c      0x27e ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .ttmr_sys.text
+                0x08000faa       0x1c ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .heep_4.text   0x08000fc6      0x31e ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .malloc.text   0x080012e4       0xf2 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .spi.text      0x080013d6      0x642 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .tzflash.text  0x08001a18      0x124 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .power_driver.text
+                0x08001b3c      0xeb2 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x080029ac                low_power_get
+                0x080029da                low_power_put
+ .cfg_otp.text  0x080029ee      0x266 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .tzsfc.text    0x08002c54       0x40 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .syscfg_api.text
+                0x08002c94      0x1b2 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .ttmr_cpu.text
+                0x08002e46       0x94 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .pmu_flow_ic.text
+                0x08002eda      0x16c ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .dev_lst.text  0x08003046        0x4 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .init.text     0x0800304a      0x348 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .main.text     0x08003392      0x390 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x08003392                c_main
+ .poff.text     0x08003722        0xc ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .rtc.text      0x0800372e        0x2 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .cfg_bin.text  0x08003730      0x2ba ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .cfg_btif.text
+                0x080039ea      0x2a2 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.version)
+ *(.debug)
+ *(.debug.text.const)
+ *(.debug.text)
+ *(.debug.string)
+ *(.text)
+ .text          0x08003c8c     0x90f4 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x080052b0                update_result_get
+                0x08007fd0                __errno
+                0x0800adc0                fast_boot_mode_clk
+                0x0800adec                boot_info_init
+ .text          0x0800cd80      0x2b8 C:\JL\pi32\q32s-lib\libc.a(lib_a-qsort.o)
+                0x0800cdf2                qsort
+ .text          0x0800d038       0x28 C:\JL\pi32\q32s-lib\libcompiler-rt.a(lshrdi3.o)
+                0x0800d038                __lshrdi3
+ .text          0x0800d060       0xa2 C:\JL\pi32\q32s-lib\libcompiler-rt.a(comparesf2.o)
+                0x0800d060                __lesf2
+                0x0800d0a0                __gesf2
+                0x0800d0da                __unordsf2
+                0x0800d0fa                __eqsf2
+                0x0800d0fc                __ltsf2
+                0x0800d0fe                __nesf2
+                0x0800d100                __gtsf2
+ .text          0x0800d102       0x4c C:\JL\pi32\q32s-lib\libcompiler-rt.a(fixsfsi.o)
+                0x0800d102                __fixsfsi
+ .text          0x0800d14e       0xb4 C:\JL\pi32\q32s-lib\libcompiler-rt.a(floatundisf.o)
+                0x0800d14e                __floatundisf
+                0x0800d204                . = ALIGN (0x4)
+ *fill*         0x0800d202        0x2 
+ *(.*.text.btstack.le)
+                0x0800d204                btstack_code_start = .
+                0x0800d204                . = ALIGN (0x4)
+                0x0800d204                a2dp_source_media_codec_begin = .
+ *(.a2dp_source_media_codec)
+                0x0800d204                a2dp_source_media_codec_end = .
+                0x0800d204                a2dp_sink_media_probe_begin = .
+ *(.a2dp_sink_media_probe)
+                0x0800d204                a2dp_sink_media_probe_end = .
+                0x0800d204                a2dp_sink_media_codec_begin = .
+ *(.a2dp_sink_media_codec)
+                0x0800d204                a2dp_sink_media_codec_end = .
+                0x0800d204                a2dp_event_handler_begin = .
+ *(.a2dp_event_handler)
+                0x0800d204                a2dp_event_handler_end = .
+                0x0800d204                sdp_record_item_begin = .
+ *(.sdp_record_item)
+                0x0800d204                sdp_record_item_end = .
+                0x0800d204                bt_sleep_begin = .
+ *(.bt_sleep)
+                0x0800d204                bt_sleep_end = .
+                0x0800d204                BTSTACK_LE_CODE_START = .
+ *(.bt_stack_const)
+ .bt_stack_const
+                0x0800d204       0x58 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.bt_stack_code)
+ .bt_stack_code
+                0x0800d25c     0x2fa4 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.app_ble_manage.text)
+ *(.app_ble_manage.text.const)
+ *(.app_spp_manage.text)
+ *(.app_spp_manage.text.const)
+                0x00002ffc                BTSTACK_LE_CODE_SIZE = ABSOLUTE ((. - BTSTACK_LE_CODE_START))
+                0x08010200                BTSTACK_LE_DB_CODE_START = .
+ *(.ble_db_const)
+ *(.ble_db_code)
+                0x00000000                BTSTACK_LE_DB_CODE_SIZE = ABSOLUTE ((. - BTSTACK_LE_DB_CODE_START))
+                0x08010200                BTSTACK_LE_ATT_CODE_START = .
+ *(.ble_att_const)
+ .ble_att_const
+                0x08010200       0x17 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.ble_att_code)
+ *fill*         0x08010217        0x1 
+ .ble_att_code  0x08010218      0x780 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.ble_gatt_const)
+ *(.ble_gatt_code)
+                0x00000798                BTSTACK_LE_ATT_CODE_SIZE = ABSOLUTE ((. - BTSTACK_LE_ATT_CODE_START))
+                0x08010998                BTSTACK_LE_SM_CODE_START = .
+ *(.ble_sm_const)
+ .ble_sm_const  0x08010998       0x73 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.ble_sm_code)
+ *fill*         0x08010a0b        0x1 
+ .ble_sm_code   0x08010a0c     0x216a ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x000021de                BTSTACK_LE_SM_CODE_SIZE = ABSOLUTE ((. - BTSTACK_LE_SM_CODE_START))
+                0x08012b76                BTSTACK_LE_HOST_MESH_CODE_START = .
+ *(.ble_mesh_code)
+ *(.ble_mesh_tinycrypt_code)
+ *(.ble_mesh_const)
+ *(.ble_mesh_tinycrypt_const)
+                0x00000000                BTSTACK_LE_HOST_MESH_CODE_SIZE = ABSOLUTE ((. - BTSTACK_LE_HOST_MESH_CODE_START))
+                0x08012b76                _fmna_const_begin = .
+ *(.fmna_stack_const)
+ *(.fmna_plaform_const)
+ *(.fmna_crypto_const)
+                0x08012b76                _fmna_const_end = .
+                0x08012b78                . = ALIGN (0x4)
+ *fill*         0x08012b76        0x2 
+                0x08012b78                _fmna_code_begin = .
+ *(.fmna_stack_code)
+ *(.fmna_plaform_code)
+ *(.fmna_crypto_code)
+                0x08012b78                _fmna_code_end = .
+                0x00000000                btstack_fmna_const_size = (_fmna_const_end - _fmna_const_begin)
+                0x00000000                btstack_fmna_code_size = (_fmna_code_end - _fmna_code_begin)
+                0x08012b78                . = ALIGN (0x4)
+                0x08012b78                _gfps_text_begin = .
+ *(.google_fast_pair.text)
+ *(.google_fast_pair.text.const)
+                0x08012b78                _gfps_text_end = .
+                0x08012b78                . = ALIGN (0x4)
+ *(.crypto_code)
+ *(.uECC_code)
+ *(.uECC_const)
+ *(.crypto_const)
+                0x08012b78                . = ALIGN (0x4)
+                0x08012b78                btstack_code_end = .
+                0x08012b78                . = ALIGN (0x4)
+                0x00005974                BTSTACK_CODE_TOTAL_SIZE = (btstack_code_end - btstack_code_start)
+                0x08012b78                . = ALIGN (0x4)
+ *(.*.text.bb.le)
+ *(.*.text.ll.le)
+                0x08012b78                btctler_code_start = .
+                0x08012b78                . = ALIGN (0x4)
+                0x08012b78                BTCTLER_CONTROLLER_CODE_START = .
+ *(.bt_rf_text_const)
+ .bt_rf_text_const
+                0x08012b78      0x209 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.bt_rf_text)
+ *fill*         0x08012d81        0x1 
+ .bt_rf_text    0x08012d82     0x3c80 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x00003e8a                BTCTLER_CONTROLLER_CODE_SIZE = ABSOLUTE ((. - BTCTLER_CONTROLLER_CODE_START))
+                0x08016a02                BTCTLER_CONTROLLER_HCI_CODE_START = .
+ *(.vendor_manager_text_const)
+ *(.vendor_manager_text)
+ *(.hci_controller_text_const)
+ *fill*         0x08016a02        0x2 
+ .hci_controller_text_const
+                0x08016a04       0x38 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.hci_controller_text)
+ .hci_controller_text
+                0x08016a3c      0x43a ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x00000474                BTCTLER_CONTROLLER_HCI_CODE_SIZE = ABSOLUTE ((. - BTCTLER_CONTROLLER_HCI_CODE_START))
+                0x08016e76                BTCTLER_LE_CONTROLLER_BLE_RF_CODE_START = .
+ *(.ble_rf_text_const)
+ *(.ble_rf_text)
+                0x00000000                BTCTLER_LE_CONTROLLER_BLE_RF_CODE_SIZE = ABSOLUTE ((. - BTCTLER_LE_CONTROLLER_BLE_RF_CODE_START))
+                0x08016e76                BTCTLER_LE_CONTROLLER_BLE_LL_CODE_START = .
+ *(.ble_ll_text_const)
+ *fill*         0x08016e76        0x2 
+ .ble_ll_text_const
+                0x08016e78       0x28 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.ble_ll_text)
+ .ble_ll_text   0x08016ea0     0x2e7a ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x00002ea4                BTCTLER_LE_CONTROLLER_BLE_LL_CODE_SIZE = ABSOLUTE ((. - BTCTLER_LE_CONTROLLER_BLE_LL_CODE_START))
+                0x08019d1a                BTCTLER_LE_CONTROLLER_BLE_HCI_CODE_START = .
+ *(.ble_hci_text_const)
+ *(.ble_hci_text)
+ .ble_hci_text  0x08019d1a      0x85c ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x0801a576                btctler_code_end = .
+                0x0000085c                BTCTLER_LE_CONTROLLER_BLE_HCI_CODE_SIZE = ABSOLUTE ((. - BTCTLER_LE_CONTROLLER_BLE_HCI_CODE_START))
+                0x00003700                BTCTLER_LE_CONTROLLER_CODE_SIZE = ((BTCTLER_LE_CONTROLLER_BLE_RF_CODE_SIZE + BTCTLER_LE_CONTROLLER_BLE_LL_CODE_SIZE) + BTCTLER_LE_CONTROLLER_BLE_HCI_CODE_SIZE)
+                0x0801a576                BTCTLER_CL_CODE_START = .
+                0x00000000                BTCTLER_CL_CODE_SIZE = ABSOLUTE ((. - BTCTLER_CL_CODE_START))
+                0x000079fe                BTCTLER_CODE_TOTAL = (btctler_code_end - btctler_code_start)
+                0x0801a576                _SPI_CODE_START = .
+ *(.spi_code)
+                0x0801a578                . = ALIGN (0x4)
+ *fill*         0x0801a576        0x2 
+                0x0801a578                _SPI_CODE_END = .
+ *(.hsafe.code*)
+                0x0801a578                . = ALIGN (0x4)
+                0x0801a578                . = ALIGN (0x4)
+                0x0801a578                _SFC_TRIM_CODE_START = .
+ *(.sfc_trim_code)
+                0x0801a578                . = ALIGN (0x4)
+                0x0801a578                _SFC_TRIM_CODE_END = .
+ *(.rodata*)
+ .rodata.str1.1
+                0x0801a578     0x1ff4 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                               0x209f (size before relaxing)
+ .rodata        0x0801c56c      0x346 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .rodata.cst4   0x0801c8b2       0x10 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .rodata.cst8   0x0801c8c2        0x8 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *fill*         0x0801c8ca        0x6 
+ .rodata.str1.16
+                0x0801c8d0       0x60 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                                 0x52 (size before relaxing)
+ .rodata.cst32  0x0801c930       0x20 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .rodata.cst16  0x0801c950       0x60 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.ins)
+                0x0801c9b0                app_code_text_end = .
+                0x0801c9b0                . = ALIGN (0x4)
+                0x0801c9b0                vfs_ops_begin = .
+ *(.vfs_operations)
+                0x0801c9b0                vfs_ops_end = .
+                0x0801c9b0                . = ALIGN (0x4)
+                0x0801c9b0                _syscfg_ops_begin = .
+                0x0801c9b0                PROVIDE (syscfg_ops_begin, .)
+ *(.syscfg.2.ops)
+ .syscfg.2.ops  0x0801c9b0       0x38 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x0801c9b0                cfg_otp
+                0x0801c9cc                cfg_btif
+ *(.syscfg.1.ops)
+ .syscfg.1.ops  0x0801c9e8       0x1c ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x0801c9e8                cfg_vm
+ *(.syscfg.0.ops)
+ .syscfg.0.ops  0x0801ca04       0x1c ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x0801ca04                cfg_bin
+                0x0801ca20                _syscfg_ops_end = .
+                0x0801ca20                PROVIDE (syscfg_ops_end, .)
+                0x0801ca20                . = ALIGN (0x4)
+                0x0801ca20                app_main_begin = .
+ *(.app_main)
+ .app_main      0x0801ca20       0x20 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x0801ca20                app_le_trans
+                0x0801ca40                app_main_end = .
+                0x0801ca40                gsensor_dev_begin = .
+ *(.gsensor_dev)
+                0x0801ca40                gsensor_dev_end = .
+                0x0801ca40                . = ALIGN (0x4)
+                0x0801ca40                OMSensor_dev_begin = .
+ *(.omsensor_dev)
+                0x0801ca40                OMSensor_dev_end = .
+                0x0801ca40                . = ALIGN (0x4)
+                0x0801ca40                PROVIDE (device_node_begin, .)
+ *(.device)
+ .device        0x0801ca40        0x0 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x0801ca40                device_table
+                0x0801ca40                PROVIDE (device_node_end, .)
+                0x0801ca40                . = ALIGN (0x4)
+                0x0801ca40                hsb_critical_handler_begin = .
+ *(.hsb_critical_txt)
+ .hsb_critical_txt
+                0x0801ca40       0x10 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x0801ca40                hsb_ticktimer
+                0x0801ca48                hsb_vm_sfc_spi0
+                0x0801ca50                hsb_critical_handler_end = .
+                0x0801ca50                . = ALIGN (0x4)
+                0x0801ca50                lsb_critical_handler_begin = .
+ *(.lsb_critical_txt)
+ .lsb_critical_txt
+                0x0801ca50       0x10 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x0801ca50                lsb_gpadc
+                0x0801ca58                lsb_hw_iic_baud
+                0x0801ca60                lsb_critical_handler_end = .
+                0x0801ca60                pdrv_text_cache_l2_begin = .
+                [!provide]                PROVIDE (pdrv_text_cache_l2_begin, .)
+ *(.power_driver.text.cache.fetch)
+                0x0801ca60                pdrv_text_cache_l2_end = .
+                [!provide]                PROVIDE (pdrv_text_cache_l2_end, .)
+                0x0801ca60                platform_uninitcall_begin = .
+ *(.platform.uninitcall)
+ .platform.uninitcall
+                0x0801ca60        0x8 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x0801ca60                __uninitcall_set_before_softoff
+                0x0801ca64                __uninitcall_rtc_save_context_to_vm
+                0x0801ca68                platform_uninitcall_end = .
+ *(.cmac_lib_code)
+ *(.cmac_lib_const)
+ *(.cmac_app_code)
+ .cmac_app_code
+                0x0801ca68      0x396 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.cmac_app_const)
+ .cmac_app_const
+                0x0801cdfe       0x28 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.cmac_scan_code)
+ *fill*         0x0801ce26        0x2 
+ .cmac_scan_code
+                0x0801ce28       0xc4 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.cmac_escan_code)
+ .cmac_escan_code
+                0x0801ceec       0x6e ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.cmac_eadv_code)
+ .cmac_eadv_code
+                0x0801cf5a      0x112 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x0801d06c                cmac_sch_begin = .
+ *(.cmac_sch_code)
+ .cmac_sch_code
+                0x0801d06c     0x1ca6 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.cmac_sch_const)
+ *fill*         0x0801ed12        0x2 
+ .cmac_sch_const
+                0x0801ed14       0x78 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x0801ed8c                cmac_sch_end = .
+                0x00001d20                cmac_sch_size = (cmac_sch_end - cmac_sch_begin)
+ *(.ble_ll_code)
+ .ble_ll_code   0x0801ed8c       0x6c ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.ble_rf_code)
+ .ble_rf_code   0x0801edf8     0x13c6 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x080201c0                . = ALIGN (0x20)
+ *fill*         0x080201be        0x2 
+                0x080201c0                text_end = .
+                0x080201c0                update_code_start = .
+ *(.bt_updata_ram_code)
+ *(.update_const)
+ .update_const  0x080201c0      0x174 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ *(.update_code)
+ .update_code   0x08020334      0xf62 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                0x08021296                update_code_end = .
+                0x08021298                . = ALIGN (0x4)
+ *fill*         0x08021296        0x2 
+                0x40000000                . = ORIGIN (unuse_mem)
+
+.unuse_mem
+                0x000010d6                UPDATE_CODE_TOTAL_SIZE = (update_code_end - update_code_start)
+                0x07f01000                nk_bss_begin = ADDR (.nk_bss)
+                0x00000e48                nk_bss_size = SIZEOF (.nk_bss)
+                0x07f01e48                nv_ram_begin = (nk_bss_begin + nk_bss_size)
+                0x07f06b84                bss_begin = ADDR (.bss)
+                0x00002214                bss_size = SIZEOF (.bss)
+                0x00001d10                bss_size1 = (_system_data_end - _system_data_begin)
+                0x07f07088                bss_begin1 = _system_data_begin
+                0x08000100                text_begin = ADDR (.app_code)
+                0x00021198                text_size = SIZEOF (.app_code)
+                0x08021298                text_end = (text_begin + text_size)
+                0x08000100                _sdk_text_addr = text_begin
+                0x00021198                _sdk_text_size = text_size
+                0x08021298                _sdk_text_addr_end = (_sdk_text_addr + _sdk_text_size)
+                0x07f01e48                data_addr = ADDR (.data)
+                0x08021298                data_begin = text_end
+                0x00003738                data_size = (SIZEOF (.data) + SIZEOF (.debug_data))
+                0x00000720                bt_bss = (_bt_lib_bss_end - _bt_lib_bss_start)
+                0x000000d5                bt_data = (_bt_lib_data_end - _bt_lib_data_start)
+                0x00000e48                nk_ram_size = (nk_ram_end - nk_ram_start)
+                0x0000b144                nv_ram_size = (nv_ram_end - nv_ram_begin)
+                0x00002a54                head_buf_size = (_free_end - _free_start)
+                0x00000744                nk_ram_malloc_size = (_nk_ram_malloc_end - _nk_ram_malloc_start)
+                0x00000000                nk_ram_remain = (nk_ram_end - _nk_ram_remain_start)
+                0x000008ec                nv_ram_malloc_size = (_nv_ram_malloc_end - _nv_ram_malloc_start)
+                0x00001a54                nv_ram_remain = (nv_ram_end - _nv_ram_remain_start)
+                0x07f05580                lowpower_overlay_addr = ADDR (.lowpower_overlay)
+                0x080249d0                lowpower_overlay_begin = (data_begin + data_size)
+                0x00001602                lowpower_overlay_size = SIZEOF (.lowpower_overlay)
+                0x00000954                lowpower_overlay_bss_size = SIZEOF (.lowpower_bss_overlay)
+                0x07f05580                update_overlay_addr = ADDR (.update_overlay)
+                0x08025fd2                update_overlay_begin = (lowpower_overlay_begin + lowpower_overlay_size)
+                0x00000008                update_overlay_size = SIZEOF (.update_overlay)
+                0x07f08d98                update_overlay_bss_addr = ADDR (.update_bss_overlay)
+                0x00000eb4                update_overlay_bss_size = SIZEOF (.update_bss_overlay)
+                0x07f05580                fmna_overlay_addr = ADDR (.fmna_overlay)
+                0x08025fda                fmna_overlay_begin = (update_overlay_begin + update_overlay_size)
+                0x00000008                fmna_overlay_size = SIZEOF (.update_overlay)
+                0x07f08d98                fmna_overlay_bss_addr = ADDR (.fmna_bss_overlay)
+                0x00000000                fmna_overlay_bss_size = SIZEOF (.fmna_bss_overlay)
+                0x07f05580                dut_overlay_addr = ADDR (.dut_overlay)
+                0x08025fe2                dut_overlay_begin = (fmna_overlay_begin + fmna_overlay_size)
+                0x00000000                dut_overlay_size = SIZEOF (.dut_overlay)
+                0x07f08d98                dut_overlay_bss_addr = ADDR (.dut_bss_overlay)
+                0x00000000                dut_overlay_bss_size = SIZEOF (.dut_bss_overlay)
+                0x07f05588                rcsp_update_sstack_begin = update_data_overlay_end
+                0x07f06b82                rcsp_update_sstack_end = (lowpower_overlay_size + lowpower_overlay_addr)
+LOAD C:\JL\pi32\q32s-lib\libm.a
+LOAD C:\JL\pi32\q32s-lib\libc.a
+LOAD C:\JL\pi32\q32s-lib\libm.a
+LOAD C:\JL\pi32\q32s-lib\libcompiler-rt.a
+OUTPUT(..\..\..\..\..\apps\app\post_build\bd57\sdk.elf elf32-q32s)
+
+.debug_str      0x00000000    0x38326
+ .debug_str     0x00000000    0x38326 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+                              0x3b739 (size before relaxing)
+
+.debug_loc      0x00000000    0x15ef1
+ .debug_loc     0x00000000    0x15ef1 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+
+.debug_abbrev   0x00000000     0x1073
+ .debug_abbrev  0x00000000     0x104b ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .debug_abbrev  0x0000104b       0x28 ../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(startup.o)
+
+.debug_info     0x00000000    0xfd9d9
+ .debug_info    0x00000000    0xfd915 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .debug_info    0x000fd915       0xc4 ../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(startup.o)
+
+.debug_ranges   0x00000000     0x3ef8
+ .debug_ranges  0x00000000     0x3ef8 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+
+.debug_macinfo  0x00000000        0x1
+ .debug_macinfo
+                0x00000000        0x1 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+
+.debug_pubnames
+                0x00000000    0x19ffe
+ .debug_pubnames
+                0x00000000    0x19ffe ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+
+.debug_pubtypes
+                0x00000000    0x1b840
+ .debug_pubtypes
+                0x00000000    0x1b840 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+
+.debug_frame    0x00000000     0x7c28
+ .debug_frame   0x00000000     0x7c28 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+
+.debug_line     0x00000000    0x348ef
+ .debug_line    0x00000000    0x34849 ..\..\..\..\..\apps\app\post_build\bd57\sdk.elf.o
+ .debug_line    0x00034849       0xa6 ../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(startup.o)
+
+.debug_aranges  0x00000000       0x20
+ .debug_aranges
+                0x00000000       0x20 ../../../../../apps/include_lib/liba/bd57/flash/cpu_lib.a(startup.o)
