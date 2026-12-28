@@ -28,14 +28,14 @@ copy/y .\cmac\cmac_nor.bin .\cmac.bin
 cd / d % ~dp0
 
 
-isd_download.exe -tonorflash -dev bd57 -div8 -wait 300 -uboot uboot.boot -app app.bin -res cfg_tool.bin cmac.bin -output-ufw update.ufw -ckey ac33n.ckey
+isd_download.exe -tonorflash -dev bd57 -div8 -wait 300 -uboot uboot.boot -app app.bin -res cfg_tool.bin cmac.bin -output-ufw update.ufw 
 
 ::ufw_maker.exe -fw_to_ufw jl_isd.fw
 ::copy jl_isd.ufw update.ufw
 ::del jl_isd.ufw
 
 ::-format all
-@REM 常用命令说明
+@REM 鲁拢脫脙脙眉脕卯脣碌脙梅
 @rem - format vm
 @rem - format all
 @rem - reboot 500
